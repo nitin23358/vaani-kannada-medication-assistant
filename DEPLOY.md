@@ -46,3 +46,28 @@ recommended free host is **Hugging Face Spaces** (Docker SDK, free CPU tier with
 - **Licences:** the Kannada MMS voice is CC-BY-NC 4.0 (non-commercial use only).
 - **Other hosts:** any Docker host with at least 4 GB RAM works:
   `docker build -t vaani . && docker run -p 7860:7860 vaani`.
+
+## Render
+
+Measured memory use: about **1.1 GB** peak without IndicTrans2, about **1.8 GB**
+with it. Render's Free and Starter plans have 512 MB and will run out of memory,
+so use **Standard (2 GB)**, or **Pro (4 GB)** for IndicTrans2.
+
+1. Sign in at https://render.com with GitHub and allow access to the
+   `vaani-kannada-medication-assistant` repository.
+2. **New → Blueprint**, pick the repository. Render reads `render.yaml`
+   (Docker, Standard plan, Singapore region).
+3. When asked for `CM_DATABASE_URL`, paste a PostgreSQL connection string:
+   - Neon (https://neon.tech): free and does not expire, or
+   - Render Postgres: **New → Postgres**, same region, then copy its
+     *Internal Database URL*. Render's free database is deleted after 30 days,
+     so use a paid one for anything longer.
+4. Optional, IndicTrans2: accept the model terms at
+   https://huggingface.co/ai4bharat/indictrans2-en-indic-dist-200M, then in the
+   service open **Environment → Secret Files**, add a file named `HF_TOKEN`
+   containing a Hugging Face *read* token, switch the plan to Pro, and redeploy.
+5. The first build takes about 10–15 minutes. The app is then at
+   `https://vaani.onrender.com` (or the name Render shows).
+
+Every push to `main` on GitHub redeploys automatically. Render serves HTTPS, so
+the secure sign-in cookie works with no extra settings.
