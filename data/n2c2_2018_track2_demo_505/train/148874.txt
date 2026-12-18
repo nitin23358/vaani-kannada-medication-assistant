@@ -1,0 +1,187 @@
+Admission Date:  [**2146-2-7**]              Discharge Date:   [**2146-2-15**]
+
+Date of Birth:   [**2112-5-27**]             Sex:   M
+
+Service: MEDICINE
+
+Allergies:
+No Known Drug Allergies
+
+Attending:[**First Name3 (LF) 3110**]
+Chief Complaint:
+Hypoxia and worsening dyspnea
+
+Major Surgical or Invasive Procedure:
+Central venous catheter placement
+
+History of Present Illness:
+34 yo male with PMH significant for Coronary artery disease, Hypertension,
+and Type 2 diabetes mellitus who presented to the [**Hospital1 76**] ED with
+hypoxia and worsening dyspnea consistent with healthcare-associated
+pneumonia. Symptoms began 5 days prior to admission and progressively
+worsened. In the ED, initial vital signs were notable for T 99.5, BP 169/72,
+HR 64, RR 24, O2 sat 90% on 2L NC. Patient received Vancomycin for sepsis.
+Regimen included Maxipime 1 g intravenously every 8 hours for sepsis.
+Outpatient records noted recent adherence to Ceftriaxone. Outpatient records
+noted recent adherence to Zosyn. On review of systems, the patient denied
+chest trauma, hemoptysis, or focal visual changes. Patient was admitted to
+the medical floor for further evaluation and management.
+
+Past Medical History:
+1. Chronic kidney disease
+2. Coronary artery disease
+3. COPD
+4. GERD
+
+Social History:
+Independent at baseline; lives in single-family home. Remote tobacco
+history, no current EtOH or drug use.
+
+Family History:
+No known family history of sudden cardiac death, clotting disorders, or
+autoimmune disease.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 97.4 BP 95/90 HR 105 RR 19 O2 sat 98% on RA
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Bibasilar crackles halfway up, mild expiratory wheezes.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.2 BP 137/66 HR 72 RR 15 O2 sat 99% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2146-2-7**] 06:14AM BLOOD WBC-16.3* RBC-3.78 Hgb-11.3* Hct-34.2* MCV-90 MCH-28.0 MCHC-32.6 RDW-14.9 Plt Ct-215
+[**2146-2-7**] 06:43AM BLOOD Glucose-177* UreaN-24* Creat-1.6* Na-137 K-4.2 Cl-101 HCO3-24 AnGap-12
+[**2146-2-15**] 06:15AM BLOOD WBC-11.4 Hgb-11.3 Plt Ct-215 Creat-1.2 K-4.2
+
+IMAGING:
+CXR: Dense right lower lobe consolidation with trace parapneumonic effusion.
+
+MICROBIOLOGY:
+Sputum culture: Methicillin-resistant Staphylococcus aureus (MRSA).
+Blood cultures x2: No growth.
+
+Brief Hospital Course:
+34 yo male admitted to the MEDICINE service with healthcare-associated
+pneumonia.
+
+# Pneumonia / Acute Hypoxemia:
+Patient presented with clinical and laboratory evidence of
+healthcare-associated pneumonia. Hemodynamics and volume status were
+monitored serially throughout the admission. Regimen included Zithromax
+500 mg orally daily for COPD exacerbation. Patient was treated with Vancocin
+1.5 g intravenously. Combination therapy with amlodipine and Zestril for
+hypertension. Clinical course was complicated by transaminitis induced by
+Ceftriaxone, which was promptly discontinued. Serum levels and clinical
+response to Acetaminophen were monitored closely. Serum levels and clinical
+response to Amoxicillin-Clavulanate were monitored closely. The patient
+tolerated ProAir HFA well throughout the stay. Concurrent administration of
+aspirin and Ticagrelor for acute coronary syndrome. Laboratory parameters
+trended favorably and outpatient monitoring was scheduled.
+
+# Antibiotic-Associated Nephrotoxicity:
+Followed closely by the primary medical team with specialist input as
+needed. Prior to discharge, NS was resumed at baseline. Home Vancomycin was
+continued without complication. Concurrent administration of prednisone and
+Zithromax for COPD exacerbation. Combination therapy with Zestril and
+Carvedilol for heart failure. Tolerated inpatient adjustments well and
+cleared for home transition.
+
+# Chronic Obstructive Pulmonary Disease:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. Administered piperacillin-tazobactam 4.5 g every 6 hours
+for pneumonia. After stabilization, Albuterol Sulfate was restarted. Home
+doxycycline was continued without complication. After stabilization,
+metformin was restarted. Home acetylsalicylic acid was continued without
+complication. Symptoms gradually improved prior to discharge with outpatient
+follow-up arranged.
+
+# VTE Prophylaxis:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. Therapy was initiated with Rocephin 1 g IV for meningitis. After
+stabilization, Acetaminophen was restarted. The patient tolerated metformin
+well throughout the stay. After stabilization, cefepime was restarted.
+Patient was maintained on Vancomycin and Rocephin q24h. Patient remained
+hemodynamically stable on this regimen at the time of discharge.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Glucophage 850 mg DAILY
+2. Atorvastatin 40 mg oral DAILY
+3. Omeprazole 20 mg Capsule, Delayed Release PO BID
+4. Albuterol 2.5 mg/3 mL HFA Aerosol Inhaler Inhalation Q6H:PRN
+5. Tiotropium 18 mcg DAILY
+6. Lisinopril 40 mg oral DAILY
+7. ASA 325 mg DAILY
+
+Discharge Medications:
+1. ProAir HFA 90 mcg/actuation HFA Aerosol Inhaler Sig: 1 vial Inhalation Q6H:PRN for shortness of breath.
+Disp:*90 Inhaler(s)* Refills:*0*
+2. Doxycycline Hyclate 100 mg Capsule Sig: 1 Capsule PO BID (2 times a day).
+Disp:*60 Capsule(s)* Refills:*1*
+3. Omeprazole 20 mg Capsule, Delayed Release Sig: 1 PO DAILY (Daily) for peptic ulcer.
+Disp:*30 Capsule(s)* Refills:*2*
+4. Atorvastatin 20 mg Tablet Sig: 1 Tablet PO QPM (once a day (in the evening)).
+Disp:*60 Tablet(s)* Refills:*2*
+5. Pantoprazole 40 mg Tablet, Delayed Release Sig: One (1) Tablet, Delayed Release PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*0*
+6. Amoxicillin-Clavulanate 500-125 mg Tablet Sig: 1 Tablet PO BID (2 times a day) for pneumonia.
+Disp:*30 Tablet(s)* Refills:*1*
+7. Acetaminophen 1000 mg Tablet Sig: Two (2) Tablet PO Q6H:PRN.
+Disp:*90 Tablet(s)* Refills:*1*
+8. Norvasc 2.5 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*1*
+9. Acetylsalicylic Acid 325 mg Tablet, Chewable Sig: One (1) Tablet, Chewable PO DAILY (Daily).
+Disp:*60 Tablet, Chewable(s)* Refills:*1*
+10. Tiotropium 18 mcg Capsule, w/Inhalation Device Sig: One (1) Inhalation DAILY (Daily) for COPD.
+Disp:*60 Capsule(s)* Refills:*0*
+
+Discharge Disposition:
+Home With Service
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Healthcare-associated pneumonia
+
+Secondary Diagnoses:
+Acute hypoxemic respiratory failure
+Drug-induced acute kidney injury
+COPD
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Out of Bed with assistance to chair or wheelchair.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 3367**], you were admitted to [**Hospital1
+18**] for healthcare-associated pneumonia. Your condition improved with
+medical management and you are now ready for discharge. Please seek
+immediate medical attention if you experience worsening shortness of breath,
+chest pain, dizziness, fever, new rash, or unusual bleeding. Bring an
+updated list of all medications to every outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 8032**], MD Phone:[**Telephone/Fax (1) 8545**] Date/Time:[**2146-2-22**] 11:00
+
+
+                             [**First Name8 (NamePattern2) 318**] [**Last Name (NamePattern1) 3724**] MD [**MD Number(2) 7873**]
+
+Completed by:[**2146-2-15**]

@@ -1,0 +1,184 @@
+Admission Date:  [**2171-6-12**]              Discharge Date:   [**2171-6-21**]
+
+Date of Birth:   [**2099-7-11**]             Sex:   M
+
+Service: MEDICINE
+
+Allergies:
+Erythromycin Base (GI Upset)
+
+Attending:[**First Name3 (LF) 8948**]
+Chief Complaint:
+Proximal muscle weakness and dark urine
+
+Major Surgical or Invasive Procedure:
+Lumbar puncture
+
+History of Present Illness:
+72 yo male with PMH significant for Prior CVA, Hypercholesterolemia, and
+Focal epilepsy who presented to the [**Hospital1 60**] ED with proximal
+muscle weakness and dark urine consistent with focal seizure and
+statin-induced rhabdomyolysis. Symptoms began 3 days prior to admission and
+progressively worsened. In the ED, initial vital signs were notable for T
+98.2, BP 136/72, HR 75, RR 21, O2 sat 99% on RA. Patient received Lorazepam
+0.5 mg q6h PRN for anxiety. Home levetiracetam was last taken the evening
+before admission. Prior to presentation, the patient had taken UFH earlier
+that morning. Therapy was initiated with Dilantin 100 mg. Outpatient records
+noted recent adherence to Zestril. On review of systems, the patient denied
+chest trauma, hemoptysis, or focal visual changes. Patient was admitted to
+the medical floor for further evaluation and management.
+
+Past Medical History:
+1. Prior CVA
+2. Type 2 diabetes
+3. Coronary artery disease
+4. Hypercholesterolemia
+5. Hypertension
+6. Focal epilepsy
+
+Social History:
+Lives with family; works in construction. Drinks 2-3 beers on weekends; 15
+pack-year smoking history, quit 2 years ago.
+
+Family History:
+Mother with breast cancer; brother with hypertension and hyperlipidemia.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 99.6 BP 125/95 HR 67 RR 20 O2 sat 90% on 2L NC
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.1 BP 120/70 HR 76 RR 17 O2 sat 97% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2171-6-12**] 06:10AM BLOOD WBC-9.9 RBC-4.27 Hgb-12.8 Hct-38.7 MCV-92 MCH-31.3 MCHC-33.0 RDW-14.6 Plt Ct-229
+[**2171-6-12**] 06:18AM BLOOD Glucose-190* UreaN-39* Creat-2.6* Na-139 K-4.7 Cl-100 HCO3-21 AnGap-18
+[**2171-6-21**] 06:15AM BLOOD WBC-6.9 Hgb-12.8 Plt Ct-229 Creat-2.0 K-4.7
+
+IMAGING:
+MRI Brain: Chronic lacunar infarct in left corona radiata; no acute restricted diffusion.
+EEG: Left temporal slowing, no electrographic seizures.
+
+MICROBIOLOGY:
+Urinalysis: Large blood on dipstick with 0-2 RBC/hpf (consistent with myoglobinuria).
+
+Brief Hospital Course:
+72 yo male admitted to the MEDICINE service with focal seizure and
+statin-induced rhabdomyolysis.
+
+# Rhabdomyolysis / Statin Myopathy:
+Patient presented with clinical and laboratory evidence of focal seizure and
+statin-induced rhabdomyolysis. Hemodynamics and volume status were monitored
+serially throughout the admission. Patient received Pravastatin One (1)
+at bedtime for hyperlipidemia. Concurrent administration of Aspirin and
+clopidogrel for coronary artery disease. After stabilization, ASA was
+restarted. During the hospitalization, acetaminophen was temporarily held.
+Combination therapy with apixaban and metoprolol succinate for
+atrial fibrillation. Symptoms gradually improved prior to discharge with
+outpatient follow-up arranged.
+
+# Seizure Disorder:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. Regimen included heparin 5000 unit/mL for 7 days for
+pulmonary embolism. Administered Omeprazole One (1). Concurrent
+administration of thiamine and folate for nutritional deficiency.
+Combination therapy with acetylsalicylic acid and clopidogrel for
+coronary artery disease. Patient remained hemodynamically stable on this
+regimen at the time of discharge.
+
+# Acute Kidney Injury:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+Patient received Normal Saline 0.9 % at 100 mL/hr for sepsis. The patient
+tolerated omeprazole well throughout the stay. Concurrent administration of
+Zestril and Carvedilol for heart failure. The patient subsequently developed
+epistaxis secondary to warfarin and Aspirin, both of which were held.
+Laboratory parameters trended favorably and outpatient monitoring was
+scheduled.
+
+# Secondary Stroke Prevention:
+Followed closely by the primary medical team with specialist input as
+needed. Administered Aspirin 1 daily. Prior to discharge, heparin was
+resumed at baseline. The patient received ASA and ticagrelor for
+acute coronary syndrome. The patient subsequently developed hyperkalemia
+secondary to ACE inhibitor and Spironolactone, both of which were held.
+Tolerated inpatient adjustments well and cleared for home transition.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Omeprazole 40 mg Capsule, Delayed Release PO DAILY
+2. Lipitor 80 mg QHS
+3. Zestril 40 mg Tablet PO DAILY
+4. Aspirin 81 mg PO DAILY
+5. Metoprolol Succinate 25 mg PO DAILY
+6. Dilantin 300 mg PO TID
+7. Synthroid 25 mcg DAILY
+
+Discharge Medications:
+1. Metoprolol Succinate 200 mg Tablet Extended Release 24 hr Sig: 1 PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*2*
+2. Pravastatin 10 mg Tablet Sig: 1 Tablet PO DAILY (Daily) for hyperlipidemia.
+Disp:*60 Tablet(s)* Refills:*1*
+3. ACE inhibitor 40 mg tablet Sig: Two (2) tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*3*
+4. Prilosec 40 mg Capsule, Delayed Release Sig: One (1) PO DAILY (Daily).
+Disp:*60 Capsule(s)* Refills:*1*
+5. Folate 1 mg Tablet Sig: 1 Tablet PO DAILY (Daily) for macrocytic anemia.
+Disp:*60 Tablet(s)* Refills:*3*
+6. Acetylsalicylic Acid 325 mg Tablet, Chewable Sig: One (1) Tablet, Chewable PO DAILY (Daily).
+Disp:*20 Tablet, Chewable(s)* Refills:*2*
+7. Levetiracetam 750 mg Tablet Sig: 1000 mg Tablet PO BID (2 times a day).
+Disp:*14 Tablet(s)* Refills:*2*
+8. Senna 8.6 mg Tablet Sig: One (1) Tablet PO BID (2 times a day) for opioid-induced constipation.
+Disp:*20 Tablet(s)* Refills:*1*
+
+Discharge Disposition:
+Home
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Statin-induced rhabdomyolysis and breakthrough seizure
+
+Secondary Diagnoses:
+Acute kidney injury
+Hypercholesterolemia
+Hypertension
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 7383**], you were admitted to [**Hospital1
+18**] for focal seizure and statin-induced rhabdomyolysis. Your condition
+improved with medical management and you are now ready for discharge. Your
+dose of Tylenol was adjusted during this admission. Please seek immediate
+medical attention if you experience worsening shortness of breath, chest
+pain, dizziness, fever, new rash, or unusual bleeding. Bring an updated list
+of all medications to every outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 5624**], MD Phone:[**Telephone/Fax (1) 7453**] Date/Time:[**2171-6-28**] 12:00
+
+
+                             [**First Name8 (NamePattern2) 171**] [**Last Name (NamePattern1) 2754**] MD [**MD Number(2) 3680**]
+
+Completed by:[**2171-6-21**]

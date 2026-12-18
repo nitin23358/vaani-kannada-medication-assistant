@@ -1,0 +1,195 @@
+Admission Date:  [**2199-6-20**]              Discharge Date:   [**2199-6-22**]
+
+Date of Birth:   [**2144-9-21**]             Sex:   M
+
+Service: CARDIOLOGY
+
+Allergies:
+Patient recorded as having No Known Allergies to Drugs
+
+Attending:[**First Name3 (LF) 2438**]
+Chief Complaint:
+Chest pressure radiating to left arm
+
+Major Surgical or Invasive Procedure:
+Coronary artery bypass grafting x3
+
+History of Present Illness:
+55 yo male with PMH significant for Coronary artery disease, Former tobacco
+use, and Hyperlipidemia who presented to the [**Hospital1 38**] ED with
+substernal chest pain consistent with non-ST-elevation myocardial infarction
+(NSTEMI). Symptoms began 3 days prior to admission and progressively
+worsened. In the ED, initial vital signs were notable for T 99.5, BP 130/83,
+HR 62, RR 16, O2 sat 93% on 2L NC. Prior to arrival, the patient developed
+headache attributed to nitro, prompting discontinuation. Patient received
+Heparin 1000 unit/mL q12h. Patient received acetylsalicylic acid 325 mg
+daily. Prior to presentation, the patient had taken Glucophage earlier that
+morning. Prior to presentation, the patient had taken Colace earlier that
+morning. Outpatient records noted recent adherence to aspirin. On review of
+systems, the patient denied chest trauma, hemoptysis, or focal visual
+changes. Patient was admitted to the medical floor for further evaluation
+and management.
+
+Past Medical History:
+1. Hyperlipidemia
+2. Peripheral arterial disease
+3. Hypertension
+4. Former tobacco use
+
+Social History:
+Independent at baseline; lives in single-family home. Remote tobacco
+history, no current EtOH or drug use.
+
+Family History:
+No known family history of sudden cardiac death, clotting disorders, or
+autoimmune disease.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 98.2 BP 160/96 HR 75 RR 23 O2 sat 92% on RA
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.2 BP 115/82 HR 66 RR 16 O2 sat 96% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2199-6-20**] 06:17AM BLOOD WBC-10.8 RBC-4.03 Hgb-12.1 Hct-36.5 MCV-93 MCH-31.5 MCHC-32.8 RDW-12.7 Plt Ct-271
+[**2199-6-20**] 06:24AM BLOOD Glucose-150* UreaN-16 Creat-1.1 Na-142 K-4.3 Cl-106 HCO3-24 AnGap-12
+[**2199-6-20**] 06:30AM BLOOD cTropnT-1.87*
+[**2199-6-22**] 06:15AM BLOOD WBC-7.6 Hgb-12.1 Plt Ct-271 Creat-0.8 K-4.3
+
+IMAGING:
+CXR: No acute cardiopulmonary process.
+Coronary Angiogram: 90% proximal LAD stenosis successfully stented with 1 DES, TIMI 3 flow.
+
+MICROBIOLOGY:
+Urine culture: Negative.
+
+Brief Hospital Course:
+55 yo male admitted to the CARDIOLOGY service with non-ST-elevation
+myocardial infarction (NSTEMI).
+
+# Acute Coronary Syndrome / NSTEMI:
+Patient presented with clinical and laboratory evidence of non-ST-elevation
+myocardial infarction (NSTEMI). Hemodynamics and volume status were
+monitored serially throughout the admission. Patient received Nitrostat for
+hypertensive emergency. Empiric therapy with amlodipine and lisinopril for
+hypertension. The patient tolerated ticagrelor well throughout the stay.
+Prior to discharge, morphine was resumed at baseline. Patient remained
+hemodynamically stable on this regimen at the time of discharge.
+
+# Dual Antiplatelet Therapy:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+During hospitalization, the patient experienced epigastric pain secondary to
+ASA; offending agent was stopped. Patient was treated with
+metoprolol tartrate 25 mg IV every 6 hours for tachycardia. After
+stabilization, metoprolol succinate was restarted. After stabilization,
+Ticagrelor was restarted. Combination therapy with Lasix and
+Metoprolol Succinate for heart failure. Laboratory parameters trended
+favorably and outpatient monitoring was scheduled.
+
+# Hypertension / Lipid Management:
+Followed closely by the primary medical team with specialist input as
+needed. Patient was treated with Clopidogrel 75 mg PO for 12 months for TIA.
+Therapy was initiated with statin 80 mg daily. During the hospitalization,
+Norvasc was temporarily held. Serum levels and clinical response to
+Amlodipine were monitored closely. Concurrent administration of Zestril and
+carvedilol for heart failure. Concurrent administration of ACE inhibitor and
+Coreg for heart failure. Tolerated inpatient adjustments well and cleared
+for home transition.
+
+# Bowel Regimen:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. Administered Brilinta 90 mg PO twice daily for NSTEMI. The
+patient tolerated Amlodipine well throughout the stay. During the
+hospitalization, Nitrostat was temporarily held. Empiric therapy with
+Zestril and carvedilol for heart failure. Empiric therapy with Aspirin and
+Plavix for coronary artery disease. Combination therapy with amlodipine and
+Zestril for hypertension. Symptoms gradually improved prior to discharge
+with outpatient follow-up arranged.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+1. Levothyroxine 75 mcg PO DAILY
+2. Amlodipine 10 mg oral DAILY
+3. Statin Tablet One (1) PO QHS
+4. Metformin Tablet 1 PO BID
+5. Omeprazole 20 mg PO BID
+6. Sertraline 100 mg PO DAILY
+7. ACE inhibitor 40 mg tablet One (1) oral DAILY
+8. Acetylsalicylic Acid Tablet, Delayed Release 1 PO DAILY
+
+Discharge Medications:
+1. Protonix 40 mg Tablet, Delayed Release Sig: One (1) Tablet, Delayed Release PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*1*
+2. Lisinopril 10 mg tablet Sig: Half (0.5) tablet PO DAILY (Daily) for systolic dysfunction.
+Disp:*20 Tablet(s)* Refills:*3*
+3. Toprol XL 25 mg Tablet Extended Release 24 hr Sig: 1 PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*0*
+4. Multivitamin 1 tablet Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*0*
+5. Atorvastatin 80 mg Tablet Sig: 1 Tablet PO QPM (once a day (in the evening)).
+Disp:*90 Tablet(s)* Refills:*2*
+6. Levothyroxine 25 mcg Tablet Sig: One (1) Tablet PO DAILY (Daily) for thyroid hormone replacement.
+Disp:*14 Tablet(s)* Refills:*0*
+7. Plavix 600 mg Tablet Sig: One (1) Tablet PO DAILY (Daily) for dual antiplatelet therapy.
+Disp:*60 Tablet(s)* Refills:*1*
+8. Aspirin 325 mg Tablet Sig: One (1) Tablet PO DAILY (Daily) for 12 months.
+Disp:*90 Tablet(s)* Refills:*1*
+9. Folic Acid 1 mg Tablet Sig: 1 Tablet PO DAILY (Daily) for folate supplementation.
+Disp:*90 Tablet(s)* Refills:*2*
+10. Nitroglycerin 0.3 mg Tablet, Sublingual Sig: One (1) SL Q5MIN:PRN.
+Disp:*20 Tablet(s)* Refills:*2*
+11. Docusate 100 mg Capsule Sig: One (1) Capsule PO BID (2 times a day).
+Disp:*90 Capsule(s)* Refills:*2*
+
+Discharge Disposition:
+Extended Care
+Facility:[**Hospital6 184**]
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Non-ST elevation myocardial infarction (NSTEMI)
+
+Secondary Diagnoses:
+Coronary artery disease s/p PCI
+Hypertension
+Hyperlipidemia
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - requires assistance or aid (walker or cane).
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 8537**], you were admitted to [**Hospital1
+18**] for non-ST-elevation myocardial infarction (NSTEMI). Your condition
+improved with medical management and you are now ready for discharge. Your
+dose of Amlodipine was adjusted during this admission. Please seek immediate
+medical attention if you experience worsening shortness of breath, chest
+pain, dizziness, fever, new rash, or unusual bleeding. Bring an updated list
+of all medications to every outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 6641**], MD Phone:[**Telephone/Fax (1) 8751**] Date/Time:[**2199-6-28**] 16:00
+
+
+                             [**First Name8 (NamePattern2) 323**] [**Last Name (NamePattern1) 7691**] MD [**MD Number(2) 2099**]
+
+Completed by:[**2199-6-22**]

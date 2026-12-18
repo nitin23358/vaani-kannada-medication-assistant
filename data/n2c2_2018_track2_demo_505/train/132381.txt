@@ -1,0 +1,192 @@
+Admission Date:  [**2110-12-13**]              Discharge Date:   [**2110-12-19**]
+
+Date of Birth:   [**2038-10-14**]             Sex:   M
+
+Service: ORTHOPEDICS
+
+Allergies:
+Penicillins / Sulfa (Sulfonamides)
+
+Attending:[**First Name3 (LF) 9502**]
+Chief Complaint:
+Post-operative somnolence and pain
+
+Major Surgical or Invasive Procedure:
+Right total knee arthroplasty
+
+History of Present Illness:
+72 yo male with PMH significant for Osteoporosis, Hypothyroidism, and
+Hypertension who presented to the [**Hospital1 96**] ED with post-operative
+somnolence and pain consistent with post-operative pain management
+complicated by opioid narcosis. Symptoms began 1 days prior to admission and
+progressively worsened. In the ED, initial vital signs were notable for T
+100.4, BP 139/84, HR 64, RR 20, O2 sat 89% on 4L NC. Regimen included
+Cefazolin for perioperative infection prevention. Administered morphine 4 mg
+PO for acute pain. Outpatient records noted recent adherence to Zestril.
+Home Synthroid was last taken the evening before admission. Home statin was
+last taken the evening before admission. On review of systems, the patient
+denied chest trauma, hemoptysis, or focal visual changes. Patient was
+admitted to the medical floor for further evaluation and management.
+
+Past Medical History:
+1. GERD
+2. Hypertension
+3. Osteoporosis
+4. Osteoarthritis
+
+Social History:
+Independent at baseline; lives in single-family home. Remote tobacco
+history, no current EtOH or drug use.
+
+Family History:
+Mother with breast cancer; brother with hypertension and hyperlipidemia.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 98.5 BP 152/96 HR 110 RR 18 O2 sat 97% on RA
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.4 BP 120/76 HR 65 RR 16 O2 sat 95% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2110-12-13**] 06:20AM BLOOD WBC-13.3* RBC-3.43 Hgb-10.3* Hct-31.1* MCV-94 MCH-27.6 MCHC-32.8 RDW-15.1 Plt Ct-204
+[**2110-12-13**] 06:42AM BLOOD Glucose-139* UreaN-8 Creat-0.7 Na-137 K-3.9 Cl-98 HCO3-19 AnGap-20
+[**2110-12-19**] 06:15AM BLOOD WBC-9.3 Hgb-10.3 Plt Ct-204 Creat-0.8 K-3.9
+
+IMAGING:
+Right Knee AP/Lat X-ray: Well-positioned cemented total knee arthroplasty without periprosthetic fracture.
+
+MICROBIOLOGY:
+No cultures obtained.
+
+Brief Hospital Course:
+72 yo male admitted to the ORTHOPEDICS service with post-operative pain
+management complicated by opioid narcosis.
+
+# Post-Operative Pain / Opioid Toxicity:
+Patient presented with clinical and laboratory evidence of post-operative
+pain management complicated by opioid narcosis. Hemodynamics and volume
+status were monitored serially throughout the admission. Patient received
+Naloxone 0.4 mg IV push stat for opioid-induced respiratory depression.
+Empiric therapy with Zestril and carvedilol for heart failure. Prior to
+discharge, Omeprazole was resumed at baseline. After stabilization, Dilaudid
+was restarted. Concurrent administration of Senokot and Colace for
+constipation. Combination therapy with oxycodone and Acetaminophen for
+post-operative pain. Laboratory parameters trended favorably and outpatient
+monitoring was scheduled.
+
+# VTE Prophylaxis:
+Followed closely by the primary medical team with specialist input as
+needed. Patient received Lovenox 100 mg/mL subcutaneously daily for
+DVT prophylaxis. After stabilization, Prilosec was restarted. Serum levels
+and clinical response to Polyethylene Glycol 3350 were monitored closely.
+During the hospitalization, Oxycodone was temporarily held. Tolerated
+inpatient adjustments well and cleared for home transition.
+
+# Perioperative Antibiotic Prophylaxis:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. Administered oxycodone 10 mg orally q6h PRN. After
+stabilization, Synthroid was restarted. Administered Ancef 1 g. Symptoms
+gradually improved prior to discharge with outpatient follow-up arranged.
+
+# Bowel Regimen:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. Therapy was initiated with Hydromorphone 0.5 mg q4h PRN for
+severe pain. Prior to discharge, Narcan was resumed at baseline.
+Administered docusate One (1). The patient tolerated Oxycodone well
+throughout the stay. Empiric therapy with Amlodipine and lisinopril for
+hypertension. Regimen was transitioned to PO aspirin and atorvastatin.
+Patient remained hemodynamically stable on this regimen at the time of
+discharge.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Omeprazole 40 mg Capsule, Delayed Release PO DAILY
+2. Gabapentin 600 mg Capsule TID
+3. Atorvastatin 20 mg oral DAILY
+4. Tylenol 500 mg Tablet PO Q6H:PRN
+5. Lisinopril tablet Half (0.5) PO DAILY
+6. Folic Acid 1 mg Tablet PO DAILY
+7. Levothyroxine 75 mcg PO QAM
+8. ASA 325 mg Tablet oral DAILY
+9. Amlodipine 5 mg
+
+Discharge Medications:
+1. Miralax 17 g Powder Packet Sig: One (1) PO DAILY (Daily).
+Disp:*90 Packet(s)* Refills:*3*
+2. Enoxaparin 100 mg/mL Syringe Sig: 1 mg/kg Subcutaneous DAILY (Daily).
+Disp:*14 Syringe(s)* Refills:*3*
+3. Zestril 5 mg tablet Sig: 1 tablet PO DAILY (Daily) for systolic dysfunction.
+Disp:*90 Tablet(s)* Refills:*0*
+4. Amlodipine 2.5 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*2*
+5. ASA 81 mg Tablet, Delayed Release Sig: One (1) Tablet, Delayed Release PO DAILY (Daily).
+Disp:*60 Tablet(s)* Refills:*0*
+6. Multivitamin 1 tablet Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*3*
+7. Lipitor 10 mg Tablet Sig: One (1) Tablet PO QHS (once a day (at bedtime)).
+Disp:*30 Tablet(s)* Refills:*3*
+8. Acetaminophen 500 mg Tablet Sig: Two (2) Tablet PO Q6H:PRN.
+Disp:*14 Tablet(s)* Refills:*2*
+9. Docusate Sodium 100 mg Capsule Sig: 1 Capsule PO DAILY (Daily) for 7 days.
+Disp:*20 Capsule(s)* Refills:*3*
+10. Senna 8.6 mg Tablet Sig: One (1) Tablet PO QHS (at bedtime) as needed.
+Disp:*60 Tablet(s)* Refills:*0*
+11. Furosemide 40 mg Tablet Sig: 2 Tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*1*
+12. Oxycodone HCl 10 mg Tablet Sig: One (1) Tablet PO Q4H (every 4 hours) as needed.
+Disp:*60 Tablet(s)* Refills:*2*
+
+Discharge Disposition:
+Home
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Right knee osteoarthritis s/p total knee arthroplasty
+
+Secondary Diagnoses:
+Opioid-induced respiratory depression
+Post-operative anemia
+Hypertension
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - requires assistance or aid (walker or cane).
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 3562**], you were admitted to [**Hospital1
+18**] for post-operative pain management complicated by opioid narcosis.
+Your condition improved with medical management and you are now ready for
+discharge. Do not resume Lovenox until cleared by your primary care
+physician. Do not resume Zestril until cleared by your primary care
+physician. Please seek immediate medical attention if you experience
+worsening shortness of breath, chest pain, dizziness, fever, new rash, or
+unusual bleeding. Bring an updated list of all medications to every
+outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 8505**], MD Phone:[**Telephone/Fax (1) 8964**] Date/Time:[**2110-12-26**] 12:00
+
+
+                             [**First Name8 (NamePattern2) 151**] [**Last Name (NamePattern1) 6421**] MD [**MD Number(2) 6898**]
+
+Completed by:[**2110-12-19**]

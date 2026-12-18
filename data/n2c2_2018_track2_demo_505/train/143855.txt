@@ -1,0 +1,182 @@
+Admission Date:  [**2133-12-11**]              Discharge Date:   [**2133-12-17**]
+
+Date of Birth:   [**2082-11-23**]             Sex:   F
+
+Service: MEDICINE
+
+Allergies:
+Penicillins / Sulfa (Sulfonamides)
+
+Attending:[**First Name3 (LF) 3391**]
+Chief Complaint:
+Rapid palpitations and dizziness
+
+Major Surgical or Invasive Procedure:
+Upper GI endoscopy (EGD)
+
+History of Present Illness:
+51 yo female with PMH significant for Prior ischemic stroke, Persistent
+atrial fibrillation, and Heart failure who presented to the [**Hospital1
+99**] ED with coffee-ground emesis and inr > 9 consistent with
+supratherapeutic INR with active bleeding. Symptoms began 5 days prior to
+admission and progressively worsened. In the ED, initial vital signs were
+notable for T 101.0, BP 167/66, HR 119, RR 19, O2 sat 98% on RA.
+Administered vitamin K1 for supratherapeutic INR. Regimen included Diltiazem
+for atrial fibrillation with RVR. On review of systems, the patient denied
+chest trauma, hemoptysis, or focal visual changes. Patient was admitted to
+the medical floor for further evaluation and management.
+
+Past Medical History:
+1. Heart failure
+2. Persistent atrial fibrillation
+3. Hypothyroidism
+4. Hypertension
+5. Hyperlipidemia
+
+Social History:
+Independent at baseline; lives in single-family home. Remote tobacco
+history, no current EtOH or drug use.
+
+Family History:
+No known family history of sudden cardiac death, clotting disorders, or
+autoimmune disease.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 98.1 BP 172/77 HR 66 RR 16 O2 sat 94% on 2L NC
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.5 BP 135/72 HR 77 RR 17 O2 sat 98% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2133-12-11**] 06:24AM BLOOD WBC-9.0 RBC-2.74 Hgb-8.2* Hct-24.8* MCV-87 MCH-30.6 MCHC-32.8 RDW-15.4 Plt Ct-174
+[**2133-12-11**] 06:28AM BLOOD Glucose-99 UreaN-18 Creat-1.3* Na-143 K-4.4 Cl-107 HCO3-26 AnGap-10
+[**2133-12-11**] 06:30AM BLOOD PT-83.8* PTT-35.7 INR(PT)-7.5*
+[**2133-12-17**] 06:15AM BLOOD WBC-6.3 Hgb-8.5 Plt Ct-174 Creat-1.0 K-4.4
+
+IMAGING:
+CT Head without contrast: No acute intracranial hemorrhage.
+Renal/Bladder US: Mild bladder wall thickening, no mass.
+
+MICROBIOLOGY:
+Urinalysis: Gross blood, negative leukocyte esterase and nitrites.
+
+Brief Hospital Course:
+51 yo female admitted to the MEDICINE service with supratherapeutic INR with
+active bleeding.
+
+# Warfarin Toxicity / Coagulopathy:
+Patient presented with clinical and laboratory evidence of supratherapeutic
+INR with active bleeding. Hemodynamics and volume status were monitored
+serially throughout the admission. During hospitalization, the patient
+experienced supratherapeutic INR secondary to Warfarin Sodium; offending agent was stopped.
+Therapy was initiated with Eliquis for pulmonary embolism. The patient
+received Amlodipine and Lisinopril for hypertension. Home Diltiazem was
+continued without complication. The patient tolerated docusate sodium well
+throughout the stay. Patient remained hemodynamically stable on this regimen
+at the time of discharge.
+
+# Atrial Fibrillation Rate Control:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+The patient subsequently developed epistaxis attributed to Warfarin; offending agent was stopped.
+During the hospitalization, Warfarin Sodium was temporarily held. After
+stabilization, Diltiazem was restarted. The patient received Zestril and
+Carvedilol for heart failure. The patient received Zestril and Coreg for
+heart failure. Laboratory parameters trended favorably and outpatient
+monitoring was scheduled.
+
+# Anticoagulation Transition:
+Followed closely by the primary medical team with specialist input as
+needed. Regimen included metoprolol tartrate One (1) PO twice daily for
+atrial fibrillation. Home docusate was continued without complication.
+Patient was treated with furosemide 2. During the hospitalization,
+Normal Saline was temporarily held. Tolerated inpatient adjustments well and
+cleared for home transition.
+
+# Acute Anemia:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. Patient received Pantoprazole 40 mg PO for 3 days for
+gastritis. Home Colace was continued without complication. Prior to
+discharge, atorvastatin was resumed at baseline. Symptoms gradually improved
+prior to discharge with outpatient follow-up arranged.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+1. Diltiazem 60 mg Q6H
+2. ACE inhibitor 40 mg DAILY
+3. Metoprolol Succinate
+4. Levothyroxine 75 mcg QAM
+5. Furosemide Tablet One (1) PO Q12H
+
+Discharge Medications:
+1. Docusate Sodium 100 mg Capsule Sig: One (1) Capsule PO DAILY (Daily).
+Disp:*14 Capsule(s)* Refills:*2*
+2. Synthroid 50 mcg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*0*
+3. Eliquis 2.5 mg Tablet Sig: 1 PO BID (2 times a day).
+Disp:*30 Tablet(s)* Refills:*2*
+4. Pantoprazole 40 mg Tablet, Delayed Release Sig: One (1) PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*2*
+5. Statin 10 mg Tablet Sig: 1 PO DAILY (Daily) for coronary artery disease.
+Disp:*60 Tablet(s)* Refills:*0*
+6. Furosemide 40 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*2*
+7. Multivitamin 1 tablet Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*3*
+8. Toprol XL 25 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*60 Tablet(s)* Refills:*0*
+9. Lisinopril 20 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*60 Tablet(s)* Refills:*1*
+
+Discharge Disposition:
+Home
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Warfarin-associated coagulopathy with epistaxis and hematuria
+
+Secondary Diagnoses:
+Atrial fibrillation
+Acute blood loss anemia
+Hypertension
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - requires assistance or aid (walker or cane).
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 9273**], you were admitted to [**Hospital1
+18**] for supratherapeutic INR with active bleeding. Your condition improved
+with medical management and you are now ready for discharge. Do not resume
+Coumadin until cleared by your primary care physician. Do not resume NS
+until cleared by your primary care physician. Please continue taking
+Diltiazem as directed. Please seek immediate medical attention if you
+experience worsening shortness of breath, chest pain, dizziness, fever, new
+rash, or unusual bleeding. Bring an updated list of all medications to every
+outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 8866**], MD Phone:[**Telephone/Fax (1) 5948**] Date/Time:[**2133-12-24**] 10:00
+
+
+                             [**First Name8 (NamePattern2) 796**] [**Last Name (NamePattern1) 9677**] MD [**MD Number(2) 3370**]
+
+Completed by:[**2133-12-17**]

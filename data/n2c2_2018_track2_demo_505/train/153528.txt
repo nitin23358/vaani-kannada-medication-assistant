@@ -1,0 +1,184 @@
+Admission Date:  [**2189-8-5**]              Discharge Date:   [**2189-8-14**]
+
+Date of Birth:   [**2150-10-8**]             Sex:   M
+
+Service: NEUROLOGY
+
+Allergies:
+Erythromycin Base (GI Upset)
+
+Attending:[**First Name3 (LF) 2322**]
+Chief Complaint:
+Tremulousness, diaphoresis, and visual hallucinations
+
+Major Surgical or Invasive Procedure:
+None
+
+History of Present Illness:
+39 yo male with PMH significant for Vitamin deficiency, Depression, and
+Alcohol use disorder who presented to the [**Hospital1 88**] ED with
+withdrawal seizure consistent with severe alcohol withdrawal syndrome.
+Symptoms began 1 days prior to admission and progressively worsened. In the
+ED, initial vital signs were notable for T 99.8, BP 105/54, HR 85, RR 16, O2
+sat 91% on RA. Admission was complicated by hyponatremia secondary to
+Sertraline, prompting discontinuation. Patient was treated with lorazepam
+0.5 mg IV for 5 days for agitation. Therapy was initiated with Vitamin B1
+for alcohol withdrawal. On review of systems, the patient denied chest
+trauma, hemoptysis, or focal visual changes. Patient was admitted to the
+medical floor for further evaluation and management.
+
+Past Medical History:
+1. Depression
+2. Gastritis
+3. Vitamin deficiency
+4. Hypertension
+5. Alcohol use disorder
+6. Alcohol withdrawal seizures
+
+Social History:
+Lives with daughter who assists with medications. Active 1/2 pack per day
+smoker (30 pack-years). Denies alcohol or recreational drugs.
+
+Family History:
+Father with COPD; mother with hypothyroidism and osteoarthritis.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 98.9 BP 132/75 HR 85 RR 22 O2 sat 91% on RA
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.4 BP 113/66 HR 79 RR 18 O2 sat 99% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2189-8-5**] 06:35AM BLOOD WBC-7.8 RBC-4.00 Hgb-12.0* Hct-36.2 MCV-85 MCH-27.7 MCHC-34.1 RDW-14.1 Plt Ct-292
+[**2189-8-5**] 06:34AM BLOOD Glucose-157* UreaN-12 Creat-0.9 Na-141 K-3.5 Cl-98 HCO3-23 AnGap-20
+[**2189-8-14**] 06:15AM BLOOD WBC-5.5 Hgb-12.0 Plt Ct-292 Creat-0.8 K-3.7
+
+IMAGING:
+CT Head: Mild generalized cerebral atrophy; no acute intracranial hemorrhage.
+
+MICROBIOLOGY:
+Blood alcohol level: <10 mg/dL on hospital day 2.
+
+Brief Hospital Course:
+39 yo male admitted to the NEUROLOGY service with severe alcohol withdrawal
+syndrome.
+
+# Alcohol Withdrawal / CIWA Protocol:
+Patient presented with clinical and laboratory evidence of severe alcohol
+withdrawal syndrome. Hemodynamics and volume status were monitored serially
+throughout the admission. The patient received K-Dur and Magnesium Sulfate
+for electrolyte repletion. Home Folic Acid was continued without
+complication. During the hospitalization, lorazepam was temporarily held.
+Tolerated inpatient adjustments well and cleared for home transition.
+
+# Electrolyte & Vitamin Supplementation:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. The patient subsequently developed somnolence secondary to
+Lorazepam, which was promptly discontinued. The patient subsequently
+developed hyperchloremic acidosis secondary to normal saline, which was promptly discontinued.
+The patient subsequently developed hypotension attributed to Lisinopril and
+Lasix, both of which were held. Symptoms gradually improved prior to
+discharge with outpatient follow-up arranged.
+
+# Depression / Relapse Prevention:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. Clinical course was complicated by flushing secondary to
+Magnesium Sulfate, which was promptly discontinued. Patient was treated with
+folic acid 1 mg PO for folate supplementation. After stabilization,
+Folic Acid was restarted. Home multivitamin was continued without
+complication. Prior to discharge, Normal Saline was resumed at baseline.
+Patient remained hemodynamically stable on this regimen at the time of
+discharge.
+
+# GI Prophylaxis:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+The patient subsequently developed oversedation induced by Ativan; offending agent was stopped.
+Administered Multivitamin for nutritional supplementation. Serum levels and
+clinical response to Magnesium Sulfate were monitored closely. The patient
+tolerated gabapentin well throughout the stay. Combination therapy with
+K-Dur and magnesium sulfate for electrolyte repletion. Hospital course was
+complicated by somnolence secondary to Oxycodone and Lorazepam, both of which were held.
+Laboratory parameters trended favorably and outpatient monitoring was
+scheduled.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Thiamine Tablet One (1) DAILY
+2. MVI 1 tablet PO DAILY
+3. Prilosec 40 mg PO DAILY
+4. Zestril 10 mg oral DAILY
+5. Sertraline 50 mg PO DAILY
+
+Discharge Medications:
+1. Docusate 100 mg Capsule Sig: 1 Capsule PO BID (2 times a day).
+Disp:*14 Capsule(s)* Refills:*2*
+2. Vitamin B1 100 mg Tablet Sig: One (1) Tablet PO DAILY (Daily) for alcohol withdrawal.
+Disp:*14 Tablet(s)* Refills:*2*
+3. Multivitamin 1 tablet Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*1*
+4. Zestril 10 mg tablet Sig: Half (0.5) tablet PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*0*
+5. Sertraline 50 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*2*
+6. Folate 1 mg Tablet Sig: One (1) Tablet PO DAILY (Daily) for macrocytic anemia.
+Disp:*90 Tablet(s)* Refills:*2*
+7. Omeprazole 40 mg Capsule, Delayed Release Sig: 1 PO BID (2 times a day) for GI prophylaxis.
+Disp:*20 Capsule(s)* Refills:*2*
+8. Gabapentin 100 mg Capsule Sig: 1 PO QHS.
+Disp:*14 Capsule(s)* Refills:*0*
+
+Discharge Disposition:
+Extended Care
+Facility:[**Hospital6 184**]
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Severe alcohol withdrawal syndrome
+
+Secondary Diagnoses:
+Benzodiazepine-induced oversedation
+Hypomagnesemia
+Gastritis
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - requires assistance or aid (walker or cane).
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 3854**], you were admitted to [**Hospital1
+18**] for severe alcohol withdrawal syndrome. Your condition improved with
+medical management and you are now ready for discharge. Do not resume
+Potassium Chloride until cleared by your primary care physician. Do not
+resume Sertraline until cleared by your primary care physician. Do not
+resume lorazepam until cleared by your primary care physician. Please seek
+immediate medical attention if you experience worsening shortness of breath,
+chest pain, dizziness, fever, new rash, or unusual bleeding. Bring an
+updated list of all medications to every outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 3707**], MD Phone:[**Telephone/Fax (1) 5049**] Date/Time:[**2189-8-21**] 12:00
+
+
+                             [**First Name8 (NamePattern2) 482**] [**Last Name (NamePattern1) 1325**] MD [**MD Number(2) 7613**]
+
+Completed by:[**2189-8-14**]

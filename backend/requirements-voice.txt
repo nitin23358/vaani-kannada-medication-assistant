@@ -1,0 +1,4 @@
+torch>=2.6,<3
+transformers>=4.50,<4.56
+safetensors>=0.4,<1
+

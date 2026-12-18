@@ -1,0 +1,175 @@
+Admission Date:  [**2143-6-3**]              Discharge Date:   [**2143-6-11**]
+
+Date of Birth:   [**2090-5-19**]             Sex:   M
+
+Service: MEDICINE
+
+Allergies:
+Latex
+
+Attending:[**First Name3 (LF) 7829**]
+Chief Complaint:
+Acute wheezing and shortness of breath
+
+Major Surgical or Invasive Procedure:
+Arterial blood gas sampling
+
+History of Present Illness:
+53 yo male with PMH significant for Hypertension, Tobacco dependence, and
+GERD who presented to the [**Hospital1 67**] ED with worsening dyspnea and
+productive sputum consistent with acute COPD exacerbation. Symptoms began 2
+days prior to admission and progressively worsened. In the ED, initial vital
+signs were notable for T 101.6, BP 145/95, HR 83, RR 20, O2 sat 94% on 4L
+NC. Patient received Methylprednisolone 40 mg intravenously q12h. Therapy
+was initiated with corticosteroid 50 mg daily for inflammation. Admission
+was complicated by constipation attributed to Tiotropium; offending agent was stopped.
+Home Prednisone was last taken the evening before admission. Prior to
+presentation, the patient had taken Heparin Sodium earlier that morning.
+Home albuterol was last taken the evening before admission. Prior to
+presentation, the patient had taken ipratropium earlier that morning. On
+review of systems, the patient denied chest trauma, hemoptysis, or focal
+visual changes. Patient was admitted to the medical floor for further
+evaluation and management.
+
+Past Medical History:
+1. Hypertension
+2. Asthma
+3. Tobacco dependence
+4. GERD
+
+Social History:
+Resides in assisted living facility. Denies tobacco, alcohol, or illicit
+substance use.
+
+Family History:
+Sister with rheumatoid arthritis; father with coronary artery disease s/p
+CABG.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 99.5 BP 113/94 HR 111 RR 19 O2 sat 92% on 2L NC
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Bibasilar crackles halfway up, mild expiratory wheezes.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.3 BP 121/76 HR 85 RR 14 O2 sat 99% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2143-6-3**] 06:23AM BLOOD WBC-15.1* RBC-4.80 Hgb-14.4 Hct-43.5 MCV-95 MCH-29.3 MCHC-32.0 RDW-14.7 Plt Ct-319
+[**2143-6-3**] 06:15AM BLOOD Glucose-186* UreaN-20 Creat-1.3* Na-139 K-3.5 Cl-99 HCO3-27 AnGap-13
+[**2143-6-11**] 06:15AM BLOOD WBC-10.6 Hgb-14.4 Plt Ct-319 Creat-0.9 K-3.7
+
+IMAGING:
+CXR: Hyperinflated lungs consistent with emphysema; no focal infiltrate or pneumothorax.
+
+MICROBIOLOGY:
+Sputum culture: Normal respiratory flora.
+
+Brief Hospital Course:
+53 yo male admitted to the MEDICINE service with acute COPD exacerbation.
+
+# COPD Exacerbation:
+Patient presented with clinical and laboratory evidence of acute COPD
+exacerbation. Hemodynamics and volume status were monitored serially
+throughout the admission. Clinical course was complicated by tachycardia
+induced by ProAir HFA, which was promptly discontinued. Patient received
+Azithromycin 500 mg daily for atypical pneumonia. Concurrent administration
+of Rocephin and azithromycin for community-acquired pneumonia. The patient
+tolerated Zithromax well throughout the stay. The patient received Norvasc
+and ACE inhibitor for hypertension. Symptoms gradually improved prior to
+discharge with outpatient follow-up arranged.
+
+# Bronchodilator Side Effects:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. During hospitalization, the patient experienced hyperglycemia
+secondary to Prednisone, prompting discontinuation. Patient remained
+hemodynamically stable on this regimen at the time of discharge.
+
+# Steroid-Induced Hyperglycemia:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+Patient was treated with ProAir HFA 1 vial. During the hospitalization,
+heparin was temporarily held. Empiric therapy with regular insulin and
+Dextrose 50% for hyperkalemia. The patient received ceftriaxone and
+azithromycin for community-acquired pneumonia. Laboratory parameters trended
+favorably and outpatient monitoring was scheduled.
+
+# Tobacco Cessation:
+Followed closely by the primary medical team with specialist input as
+needed. After stabilization, ipratropium was restarted. Prior to discharge,
+corticosteroid was resumed at baseline. Empiric therapy with ceftriaxone and
+azithromycin for community-acquired pneumonia. Tolerated inpatient
+adjustments well and cleared for home transition.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Albuterol 90 mcg/actuation Q4H:PRN
+2. Ipratropium Bromide 0.5 mg/2.5 mL Aerosol Q6H
+3. Omeprazole 20 mg Capsule, Delayed Release PO DAILY
+4. Tiotropium 18 mcg Inhalation DAILY
+5. Aspirin 325 mg One (1) DAILY
+
+Discharge Medications:
+1. Omeprazole 20 mg Capsule, Delayed Release Sig: 1 PO DAILY (Daily).
+Disp:*20 Capsule(s)* Refills:*2*
+2. Fluticasone Propionate/Salmeterol 500-50 mcg/dose Diskus Sig: 1 puff Inhalation BID (2 times a day).
+Disp:*20 Diskus(es)* Refills:*0*
+3. Zestril 10 mg Tablet Sig: 1 Tablet PO DAILY (Daily) for afterload reduction.
+Disp:*60 Tablet(s)* Refills:*1*
+4. Ipratropium 0.02 % Aerosol Sig: 1 vial Inhalation Q6H (every 6 hours).
+Disp:*30 Inhaler(s)* Refills:*0*
+5. Azithromycin 500 mg Tablet Sig: 500 mg Tablet PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*0*
+6. Tiotropium 18 mcg Capsule, w/Inhalation Device Sig: One (1) Inhalation DAILY (Daily).
+Disp:*60 Capsule(s)* Refills:*1*
+7. Albuterol 90 mcg/actuation HFA Aerosol Inhaler Sig: 1 vial Inhalation Q6H:PRN.
+Disp:*20 Inhaler(s)* Refills:*3*
+
+Discharge Disposition:
+Home
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Acute exacerbation of chronic obstructive pulmonary disease
+
+Secondary Diagnoses:
+Steroid-induced hyperglycemia
+Albuterol-induced tachycardia
+Hypertension
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - requires assistance or aid (walker or cane).
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 6054**], you were admitted to [**Hospital1
+18**] for acute COPD exacerbation. Your condition improved with medical
+management and you are now ready for discharge. Continue Atrovent without
+interruption. Please seek immediate medical attention if you experience
+worsening shortness of breath, chest pain, dizziness, fever, new rash, or
+unusual bleeding. Bring an updated list of all medications to every
+outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 4118**], MD Phone:[**Telephone/Fax (1) 7185**] Date/Time:[**2143-6-18**] 12:00
+
+
+                             [**First Name8 (NamePattern2) 593**] [**Last Name (NamePattern1) 5696**] MD [**MD Number(2) 3410**]
+
+Completed by:[**2143-6-11**]

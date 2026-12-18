@@ -1,0 +1,193 @@
+Admission Date:  [**2123-5-8**]              Discharge Date:   [**2123-5-14**]
+
+Date of Birth:   [**2051-8-12**]             Sex:   F
+
+Service: MEDICINE
+
+Allergies:
+No Known Drug Allergies
+
+Attending:[**First Name3 (LF) 6018**]
+Chief Complaint:
+Shortness of breath and lower extremity swelling
+
+Major Surgical or Invasive Procedure:
+None
+
+History of Present Illness:
+72 yo female with PMH significant for Hyperlipidemia, Chronic kidney disease
+stage III, and Type 2 diabetes mellitus who presented to the [**Hospital1
+99**] ED with worsening bilateral leg edema and weight gain consistent with
+acute on chronic systolic heart failure. Symptoms began 5 days prior to
+admission and progressively worsened. In the ED, initial vital signs were
+notable for T 100.8, BP 99/93, HR 97, RR 20, O2 sat 89% on RA. Regimen
+included Lasix 80 mg every 12 hours. Therapy was initiated with Losartan
+100 mg PO twice daily for hypertension. On review of systems, the patient
+denied chest trauma, hemoptysis, or focal visual changes. Patient was
+admitted to the medical floor for further evaluation and management.
+
+Past Medical History:
+1. Hypertension
+2. Type 2 diabetes mellitus
+3. Coronary artery disease
+4. Congestive heart failure (EF 30%)
+
+Social History:
+Resides in assisted living facility. Denies tobacco, alcohol, or illicit
+substance use.
+
+Family History:
+Family history significant for stroke in father at age 72 and atrial
+fibrillation in sister.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 100.5 BP 96/90 HR 87 RR 16 O2 sat 95% on RA
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Bibasilar crackles halfway up, mild expiratory wheezes.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: 2+ pitting edema to mid-shins bilaterally, warm.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.1 BP 116/72 HR 72 RR 18 O2 sat 98% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2123-5-8**] 06:40AM BLOOD WBC-9.1 RBC-3.64 Hgb-10.9* Hct-32.9* MCV-85 MCH-31.0 MCHC-33.4 RDW-12.8 Plt Ct-177
+[**2123-5-8**] 06:24AM BLOOD Glucose-124 UreaN-17 Creat-1.5* Na-143 K-3.3* Cl-102 HCO3-19 AnGap-22
+[**2123-5-8**] 06:30AM BLOOD proBNP-3366*
+[**2123-5-14**] 06:15AM BLOOD WBC-6.4 Hgb-10.9 Plt Ct-177 Creat-1.1 K-3.7
+
+IMAGING:
+CXR: Cardiomegaly with mild interstitial pulmonary edema and small bilateral pleural effusions.
+TTE: Left ventricular ejection fraction 30%, global hypokinesis, moderate mitral regurgitation.
+
+MICROBIOLOGY:
+Blood cultures x2: No growth to date.
+
+Brief Hospital Course:
+72 yo female admitted to the MEDICINE service with acute on chronic systolic
+heart failure.
+
+# Acute Decompensated Heart Failure:
+Patient presented with clinical and laboratory evidence of acute on chronic
+systolic heart failure. Hemodynamics and volume status were monitored
+serially throughout the admission. The patient subsequently developed
+angioedema attributed to lisinopril, which was promptly discontinued.
+Patient received Metoprolol Succinate for hypertension. Concurrent
+administration of ASA and ticagrelor for acute coronary syndrome. Home
+losartan was continued without complication. Administered Senna 8.6 mg. Home
+docusate sodium was continued without complication. Administered Zestril
+40 mg. Symptoms gradually improved prior to discharge with outpatient
+follow-up arranged.
+
+# ACE-Inhibitor Adverse Reaction:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. Therapy was initiated with Docusate Sodium 100 mg PO for 7 days
+for bowel regimen. After stabilization, Docusate Sodium was restarted. After
+stabilization, Lasix was restarted. During the hospitalization,
+acetylsalicylic acid was temporarily held. Combination therapy with
+Furosemide and Spironolactone for ascites. Patient remained hemodynamically
+stable on this regimen at the time of discharge.
+
+# Coronary Artery Disease:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+Prior to discharge, KCl was resumed at baseline. Patient was treated with
+Tylenol 1000 mg q6h PRN. After stabilization, Prilosec was restarted. The
+patient tolerated Zestril well throughout the stay. During the
+hospitalization, carvedilol was temporarily held. Laboratory parameters
+trended favorably and outpatient monitoring was scheduled.
+
+# Electrolyte Repletion:
+Followed closely by the primary medical team with specialist input as
+needed. Therapy was initiated with Heparin Sodium 1000 unit/mL intravenously.
+Patient received Lasix for acute decompensated heart failure. The patient
+tolerated Tylenol well throughout the stay. The patient tolerated K-Dur well
+throughout the stay. The patient tolerated statin well throughout the stay.
+Combination therapy with Lasix and Toprol XL for heart failure. The patient
+received senna and docusate sodium for constipation. The patient received
+KCl and MgSO4 for electrolyte repletion. Tolerated inpatient adjustments
+well and cleared for home transition.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+1. Prilosec 20 mg PO DAILY
+2. Protonix 40 mg DAILY
+3. Docusate Sodium 100 mg DAILY
+4. Furosemide 20 mg PO BID
+5. Statin 40 mg DAILY
+6. Amlodipine 10 mg PO DAILY
+7. Coreg 3.125 mg Tablet oral BID
+8. ASA
+9. Lisinopril 5 mg PO
+
+Discharge Medications:
+1. Docusate Sodium 100 mg Capsule Sig: One (1) Capsule PO DAILY (Daily).
+Disp:*20 Capsule(s)* Refills:*2*
+2. Senna 8.6 mg Tablet Sig: Two (2) Tablet PO QHS (at bedtime) as needed for bowel regimen.
+Disp:*30 Tablet(s)* Refills:*2*
+3. Acetaminophen 1000 mg Tablet Sig: Two (2) Tablet PO Q6H:PRN for headache.
+Disp:*90 Tablet(s)* Refills:*0*
+4. Synthroid 75 mcg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*0*
+5. Potassium Chloride 10 mEq Tablet Extended Release Sig: One (1) Tablet Extended Release PO DAILY (Daily) for potassium repletion.
+Disp:*14 Tablet(s)* Refills:*3*
+6. Losartan 100 mg Tablet Sig: One (1) Tablet PO BID (2 times a day).
+Disp:*14 Tablet(s)* Refills:*0*
+7. Furosemide 80 mg Tablet Sig: Two (2) PO DAILY (Daily) for acute decompensated heart failure.
+Disp:*60 Tablet(s)* Refills:*0*
+8. Carvedilol 12.5 mg Tablet Sig: One (1) Tablet PO BID (2 times a day).
+Disp:*20 Tablet(s)* Refills:*1*
+9. ASA 81 mg Tablet, Chewable Sig: 1 Tablet, Chewable PO DAILY (Daily).
+Disp:*20 Tablet, Chewable(s)* Refills:*3*
+10. Lipitor 20 mg Tablet Sig: One (1) Tablet PO QHS (once a day (at bedtime)).
+Disp:*20 Tablet(s)* Refills:*0*
+11. Polyethylene Glycol 17 g Powder Packet Sig: One (1) PO DAILY (Daily) for constipation.
+Disp:*14 Packet(s)* Refills:*1*
+12. Omeprazole 20 mg Capsule, Delayed Release Sig: One (1) PO DAILY (Daily).
+Disp:*60 Capsule(s)* Refills:*0*
+
+Discharge Disposition:
+Home
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Acute on chronic decompensated systolic heart failure
+
+Secondary Diagnoses:
+Hypertension
+Coronary artery disease
+Drug-induced cough
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 9751**], you were admitted to [**Hospital1
+18**] for acute on chronic systolic heart failure. Your condition improved
+with medical management and you are now ready for discharge. Please seek
+immediate medical attention if you experience worsening shortness of breath,
+chest pain, dizziness, fever, new rash, or unusual bleeding. Bring an
+updated list of all medications to every outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 5401**], MD Phone:[**Telephone/Fax (1) 8840**] Date/Time:[**2123-5-21**] 9:00
+
+
+                             [**First Name8 (NamePattern2) 992**] [**Last Name (NamePattern1) 5363**] MD [**MD Number(2) 1764**]
+
+Completed by:[**2123-5-14**]

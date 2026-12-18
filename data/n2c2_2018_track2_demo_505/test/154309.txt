@@ -1,0 +1,190 @@
+Admission Date:  [**2185-10-1**]              Discharge Date:   [**2185-10-7**]
+
+Date of Birth:   [**2124-3-18**]             Sex:   M
+
+Service: ONCOLOGY
+
+Allergies:
+Iodine; Iodine Containing - Contrast Media (Anaphylaxis)
+
+Attending:[**First Name3 (LF) 9061**]
+Chief Complaint:
+Malaise and rigors
+
+Major Surgical or Invasive Procedure:
+Port-a-cath access
+
+History of Present Illness:
+61 yo male with PMH significant for Breast adenocarcinoma, Hypertension, and
+Deep vein thrombosis who presented to the [**Hospital1 61**] ED with
+intractable nausea, vomiting, and fever consistent with febrile neutropenia.
+Symptoms began 2 days prior to admission and progressively worsened. In the
+ED, initial vital signs were notable for T 98.7, BP 102/88, HR 90, RR 22, O2
+sat 92% on RA. Patient was treated with Cefepime for febrile neutropenia.
+Therapy was initiated with Vancomycin 1.25 g for 10 days for osteomyelitis.
+Prior to presentation, the patient had taken Decadron earlier that morning.
+On review of systems, the patient denied chest trauma, hemoptysis, or focal
+visual changes. Patient was admitted to the medical floor for further
+evaluation and management.
+
+Past Medical History:
+1. Hypertension
+2. Chemotherapy-induced nausea
+3. Diffuse large B-cell lymphoma
+4. Deep vein thrombosis
+5. Breast adenocarcinoma
+
+Social History:
+Lives with spouse; retired schoolteacher. Never smoked. Occasional glass of
+wine on weekends. Denies IVDU.
+
+Family History:
+Non-contributory for premature coronary disease or malignancy.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 97.6 BP 116/75 HR 111 RR 24 O2 sat 92% on RA
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.5 BP 121/66 HR 69 RR 14 O2 sat 98% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2185-10-1**] 06:17AM BLOOD WBC-0.8* RBC-3.05 Hgb-9.2* Hct-27.6* MCV-86 MCH-29.0 MCHC-33.6 RDW-13.4 Plt Ct-357
+[**2185-10-1**] 06:28AM BLOOD Glucose-195* UreaN-16 Creat-1.3* Na-136 K-4.3 Cl-100 HCO3-26 AnGap-10
+[**2185-10-7**] 06:15AM BLOOD WBC-4.5 Hgb-9.2 Plt Ct-357 Creat-0.9 K-4.3
+
+IMAGING:
+CT Chest/Abdomen/Pelvis: No focal abscess or pneumonia; stable lymphadenopathy.
+
+MICROBIOLOGY:
+Blood cultures x2 (peripheral and port): No growth at 48 hours.
+
+Brief Hospital Course:
+61 yo male admitted to the ONCOLOGY service with febrile neutropenia.
+
+# Febrile Neutropenia:
+Patient presented with clinical and laboratory evidence of febrile
+neutropenia. Hemodynamics and volume status were monitored serially
+throughout the admission. During hospitalization, the patient experienced
+hyperglycemia induced by dexamethasone, prompting discontinuation.
+Administered Decadron 4 mg IV daily for chemotherapy-induced nausea. The
+patient received senna and Colace for constipation. During the
+hospitalization, Filgrastim was temporarily held. Combination therapy with
+Zovirax and Diflucan for opportunistic infection prophylaxis. Laboratory
+parameters trended favorably and outpatient monitoring was scheduled.
+
+# Antimicrobial Prophylaxis:
+Followed closely by the primary medical team with specialist input as
+needed. The patient subsequently developed rash attributed to cefepime, prompting discontinuation.
+Regimen included Fluconazole for fungal prophylaxis. During the
+hospitalization, normal saline was temporarily held. After stabilization,
+levofloxacin was restarted. The patient completed Senokot and
+docusate sodium for 14 days. The patient completed Zovirax and Diflucan for
+14 days. Patient was maintained on ACE inhibitor and furosemide daily.
+Tolerated inpatient adjustments well and cleared for home transition.
+
+# Chemotherapy-Induced Nausea:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. Clinical course was complicated by transaminitis induced by
+Diflucan, which was promptly discontinued. Therapy was initiated with G-CSF
+480 mcg subcutaneously daily. Administered Acyclovir 800 mg TID for
+viral reactivation prophylaxis. Prior to discharge, dexamethasone was
+resumed at baseline. After stabilization, Omeprazole was restarted. The
+patient completed Vancomycin and Zosyn for 7 days. Symptoms gradually
+improved prior to discharge with outpatient follow-up arranged.
+
+# Anticoagulation:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. Patient was treated with Zofran for chemotherapy-induced nausea.
+Regimen included 0.9% Sodium Chloride IV. Serum levels and clinical response
+to Omeprazole were monitored closely. Clinical course was complicated by
+loose stools attributed to Colace, which was promptly discontinued. After
+stabilization, Zestril was restarted. During the hospitalization, Apixaban
+was temporarily held. Patient remained hemodynamically stable on this
+regimen at the time of discharge.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Apixaban 2.5 mg Tablet oral BID
+2. Zovirax 800 mg Tablet PO
+3. Dexamethasone 6 mg DAILY
+4. MVI Tablet One (1)
+5. Lisinopril 5 mg tablet PO QD
+6. Fluconazole 400 mg PO DAILY
+7. Zofran 4 mg PO Q6H:PRN
+8. Prilosec 40 mg DAILY
+9. Furosemide 80 mg Tablet PO DAILY
+
+Discharge Medications:
+1. Omeprazole 20 mg Capsule, Delayed Release Sig: 1 PO DAILY (Daily) for GI prophylaxis.
+Disp:*60 Capsule(s)* Refills:*3*
+2. Levofloxacin 750 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*3*
+3. Zovirax 400 mg Tablet Sig: 1 Tablet PO BID (2 times a day) for herpes zoster.
+Disp:*30 Tablet(s)* Refills:*3*
+4. Dexamethasone 6 mg Tablet Sig: 4 mg Tablet IV Q6H (every 6 hours).
+Disp:*20 Tablet(s)* Refills:*2*
+5. Fluconazole 400 mg Tablet Sig: 1 Tablet PO DAILY (Daily) for candiduria.
+Disp:*20 Tablet(s)* Refills:*2*
+6. Apixaban 2.5 mg Tablet Sig: 1 Tablet PO BID (2 times a day).
+Disp:*90 Tablet(s)* Refills:*0*
+7. Docusate Sodium 100 mg Capsule Sig: 1 PO DAILY (Daily).
+Disp:*60 Capsule(s)* Refills:*2*
+8. Folate 1 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*3*
+9. Zofran 8 mg Tablet Sig: 4 mg Tablet PO Q8H:PRN for 5 days.
+Disp:*20 Tablet(s)* Refills:*3*
+
+Discharge Disposition:
+Home
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Febrile neutropenia
+
+Secondary Diagnoses:
+Oral candidiasis
+Antifungal-associated transaminitis
+DVT
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 2412**], you were admitted to [**Hospital1
+18**] for febrile neutropenia. Your condition improved with medical
+management and you are now ready for discharge. Your dose of Diflucan was
+adjusted during this admission. Do not resume Dexamethasone until cleared by
+your primary care physician. Your dose of Zofran was adjusted during this
+admission. Your dose of Levaquin was adjusted during this admission. Please
+seek immediate medical attention if you experience worsening shortness of
+breath, chest pain, dizziness, fever, new rash, or unusual bleeding. Bring
+an updated list of all medications to every outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 7223**], MD Phone:[**Telephone/Fax (1) 3872**] Date/Time:[**2185-10-14**] 9:00
+
+
+                             [**First Name8 (NamePattern2) 366**] [**Last Name (NamePattern1) 6847**] MD [**MD Number(2) 2323**]
+
+Completed by:[**2185-10-7**]

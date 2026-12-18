@@ -1,0 +1,180 @@
+Admission Date:  [**2122-6-19**]              Discharge Date:   [**2122-6-30**]
+
+Date of Birth:   [**2037-6-25**]             Sex:   M
+
+Service: MEDICINE
+
+Allergies:
+Morphine (Pruritus)
+
+Attending:[**First Name3 (LF) 6045**]
+Chief Complaint:
+Acute agitation, psychosis, and neck dystonia
+
+Major Surgical or Invasive Procedure:
+None
+
+History of Present Illness:
+85 yo male with PMH significant for Hypothyroidism, Bipolar I disorder, and
+Hypertension who presented to the [**Hospital1 29**] ED with delirium and
+hallucinations consistent with acute psychotic agitation complicated by
+extrapyramidal symptoms. Symptoms began 5 days prior to admission and
+progressively worsened. In the ED, initial vital signs were notable for T
+97.7, BP 164/68, HR 117, RR 25, O2 sat 99% on 4L NC. Therapy was initiated
+with Haldol 0.5 mg PO for 3 days for acute psychosis. Administered Ativan
+2 mg PO for 5 days. Outpatient records noted recent adherence to Cogentin.
+Outpatient records noted recent adherence to haloperidol. Home lorazepam was
+last taken the evening before admission. On review of systems, the patient
+denied chest trauma, hemoptysis, or focal visual changes. Patient was
+admitted to the medical floor for further evaluation and management.
+
+Past Medical History:
+1. Bipolar I disorder
+2. Schizophrenia
+3. Hypertension
+4. Tobacco use disorder
+5. Major depressive disorder
+6. Hypothyroidism
+
+Social History:
+Lives with family; works in construction. Drinks 2-3 beers on weekends; 15
+pack-year smoking history, quit 2 years ago.
+
+Family History:
+Sister with rheumatoid arthritis; father with coronary artery disease s/p
+CABG.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 98.3 BP 136/60 HR 84 RR 18 O2 sat 95% on 2L NC
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.2 BP 133/67 HR 81 RR 14 O2 sat 97% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2122-6-19**] 06:37AM BLOOD WBC-10.0 RBC-4.60 Hgb-13.8 Hct-41.6 MCV-84 MCH-28.3 MCHC-34.5 RDW-13.7 Plt Ct-304
+[**2122-6-19**] 06:53AM BLOOD Glucose-178* UreaN-21* Creat-1.4* Na-133 K-4.4 Cl-105 HCO3-26 AnGap-2
+[**2122-6-30**] 06:15AM BLOOD WBC-7.0 Hgb-13.8 Plt Ct-304 Creat-1.0 K-4.4
+
+IMAGING:
+CT Head: Normal brain parenchyma, no acute intracranial abnormality.
+
+MICROBIOLOGY:
+Urine toxicology screen: Negative for illicit substances.
+
+Brief Hospital Course:
+85 yo male admitted to the MEDICINE service with acute psychotic agitation
+complicated by extrapyramidal symptoms.
+
+# Acute Psychosis / Agitation:
+Patient presented with clinical and laboratory evidence of acute psychotic
+agitation complicated by extrapyramidal symptoms. Hemodynamics and volume
+status were monitored serially throughout the admission. The patient
+subsequently developed torticollis secondary to Haloperidol, prompting discontinuation.
+Empiric therapy with oxycodone and Acetaminophen for post-operative pain.
+After stabilization, docusate sodium was restarted. Regimen was transitioned
+to PO senna and docusate sodium. Symptoms gradually improved prior to
+discharge with outpatient follow-up arranged.
+
+# Extrapyramidal Symptoms:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. Clinical course was complicated by coarse hand tremor induced by
+Lithium Carbonate; offending agent was stopped. Therapy was initiated with
+Quetiapine 1. Home lisinopril was continued without complication.
+Combination therapy with Zestril and Coreg for heart failure. Patient
+remained hemodynamically stable on this regimen at the time of discharge.
+
+# Mood Stabilizer Toxicity:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+The patient subsequently developed orthostasis induced by Seroquel, prompting discontinuation.
+Therapy was initiated with Benztropine 2 mg PO twice daily for
+acute dystonia. Clinical course was complicated by insomnia attributed to
+Sertraline, which was promptly discontinued. Serum levels and clinical
+response to NS were monitored closely. Laboratory parameters trended
+favorably and outpatient monitoring was scheduled.
+
+# Medical Comorbidities:
+Followed closely by the primary medical team with specialist input as
+needed. Serum levels and clinical response to Zyprexa were monitored
+closely. Empiric therapy with Zestril and Coreg for heart failure. On
+clinical evaluation, the patient manifested QTc prolongation attributed to
+Haldol and Seroquel, both of which were held. Tolerated inpatient
+adjustments well and cleared for home transition.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+1. Quetiapine 25 mg Tablet PO QHS
+2. Lithium 450 mg BID
+3. Sertraline 100 mg PO DAILY
+4. Lisinopril 5 mg PO QD
+5. Benztropine 2 mg Tablet ONCE
+6. Synthroid 125 mcg PO
+7. Zyprexa 10 mg PO DAILY
+
+Discharge Medications:
+1. Cogentin 2 mg Tablet Sig: One (1) Tablet PO BID (2 times a day).
+Disp:*60 Tablet(s)* Refills:*1*
+2. Synthroid 75 mcg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*3*
+3. Zoloft 50 mg Tablet Sig: 1 Tablet PO DAILY (Daily) for anxiety.
+Disp:*60 Tablet(s)* Refills:*0*
+4. Docusate Sodium 100 mg Capsule Sig: 1 Capsule PO BID (2 times a day).
+Disp:*14 Capsule(s)* Refills:*1*
+5. ACE inhibitor 40 mg Tablet Sig: Two (2) Tablet PO DAILY (Daily) for heart failure.
+Disp:*14 Tablet(s)* Refills:*3*
+6. Quetiapine 100 mg Tablet Sig: One (1) Tablet PO BID (2 times a day) for delirium.
+Disp:*20 Tablet(s)* Refills:*0*
+7. Olanzapine 2.5 mg Tablet Sig: One (1) Tablet PO QHS (at bedtime) for psychosis.
+Disp:*30 Tablet(s)* Refills:*0*
+
+Discharge Disposition:
+Rehab
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Schizophrenia exacerbation with antipsychotic-induced acute dystonia
+
+Secondary Diagnoses:
+Lithium toxicity (resolved)
+Hypothyroidism
+Hypertension
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - requires assistance or aid (walker or cane).
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 7682**], you were admitted to [**Hospital1
+18**] for acute psychotic agitation complicated by extrapyramidal symptoms.
+Your condition improved with medical management and you are now ready for
+discharge. Your dose of Quetiapine was adjusted during this admission.
+Please seek immediate medical attention if you experience worsening
+shortness of breath, chest pain, dizziness, fever, new rash, or unusual
+bleeding. Bring an updated list of all medications to every outpatient
+clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 6536**], MD Phone:[**Telephone/Fax (1) 6491**] Date/Time:[**2122-6-28**] 10:00
+
+
+                             [**First Name8 (NamePattern2) 308**] [**Last Name (NamePattern1) 4001**] MD [**MD Number(2) 9503**]
+
+Completed by:[**2122-6-30**]

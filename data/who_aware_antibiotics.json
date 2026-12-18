@@ -1,0 +1,1617 @@
+{
+  "title": "WHO AWaRe classification of antibiotics, 2025",
+  "source": "https://www.who.int/publications/i/item/B09489",
+  "download": "https://iris.who.int/server/api/core/bitstreams/a8c53afc-fa43-4883-9a59-21a9e069f40c/content",
+  "sheet": "AWaRe classification 2025",
+  "source_sha256": "2a885c92306f9865b16b6242ab51ac01bf8ee8b1f2470aa95f05c3fe4ea2907c",
+  "entries": [
+    {
+      "name": "Amikacin",
+      "category": "Access",
+      "atc": "J01GB06",
+      "source_row": 5
+    },
+    {
+      "name": "Amoxicillin",
+      "category": "Access",
+      "atc": "J01CA04",
+      "source_row": 6
+    },
+    {
+      "name": "Amoxicillin/clavulanic-acid",
+      "category": "Access",
+      "atc": "J01CR02",
+      "source_row": 7
+    },
+    {
+      "name": "Amoxicillin/sulbactam",
+      "category": "Access",
+      "atc": "J01CR02",
+      "source_row": 8
+    },
+    {
+      "name": "Ampicillin",
+      "category": "Access",
+      "atc": "J01CA01 ",
+      "source_row": 9
+    },
+    {
+      "name": "Ampicillin/sulbactam",
+      "category": "Access",
+      "atc": "J01CR01",
+      "source_row": 10
+    },
+    {
+      "name": "Arbekacin",
+      "category": "Watch",
+      "atc": "J01GB12",
+      "source_row": 11
+    },
+    {
+      "name": "Aspoxicillin",
+      "category": "Watch",
+      "atc": "J01CA19",
+      "source_row": 12
+    },
+    {
+      "name": "Azanidazole",
+      "category": "Access",
+      "atc": "P01AB04",
+      "source_row": 13
+    },
+    {
+      "name": "Azidocillin",
+      "category": "Access",
+      "atc": "J01CE04",
+      "source_row": 14
+    },
+    {
+      "name": "Azithromycin",
+      "category": "Watch",
+      "atc": "J01FA10",
+      "source_row": 15
+    },
+    {
+      "name": "Azlocillin",
+      "category": "Watch",
+      "atc": "J01CA09",
+      "source_row": 16
+    },
+    {
+      "name": "Aztreonam",
+      "category": "Reserve",
+      "atc": "J01DF01",
+      "source_row": 17
+    },
+    {
+      "name": "Aztreonam/avibactam",
+      "category": "Reserve",
+      "atc": "J01DF51",
+      "source_row": 18
+    },
+    {
+      "name": "Bacampicillin",
+      "category": "Access",
+      "atc": "J01CA06",
+      "source_row": 19
+    },
+    {
+      "name": "Bekanamycin",
+      "category": "Watch",
+      "atc": "J01GB13",
+      "source_row": 20
+    },
+    {
+      "name": "Benzathine-benzylpenicillin",
+      "category": "Access",
+      "atc": "J01CE08",
+      "source_row": 21
+    },
+    {
+      "name": "Benzathine-phenoxymethylpenicillin",
+      "category": "Access",
+      "atc": "J01CE10",
+      "source_row": 22
+    },
+    {
+      "name": "Benzylpenicillin",
+      "category": "Access",
+      "atc": "J01CE01",
+      "source_row": 23
+    },
+    {
+      "name": "Biapenem",
+      "category": "Watch",
+      "atc": "J01DH05",
+      "source_row": 24
+    },
+    {
+      "name": "Brodimoprim",
+      "category": "Access",
+      "atc": "J01EA02",
+      "source_row": 25
+    },
+    {
+      "name": "Carbenicillin",
+      "category": "Watch",
+      "atc": "J01CA03",
+      "source_row": 26
+    },
+    {
+      "name": "Carindacillin",
+      "category": "Watch",
+      "atc": "J01CA05",
+      "source_row": 27
+    },
+    {
+      "name": "Carumonam",
+      "category": "Reserve",
+      "atc": "J01DF02",
+      "source_row": 28
+    },
+    {
+      "name": "Cefacetrile",
+      "category": "Access",
+      "atc": "J01DB10",
+      "source_row": 29
+    },
+    {
+      "name": "Cefaclor",
+      "category": "Watch",
+      "atc": "J01DC04",
+      "source_row": 30
+    },
+    {
+      "name": "Cefadroxil",
+      "category": "Access",
+      "atc": "J01DB05",
+      "source_row": 31
+    },
+    {
+      "name": "Cefalexin",
+      "category": "Access",
+      "atc": "J01DB01",
+      "source_row": 32
+    },
+    {
+      "name": "Cefaloridine",
+      "category": "Access",
+      "atc": "J01DB02",
+      "source_row": 33
+    },
+    {
+      "name": "Cefalotin",
+      "category": "Access",
+      "atc": "J01DB03",
+      "source_row": 34
+    },
+    {
+      "name": "Cefamandole",
+      "category": "Watch",
+      "atc": "J01DC03",
+      "source_row": 35
+    },
+    {
+      "name": "Cefapirin",
+      "category": "Access",
+      "atc": "J01DB08",
+      "source_row": 36
+    },
+    {
+      "name": "Cefatrizine",
+      "category": "Access",
+      "atc": "J01DB07",
+      "source_row": 37
+    },
+    {
+      "name": "Cefazedone",
+      "category": "Access",
+      "atc": "J01DB06",
+      "source_row": 38
+    },
+    {
+      "name": "Cefazolin",
+      "category": "Access",
+      "atc": "J01DB04",
+      "source_row": 39
+    },
+    {
+      "name": "Cefbuperazone",
+      "category": "Watch",
+      "atc": "J01DC13",
+      "source_row": 40
+    },
+    {
+      "name": "Cefcapene-pivoxil",
+      "category": "Watch",
+      "atc": "J01DD17",
+      "source_row": 41
+    },
+    {
+      "name": "Cefdinir",
+      "category": "Watch",
+      "atc": "J01DD15",
+      "source_row": 42
+    },
+    {
+      "name": "Cefditoren-pivoxil",
+      "category": "Watch",
+      "atc": "J01DD16",
+      "source_row": 43
+    },
+    {
+      "name": "Cefepime",
+      "category": "Watch",
+      "atc": "J01DE01",
+      "source_row": 44
+    },
+    {
+      "name": "Cefetamet-pivoxil",
+      "category": "Watch",
+      "atc": "J01DD10",
+      "source_row": 45
+    },
+    {
+      "name": "Cefiderocol",
+      "category": "Reserve",
+      "atc": "J01DI04",
+      "source_row": 46
+    },
+    {
+      "name": "Cefixime",
+      "category": "Watch",
+      "atc": "J01DD08",
+      "source_row": 47
+    },
+    {
+      "name": "Cefmenoxime",
+      "category": "Watch",
+      "atc": "J01DD05",
+      "source_row": 48
+    },
+    {
+      "name": "Cefmetazole",
+      "category": "Watch",
+      "atc": "J01DC09",
+      "source_row": 49
+    },
+    {
+      "name": "Cefminox",
+      "category": "Watch",
+      "atc": "J01DC12",
+      "source_row": 50
+    },
+    {
+      "name": "Cefodizime",
+      "category": "Watch",
+      "atc": "J01DD09",
+      "source_row": 51
+    },
+    {
+      "name": "Cefonicid",
+      "category": "Watch",
+      "atc": "J01DC06",
+      "source_row": 52
+    },
+    {
+      "name": "Cefoperazone",
+      "category": "Watch",
+      "atc": "J01DD12",
+      "source_row": 53
+    },
+    {
+      "name": "Ceforanide",
+      "category": "Watch",
+      "atc": "J01DC11",
+      "source_row": 54
+    },
+    {
+      "name": "Cefoselis",
+      "category": "Watch",
+      "atc": "not assigned",
+      "source_row": 55
+    },
+    {
+      "name": "Cefotaxime",
+      "category": "Watch",
+      "atc": "J01DD01",
+      "source_row": 56
+    },
+    {
+      "name": "Cefotetan",
+      "category": "Watch",
+      "atc": "J01DC05",
+      "source_row": 57
+    },
+    {
+      "name": "Cefotiam",
+      "category": "Watch",
+      "atc": "J01DC07",
+      "source_row": 58
+    },
+    {
+      "name": "Cefoxitin",
+      "category": "Watch",
+      "atc": "J01DC01",
+      "source_row": 59
+    },
+    {
+      "name": "Cefozopran",
+      "category": "Watch",
+      "atc": "J01DE03",
+      "source_row": 60
+    },
+    {
+      "name": "Cefpiramide",
+      "category": "Watch",
+      "atc": "J01DD11",
+      "source_row": 61
+    },
+    {
+      "name": "Cefpirome",
+      "category": "Watch",
+      "atc": "J01DE02",
+      "source_row": 62
+    },
+    {
+      "name": "Cefpodoxime-proxetil",
+      "category": "Watch",
+      "atc": "J01DD13",
+      "source_row": 63
+    },
+    {
+      "name": "Cefprozil",
+      "category": "Watch",
+      "atc": "J01DC10",
+      "source_row": 64
+    },
+    {
+      "name": "Cefradine",
+      "category": "Access",
+      "atc": "J01DB09",
+      "source_row": 65
+    },
+    {
+      "name": "Cefroxadine",
+      "category": "Access",
+      "atc": "J01DB11",
+      "source_row": 66
+    },
+    {
+      "name": "Cefsulodin",
+      "category": "Watch",
+      "atc": "J01DD03",
+      "source_row": 67
+    },
+    {
+      "name": "Ceftaroline-fosamil",
+      "category": "Reserve",
+      "atc": "J01DI02 ",
+      "source_row": 68
+    },
+    {
+      "name": "Ceftazidime",
+      "category": "Watch",
+      "atc": "J01DD02",
+      "source_row": 69
+    },
+    {
+      "name": "Ceftazidime/avibactam",
+      "category": "Reserve",
+      "atc": "J01DD52",
+      "source_row": 70
+    },
+    {
+      "name": "Cefteram-pivoxil",
+      "category": "Watch",
+      "atc": "J01DD18",
+      "source_row": 71
+    },
+    {
+      "name": "Ceftezole",
+      "category": "Access",
+      "atc": "J01DB12",
+      "source_row": 72
+    },
+    {
+      "name": "Ceftibuten",
+      "category": "Watch",
+      "atc": "J01DD14",
+      "source_row": 73
+    },
+    {
+      "name": "Ceftizoxime",
+      "category": "Watch",
+      "atc": "J01DD07",
+      "source_row": 74
+    },
+    {
+      "name": "Ceftobiprole-medocaril",
+      "category": "Reserve",
+      "atc": "J01DI01",
+      "source_row": 75
+    },
+    {
+      "name": "Ceftolozane/tazobactam",
+      "category": "Reserve",
+      "atc": "J01DI54",
+      "source_row": 76
+    },
+    {
+      "name": "Ceftriaxone",
+      "category": "Watch",
+      "atc": "J01DD04",
+      "source_row": 77
+    },
+    {
+      "name": "Cefuroxime",
+      "category": "Watch",
+      "atc": "J01DC02",
+      "source_row": 78
+    },
+    {
+      "name": "Chloramphenicol",
+      "category": "Access",
+      "atc": "J01BA01",
+      "source_row": 79
+    },
+    {
+      "name": "Chlortetracycline",
+      "category": "Watch",
+      "atc": "J01AA03",
+      "source_row": 80
+    },
+    {
+      "name": "Cinoxacin",
+      "category": "Watch",
+      "atc": "J01MB06",
+      "source_row": 81
+    },
+    {
+      "name": "Ciprofloxacin",
+      "category": "Watch",
+      "atc": "J01MA02",
+      "source_row": 82
+    },
+    {
+      "name": "Clarithromycin",
+      "category": "Watch",
+      "atc": "J01FA09",
+      "source_row": 83
+    },
+    {
+      "name": "Clindamycin",
+      "category": "Access",
+      "atc": "J01FF01",
+      "source_row": 84
+    },
+    {
+      "name": "Clofoctol",
+      "category": "Watch",
+      "atc": "J01XX03",
+      "source_row": 85
+    },
+    {
+      "name": "Clometocillin",
+      "category": "Access",
+      "atc": "J01CE07",
+      "source_row": 86
+    },
+    {
+      "name": "Clomocycline",
+      "category": "Watch",
+      "atc": "J01AA11",
+      "source_row": 87
+    },
+    {
+      "name": "Cloxacillin",
+      "category": "Access",
+      "atc": "J01CF02",
+      "source_row": 88
+    },
+    {
+      "name": "Colistin_IV",
+      "category": "Reserve",
+      "atc": "J01XB01",
+      "source_row": 89
+    },
+    {
+      "name": "Colistin_oral",
+      "category": "Reserve",
+      "atc": "A07AA10",
+      "source_row": 90
+    },
+    {
+      "name": "Dalbavancin",
+      "category": "Reserve",
+      "atc": "J01XA04",
+      "source_row": 91
+    },
+    {
+      "name": "Dalfopristin/quinupristin",
+      "category": "Reserve",
+      "atc": "J01FG02",
+      "source_row": 92
+    },
+    {
+      "name": "Daptomycin",
+      "category": "Reserve",
+      "atc": "J01XX09",
+      "source_row": 93
+    },
+    {
+      "name": "Delafloxacin",
+      "category": "Watch",
+      "atc": "J01MA23",
+      "source_row": 94
+    },
+    {
+      "name": "Demeclocycline",
+      "category": "Watch",
+      "atc": "J01AA01",
+      "source_row": 95
+    },
+    {
+      "name": "Dibekacin",
+      "category": "Watch",
+      "atc": "J01GB09",
+      "source_row": 96
+    },
+    {
+      "name": "Dicloxacillin",
+      "category": "Access",
+      "atc": "J01CF01",
+      "source_row": 97
+    },
+    {
+      "name": "Dirithromycin",
+      "category": "Watch",
+      "atc": "J01FA13",
+      "source_row": 98
+    },
+    {
+      "name": "Doripenem",
+      "category": "Watch",
+      "atc": "J01DH04",
+      "source_row": 99
+    },
+    {
+      "name": "Doxycycline",
+      "category": "Access",
+      "atc": "J01AA02",
+      "source_row": 100
+    },
+    {
+      "name": "Enoxacin",
+      "category": "Watch",
+      "atc": "J01MA04",
+      "source_row": 101
+    },
+    {
+      "name": "Epicillin",
+      "category": "Access",
+      "atc": "J01CA07",
+      "source_row": 102
+    },
+    {
+      "name": "Eravacycline",
+      "category": "Reserve",
+      "atc": "J01AA13",
+      "source_row": 103
+    },
+    {
+      "name": "Ertapenem",
+      "category": "Watch",
+      "atc": "J01DH03",
+      "source_row": 104
+    },
+    {
+      "name": "Erythromycin",
+      "category": "Watch",
+      "atc": "J01FA01",
+      "source_row": 105
+    },
+    {
+      "name": "Faropenem",
+      "category": "Reserve",
+      "atc": "J01DI03",
+      "source_row": 106
+    },
+    {
+      "name": "Fidaxomicin",
+      "category": "Watch",
+      "atc": "A07AA12",
+      "source_row": 107
+    },
+    {
+      "name": "Fleroxacin",
+      "category": "Watch",
+      "atc": "J01MA08",
+      "source_row": 108
+    },
+    {
+      "name": "Flomoxef",
+      "category": "Watch",
+      "atc": "J01DC14",
+      "source_row": 109
+    },
+    {
+      "name": "Flucloxacillin",
+      "category": "Access",
+      "atc": "J01CF05",
+      "source_row": 110
+    },
+    {
+      "name": "Flumequine",
+      "category": "Watch",
+      "atc": "J01MB07",
+      "source_row": 111
+    },
+    {
+      "name": "Flurithromycin",
+      "category": "Watch",
+      "atc": "J01FA14",
+      "source_row": 112
+    },
+    {
+      "name": "Fosfomycin_IV",
+      "category": "Reserve",
+      "atc": "J01XX01",
+      "source_row": 113
+    },
+    {
+      "name": "Fosfomycin_oral",
+      "category": "Watch",
+      "atc": "J01XX01",
+      "source_row": 114
+    },
+    {
+      "name": "Furazidin",
+      "category": "Access",
+      "atc": "J01XE03",
+      "source_row": 115
+    },
+    {
+      "name": "Fusidic-acid",
+      "category": "Watch",
+      "atc": "J01XC01",
+      "source_row": 116
+    },
+    {
+      "name": "Garenoxacin",
+      "category": "Watch",
+      "atc": "J01MA19",
+      "source_row": 117
+    },
+    {
+      "name": "Gatifloxacin",
+      "category": "Watch",
+      "atc": "J01MA16",
+      "source_row": 118
+    },
+    {
+      "name": "Gemifloxacin",
+      "category": "Watch",
+      "atc": "J01MA15",
+      "source_row": 119
+    },
+    {
+      "name": "Gentamicin",
+      "category": "Access",
+      "atc": "J01GB03",
+      "source_row": 120
+    },
+    {
+      "name": "Gepotidacin",
+      "category": "Watch",
+      "atc": "J01XX13",
+      "source_row": 121
+    },
+    {
+      "name": "Grepafloxacin",
+      "category": "Watch",
+      "atc": "J01MA11",
+      "source_row": 122
+    },
+    {
+      "name": "Hetacillin",
+      "category": "Access",
+      "atc": "J01CA18",
+      "source_row": 123
+    },
+    {
+      "name": "Iclaprim",
+      "category": "Reserve",
+      "atc": "J01EA03",
+      "source_row": 124
+    },
+    {
+      "name": "Imipenem/cilastatin",
+      "category": "Watch",
+      "atc": "J01DH51",
+      "source_row": 125
+    },
+    {
+      "name": "Imipenem/cilastatin/relebactam",
+      "category": "Reserve",
+      "atc": "J01DH56",
+      "source_row": 126
+    },
+    {
+      "name": "Isepamicin",
+      "category": "Watch",
+      "atc": "J01GB11",
+      "source_row": 127
+    },
+    {
+      "name": "Josamycin",
+      "category": "Watch",
+      "atc": "J01FA07",
+      "source_row": 128
+    },
+    {
+      "name": "Kanamycin_IV",
+      "category": "Watch",
+      "atc": "J01GB04",
+      "source_row": 129
+    },
+    {
+      "name": "Kanamycin_oral",
+      "category": "Watch",
+      "atc": "A07AA08",
+      "source_row": 130
+    },
+    {
+      "name": "Lascufloxacin",
+      "category": "Watch",
+      "atc": "J01MA25",
+      "source_row": 131
+    },
+    {
+      "name": "Latamoxef",
+      "category": "Watch",
+      "atc": "J01DD06",
+      "source_row": 132
+    },
+    {
+      "name": "Lefamulin",
+      "category": "Reserve",
+      "atc": "J01XX12",
+      "source_row": 133
+    },
+    {
+      "name": "Levofloxacin",
+      "category": "Watch",
+      "atc": "J01MA12",
+      "source_row": 134
+    },
+    {
+      "name": "Levonadifloxacin",
+      "category": "Watch",
+      "atc": "J01MA24",
+      "source_row": 135
+    },
+    {
+      "name": "Lincomycin",
+      "category": "Watch",
+      "atc": "J01FF02",
+      "source_row": 136
+    },
+    {
+      "name": "Linezolid",
+      "category": "Reserve",
+      "atc": "J01XX08",
+      "source_row": 137
+    },
+    {
+      "name": "Lomefloxacin",
+      "category": "Watch",
+      "atc": "J01MA07",
+      "source_row": 138
+    },
+    {
+      "name": "Loracarbef",
+      "category": "Watch",
+      "atc": "J01DC08",
+      "source_row": 139
+    },
+    {
+      "name": "Lymecycline",
+      "category": "Watch",
+      "atc": "J01AA04",
+      "source_row": 140
+    },
+    {
+      "name": "Mecillinam",
+      "category": "Access",
+      "atc": "J01CA11",
+      "source_row": 141
+    },
+    {
+      "name": "Meropenem",
+      "category": "Watch",
+      "atc": "J01DH02",
+      "source_row": 142
+    },
+    {
+      "name": "Meropenem/vaborbactam",
+      "category": "Reserve",
+      "atc": "J01DH52",
+      "source_row": 143
+    },
+    {
+      "name": "Metacycline",
+      "category": "Watch",
+      "atc": "J01AA05",
+      "source_row": 144
+    },
+    {
+      "name": "Metampicillin",
+      "category": "Access",
+      "atc": "J01CA14",
+      "source_row": 145
+    },
+    {
+      "name": "Meticillin",
+      "category": "Access",
+      "atc": "J01CF03",
+      "source_row": 146
+    },
+    {
+      "name": "Metronidazole_IV",
+      "category": "Access",
+      "atc": "J01XD01",
+      "source_row": 147
+    },
+    {
+      "name": "Metronidazole_oral",
+      "category": "Access",
+      "atc": "P01AB01",
+      "source_row": 148
+    },
+    {
+      "name": "Mezlocillin",
+      "category": "Watch",
+      "atc": "J01CA10",
+      "source_row": 149
+    },
+    {
+      "name": "Micronomicin",
+      "category": "Watch",
+      "atc": "not assigned",
+      "source_row": 150
+    },
+    {
+      "name": "Midecamycin",
+      "category": "Watch",
+      "atc": "J01FA03",
+      "source_row": 151
+    },
+    {
+      "name": "Minocycline_IV",
+      "category": "Reserve",
+      "atc": "J01AA08",
+      "source_row": 152
+    },
+    {
+      "name": "Minocycline_oral",
+      "category": "Watch",
+      "atc": "J01AA08",
+      "source_row": 153
+    },
+    {
+      "name": "Miocamycin",
+      "category": "Watch",
+      "atc": "J01FA11",
+      "source_row": 154
+    },
+    {
+      "name": "Moxifloxacin",
+      "category": "Watch",
+      "atc": "J01MA14",
+      "source_row": 155
+    },
+    {
+      "name": "Nafcillin",
+      "category": "Access",
+      "atc": "J01CF06",
+      "source_row": 156
+    },
+    {
+      "name": "Nalidixic-acid",
+      "category": "Watch",
+      "atc": "J01MB02",
+      "source_row": 157
+    },
+    {
+      "name": "Nemonoxacin",
+      "category": "Watch",
+      "atc": "J01MB08",
+      "source_row": 158
+    },
+    {
+      "name": "Neomycin_IV",
+      "category": "Watch",
+      "atc": "J01GB05",
+      "source_row": 159
+    },
+    {
+      "name": "Neomycin_oral",
+      "category": "Watch",
+      "atc": "A07AA01",
+      "source_row": 160
+    },
+    {
+      "name": "Netilmicin",
+      "category": "Watch",
+      "atc": "J01GB07",
+      "source_row": 161
+    },
+    {
+      "name": "Nifurtoinol",
+      "category": "Access",
+      "atc": "J01XE02",
+      "source_row": 162
+    },
+    {
+      "name": "Nimorazole",
+      "category": "Access",
+      "atc": "P01AB06",
+      "source_row": 163
+    },
+    {
+      "name": "Nitrofurantoin",
+      "category": "Access",
+      "atc": "J01XE01",
+      "source_row": 164
+    },
+    {
+      "name": "Norfloxacin",
+      "category": "Watch",
+      "atc": "J01MA06",
+      "source_row": 165
+    },
+    {
+      "name": "Ofloxacin",
+      "category": "Watch",
+      "atc": "J01MA01",
+      "source_row": 166
+    },
+    {
+      "name": "Oleandomycin",
+      "category": "Watch",
+      "atc": "J01FA05",
+      "source_row": 167
+    },
+    {
+      "name": "Omadacycline",
+      "category": "Reserve",
+      "atc": "J01AA15",
+      "source_row": 168
+    },
+    {
+      "name": "Oritavancin",
+      "category": "Reserve",
+      "atc": "J01XA05",
+      "source_row": 169
+    },
+    {
+      "name": "Ornidazole_IV",
+      "category": "Access",
+      "atc": "J01XD03",
+      "source_row": 170
+    },
+    {
+      "name": "Ornidazole_oral",
+      "category": "Access",
+      "atc": "P01AB03",
+      "source_row": 171
+    },
+    {
+      "name": "Oxacillin",
+      "category": "Access",
+      "atc": "J01CF04",
+      "source_row": 172
+    },
+    {
+      "name": "Oxolinic-acid",
+      "category": "Watch",
+      "atc": "J01MB05",
+      "source_row": 173
+    },
+    {
+      "name": "Oxytetracycline",
+      "category": "Watch",
+      "atc": "J01AA06",
+      "source_row": 174
+    },
+    {
+      "name": "Panipenem",
+      "category": "Watch",
+      "atc": "J01DH55",
+      "source_row": 175
+    },
+    {
+      "name": "Paromomycin_oral",
+      "category": "Watch",
+      "atc": "A07AA06",
+      "source_row": 176
+    },
+    {
+      "name": "Pazufloxacin",
+      "category": "Watch",
+      "atc": "J01MA18",
+      "source_row": 177
+    },
+    {
+      "name": "Pefloxacin",
+      "category": "Watch",
+      "atc": "J01MA03",
+      "source_row": 178
+    },
+    {
+      "name": "Penamecillin",
+      "category": "Access",
+      "atc": "J01CE06",
+      "source_row": 179
+    },
+    {
+      "name": "Penimepicycline",
+      "category": "Watch",
+      "atc": "J01AA10",
+      "source_row": 180
+    },
+    {
+      "name": "Pheneticillin",
+      "category": "Watch",
+      "atc": "J01CE05",
+      "source_row": 181
+    },
+    {
+      "name": "Phenoxymethylpenicillin",
+      "category": "Access",
+      "atc": "J01CE02",
+      "source_row": 182
+    },
+    {
+      "name": "Pipemidic-acid",
+      "category": "Watch",
+      "atc": "J01MB04",
+      "source_row": 183
+    },
+    {
+      "name": "Piperacillin",
+      "category": "Watch",
+      "atc": "J01CA12",
+      "source_row": 184
+    },
+    {
+      "name": "Piperacillin/tazobactam",
+      "category": "Watch",
+      "atc": "J01CR05",
+      "source_row": 185
+    },
+    {
+      "name": "Piromidic-acid",
+      "category": "Watch",
+      "atc": "J01MB03",
+      "source_row": 186
+    },
+    {
+      "name": "Pivampicillin",
+      "category": "Access",
+      "atc": "J01CA02",
+      "source_row": 187
+    },
+    {
+      "name": "Pivmecillinam",
+      "category": "Access",
+      "atc": "J01CA08",
+      "source_row": 188
+    },
+    {
+      "name": "Plazomicin",
+      "category": "Reserve",
+      "atc": "J01GB14",
+      "source_row": 189
+    },
+    {
+      "name": "Polymyxin-B_IV",
+      "category": "Reserve",
+      "atc": "J01XB02",
+      "source_row": 190
+    },
+    {
+      "name": "Polymyxin-B_oral",
+      "category": "Reserve",
+      "atc": "A07AA05",
+      "source_row": 191
+    },
+    {
+      "name": "Pristinamycin",
+      "category": "Watch",
+      "atc": "J01FG01",
+      "source_row": 192
+    },
+    {
+      "name": "Procaine-benzylpenicillin",
+      "category": "Access",
+      "atc": "J01CE09",
+      "source_row": 193
+    },
+    {
+      "name": "Propenidazole",
+      "category": "Access",
+      "atc": "P01AB05",
+      "source_row": 194
+    },
+    {
+      "name": "Propicillin",
+      "category": "Access",
+      "atc": "J01CE03",
+      "source_row": 195
+    },
+    {
+      "name": "Prulifloxacin",
+      "category": "Watch",
+      "atc": "J01MA17",
+      "source_row": 196
+    },
+    {
+      "name": "Ribostamycin",
+      "category": "Watch",
+      "atc": "J01GB10",
+      "source_row": 197
+    },
+    {
+      "name": "Rifabutin",
+      "category": "Watch",
+      "atc": "J04AB04",
+      "source_row": 198
+    },
+    {
+      "name": "Rifampicin",
+      "category": "Watch",
+      "atc": "J04AB02",
+      "source_row": 199
+    },
+    {
+      "name": "Rifamycin_IV",
+      "category": "Watch",
+      "atc": "J04AB03",
+      "source_row": 200
+    },
+    {
+      "name": "Rifamycin_oral",
+      "category": "Watch",
+      "atc": "A07AA13",
+      "source_row": 201
+    },
+    {
+      "name": "Rifaximin",
+      "category": "Watch",
+      "atc": "A07AA11",
+      "source_row": 202
+    },
+    {
+      "name": "Rokitamycin",
+      "category": "Watch",
+      "atc": "J01FA12",
+      "source_row": 203
+    },
+    {
+      "name": "Rolitetracycline",
+      "category": "Watch",
+      "atc": "J01AA09",
+      "source_row": 204
+    },
+    {
+      "name": "Rosoxacin",
+      "category": "Watch",
+      "atc": "J01MB01",
+      "source_row": 205
+    },
+    {
+      "name": "Roxithromycin",
+      "category": "Watch",
+      "atc": "J01FA06",
+      "source_row": 206
+    },
+    {
+      "name": "Rufloxacin",
+      "category": "Watch",
+      "atc": "J01MA10",
+      "source_row": 207
+    },
+    {
+      "name": "Sarecycline",
+      "category": "Watch",
+      "atc": "J01AA14",
+      "source_row": 208
+    },
+    {
+      "name": "Satranidazole",
+      "category": "Access",
+      "atc": "P01AB08",
+      "source_row": 209
+    },
+    {
+      "name": "Secnidazole",
+      "category": "Access",
+      "atc": "P01AB07",
+      "source_row": 210
+    },
+    {
+      "name": "Sisomicin",
+      "category": "Watch",
+      "atc": "J01GB08",
+      "source_row": 211
+    },
+    {
+      "name": "Sitafloxacin",
+      "category": "Watch",
+      "atc": "J01MA21",
+      "source_row": 212
+    },
+    {
+      "name": "Solithromycin",
+      "category": "Watch",
+      "atc": "J01FA16",
+      "source_row": 213
+    },
+    {
+      "name": "Sparfloxacin",
+      "category": "Watch",
+      "atc": "J01MA09",
+      "source_row": 214
+    },
+    {
+      "name": "Spectinomycin",
+      "category": "Access",
+      "atc": "J01XX04",
+      "source_row": 215
+    },
+    {
+      "name": "Spiramycin",
+      "category": "Watch",
+      "atc": "J01FA02",
+      "source_row": 216
+    },
+    {
+      "name": "Streptoduocin",
+      "category": "Watch",
+      "atc": "J01GA02",
+      "source_row": 217
+    },
+    {
+      "name": "Streptomycin_IV",
+      "category": "Watch",
+      "atc": "J01GA01",
+      "source_row": 218
+    },
+    {
+      "name": "Streptomycin_oral",
+      "category": "Watch",
+      "atc": "A07AA04",
+      "source_row": 219
+    },
+    {
+      "name": "Sulbactam",
+      "category": "Access",
+      "atc": "J01CG01",
+      "source_row": 220
+    },
+    {
+      "name": "Sulbenicillin",
+      "category": "Watch",
+      "atc": "J01CA16",
+      "source_row": 221
+    },
+    {
+      "name": "Sulfadiazine",
+      "category": "Access",
+      "atc": "J01EC02",
+      "source_row": 222
+    },
+    {
+      "name": "Sulfadiazine/tetroxoprim",
+      "category": "Access",
+      "atc": "J01EE06",
+      "source_row": 223
+    },
+    {
+      "name": "Sulfadiazine/trimethoprim",
+      "category": "Access",
+      "atc": "J01EE02",
+      "source_row": 224
+    },
+    {
+      "name": "Sulfadimethoxine",
+      "category": "Access",
+      "atc": "J01ED01",
+      "source_row": 225
+    },
+    {
+      "name": "Sulfadimidine",
+      "category": "Access",
+      "atc": "J01EB03",
+      "source_row": 226
+    },
+    {
+      "name": "Sulfadimidine/trimethoprim",
+      "category": "Access",
+      "atc": "J01EE05",
+      "source_row": 227
+    },
+    {
+      "name": "Sulfafurazole",
+      "category": "Access",
+      "atc": "J01EB05",
+      "source_row": 228
+    },
+    {
+      "name": "Sulfaisodimidine",
+      "category": "Access",
+      "atc": "J01EB01",
+      "source_row": 229
+    },
+    {
+      "name": "Sulfalene",
+      "category": "Access",
+      "atc": "J01ED02",
+      "source_row": 230
+    },
+    {
+      "name": "Sulfamazone",
+      "category": "Access",
+      "atc": "J01ED09",
+      "source_row": 231
+    },
+    {
+      "name": "Sulfamerazine",
+      "category": "Access",
+      "atc": "J01ED07",
+      "source_row": 232
+    },
+    {
+      "name": "Sulfamerazine/trimethoprim",
+      "category": "Access",
+      "atc": "J01EE07",
+      "source_row": 233
+    },
+    {
+      "name": "Sulfamethizole",
+      "category": "Access",
+      "atc": "J01EB02",
+      "source_row": 234
+    },
+    {
+      "name": "Sulfamethoxazole",
+      "category": "Access",
+      "atc": "J01EC01",
+      "source_row": 235
+    },
+    {
+      "name": "Sulfamethoxazole/trimethoprim",
+      "category": "Access",
+      "atc": "J01EE01",
+      "source_row": 236
+    },
+    {
+      "name": "Sulfamethoxypyridazine",
+      "category": "Access",
+      "atc": "J01ED05",
+      "source_row": 237
+    },
+    {
+      "name": "Sulfametomidine",
+      "category": "Access",
+      "atc": "J01ED03",
+      "source_row": 238
+    },
+    {
+      "name": "Sulfametoxydiazine",
+      "category": "Access",
+      "atc": "J01ED04",
+      "source_row": 239
+    },
+    {
+      "name": "Sulfametrole/trimethoprim",
+      "category": "Access",
+      "atc": "J01EE03",
+      "source_row": 240
+    },
+    {
+      "name": "Sulfamoxole",
+      "category": "Access",
+      "atc": "J01EC03",
+      "source_row": 241
+    },
+    {
+      "name": "Sulfamoxole/trimethoprim",
+      "category": "Access",
+      "atc": "J01EE04",
+      "source_row": 242
+    },
+    {
+      "name": "Sulfanilamide",
+      "category": "Access",
+      "atc": "J01EB06",
+      "source_row": 243
+    },
+    {
+      "name": "Sulfaperin",
+      "category": "Access",
+      "atc": "J01ED06",
+      "source_row": 244
+    },
+    {
+      "name": "Sulfaphenazole",
+      "category": "Access",
+      "atc": "J01ED08",
+      "source_row": 245
+    },
+    {
+      "name": "Sulfapyridine",
+      "category": "Access",
+      "atc": "J01EB04",
+      "source_row": 246
+    },
+    {
+      "name": "Sulfathiazole",
+      "category": "Access",
+      "atc": "J01EB07",
+      "source_row": 247
+    },
+    {
+      "name": "Sulfathiourea",
+      "category": "Access",
+      "atc": "J01EB08",
+      "source_row": 248
+    },
+    {
+      "name": "Sultamicillin",
+      "category": "Access",
+      "atc": "J01CR04",
+      "source_row": 249
+    },
+    {
+      "name": "Talampicillin",
+      "category": "Access",
+      "atc": "J01CA15",
+      "source_row": 250
+    },
+    {
+      "name": "Tazobactam",
+      "category": "Watch",
+      "atc": "J01CG02",
+      "source_row": 251
+    },
+    {
+      "name": "Tebipenem",
+      "category": "Watch",
+      "atc": "J01DH06",
+      "source_row": 252
+    },
+    {
+      "name": "Tedizolid",
+      "category": "Reserve",
+      "atc": "J01XX11",
+      "source_row": 253
+    },
+    {
+      "name": "Teicoplanin",
+      "category": "Watch",
+      "atc": "J01XA02",
+      "source_row": 254
+    },
+    {
+      "name": "Telavancin",
+      "category": "Reserve",
+      "atc": "J01XA03",
+      "source_row": 255
+    },
+    {
+      "name": "Telithromycin",
+      "category": "Watch",
+      "atc": "J01FA15",
+      "source_row": 256
+    },
+    {
+      "name": "Temafloxacin",
+      "category": "Watch",
+      "atc": "J01MA05",
+      "source_row": 257
+    },
+    {
+      "name": "Temocillin",
+      "category": "Watch",
+      "atc": "J01CA17",
+      "source_row": 258
+    },
+    {
+      "name": "Tetracycline",
+      "category": "Access",
+      "atc": "J01AA07",
+      "source_row": 259
+    },
+    {
+      "name": "Thiamphenicol",
+      "category": "Access",
+      "atc": "J01BA02",
+      "source_row": 260
+    },
+    {
+      "name": "Ticarcillin",
+      "category": "Watch",
+      "atc": "J01CA13",
+      "source_row": 261
+    },
+    {
+      "name": "Ticarcillin/clavulanic-acid",
+      "category": "Watch",
+      "atc": "J01CR03",
+      "source_row": 262
+    },
+    {
+      "name": "Tigecycline",
+      "category": "Reserve",
+      "atc": "J01AA12",
+      "source_row": 263
+    },
+    {
+      "name": "Tinidazole_IV",
+      "category": "Access",
+      "atc": "J01XD02",
+      "source_row": 264
+    },
+    {
+      "name": "Tinidazole_oral",
+      "category": "Access",
+      "atc": "P01AB02",
+      "source_row": 265
+    },
+    {
+      "name": "Tobramycin",
+      "category": "Watch",
+      "atc": "J01GB01",
+      "source_row": 266
+    },
+    {
+      "name": "Tosufloxacin",
+      "category": "Watch",
+      "atc": "J01MA22",
+      "source_row": 267
+    },
+    {
+      "name": "Trimethoprim",
+      "category": "Access",
+      "atc": "J01EA01",
+      "source_row": 268
+    },
+    {
+      "name": "Troleandomycin",
+      "category": "Watch",
+      "atc": "J01FA08",
+      "source_row": 269
+    },
+    {
+      "name": "Trovafloxacin",
+      "category": "Watch",
+      "atc": "J01MA13",
+      "source_row": 270
+    },
+    {
+      "name": "Vancomycin_IV",
+      "category": "Watch",
+      "atc": "J01XA01",
+      "source_row": 271
+    },
+    {
+      "name": "Vancomycin_oral",
+      "category": "Watch",
+      "atc": "A07AA09",
+      "source_row": 272
+    }
+  ]
+}

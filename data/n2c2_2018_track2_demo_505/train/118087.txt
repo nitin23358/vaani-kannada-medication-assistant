@@ -1,0 +1,180 @@
+Admission Date:  [**2123-9-16**]              Discharge Date:   [**2123-9-20**]
+
+Date of Birth:   [**2083-4-2**]             Sex:   M
+
+Service: MEDICINE
+
+Allergies:
+Penicillins (Hives / Rash)
+
+Attending:[**First Name3 (LF) 4635**]
+Chief Complaint:
+Diaphoresis, tremor, and tachycardia (HR 144 bpm)
+
+Major Surgical or Invasive Procedure:
+Thyroid ultrasound
+
+History of Present Illness:
+40 yo male with PMH significant for Atrial fibrillation, Hyperlipidemia, and
+Graves disease who presented to the [**Hospital1 56**] ED with diaphoresis,
+tremor, and tachycardia (hr 144 bpm) consistent with thyroid storm
+precipitated by amiodarone-induced thyrotoxicosis. Symptoms began 3 days
+prior to admission and progressively worsened. In the ED, initial vital
+signs were notable for T 99.4, BP 154/59, HR 58, RR 26, O2 sat 95% on RA.
+Admission was complicated by QT prolongation secondary to amiodarone, which was promptly discontinued.
+Therapy was initiated with methimazole 10 mg PO TID for thyroid storm.
+Outpatient records noted recent adherence to Propranolol. Home Omeprazole
+was last taken the evening before admission. Home Acetaminophen was last
+taken the evening before admission. On review of systems, the patient denied
+chest trauma, hemoptysis, or focal visual changes. Patient was admitted to
+the medical floor for further evaluation and management.
+
+Past Medical History:
+1. Atrial fibrillation
+2. Graves disease
+3. Heart failure
+4. Hyperlipidemia
+
+Social History:
+Independent at baseline; lives in single-family home. Remote tobacco
+history, no current EtOH or drug use.
+
+Family History:
+Father with COPD; mother with hypothyroidism and osteoarthritis.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 99.8 BP 141/96 HR 100 RR 23 O2 sat 92% on 2L NC
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.4 BP 131/70 HR 73 RR 16 O2 sat 97% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2123-9-16**] 06:36AM BLOOD WBC-11.8* RBC-4.65 Hgb-14.0 Hct-42.2 MCV-93 MCH-30.2 MCHC-32.3 RDW-13.8 Plt Ct-322
+[**2123-9-16**] 06:24AM BLOOD Glucose-129* UreaN-15 Creat-0.9 Na-141 K-4.3 Cl-107 HCO3-23 AnGap-11
+[**2123-9-20**] 06:15AM BLOOD WBC-8.3 Hgb-14.0 Plt Ct-322 Creat-0.8 K-4.3
+
+IMAGING:
+Thyroid Ultrasound: Enlarged hypervascular thyroid gland without discrete suspicious nodule.
+
+MICROBIOLOGY:
+Blood cultures: Negative.
+
+Brief Hospital Course:
+40 yo male admitted to the MEDICINE service with thyroid storm precipitated
+by amiodarone-induced thyrotoxicosis.
+
+# Thyroid Storm / Thyrotoxicosis:
+Patient presented with clinical and laboratory evidence of thyroid storm
+precipitated by amiodarone-induced thyrotoxicosis. Hemodynamics and volume
+status were monitored serially throughout the admission. Combination therapy
+with Lasix and Aldactone for ascites. Serum levels and clinical response to
+Apixaban were monitored closely. Prior to discharge, propranolol was resumed
+at baseline. Empiric therapy with Oxycodone HCl and acetaminophen for
+post-operative pain. The patient received Eliquis and Toprol XL for
+atrial fibrillation. Concurrent administration of Amlodipine and lisinopril
+for hypertension. The patient received loop diuretic and spironolactone for
+ascites. Laboratory parameters trended favorably and outpatient monitoring
+was scheduled.
+
+# Amiodarone Discontinuation:
+Followed closely by the primary medical team with specialist input as
+needed. The patient subsequently developed fatigue attributed to Inderal; offending agent was stopped.
+Prior to discharge, Ativan was resumed at baseline. Tolerated inpatient
+adjustments well and cleared for home transition.
+
+# Rate Control / Anticoagulation:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. During hospitalization, the patient experienced rash
+attributed to methimazole; offending agent was stopped. Therapy was
+initiated with Hydrocortisone 50 mg PO every 8 hours for
+adrenal insufficiency. Prior to discharge, Hydrocortisone was resumed at
+baseline. After stabilization, Methimazole was restarted. Symptoms gradually
+improved prior to discharge with outpatient follow-up arranged.
+
+# Endocrine Follow-up:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. Administered metoprolol tartrate 1 IV. Home Omeprazole was
+continued without complication. After stabilization, Propranolol was
+restarted. On clinical evaluation, the patient manifested hypotension
+precipitated by ACE inhibitor and Lasix, both of which were held. Patient
+remained hemodynamically stable on this regimen at the time of discharge.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+1. Eliquis
+2. Atorvastatin 80 mg QPM
+3. Lisinopril 10 mg oral DAILY
+4. Metoprolol Succinate Tablet Extended Release 24 hr One (1) DAILY
+5. Loop Diuretic 80 mg BID
+
+Discharge Medications:
+1. Omeprazole 40 mg Capsule, Delayed Release Sig: 1 PO BID (2 times a day).
+Disp:*60 Capsule(s)* Refills:*1*
+2. Methimazole 5 mg Tablet Sig: Two (2) Tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*2*
+3. Atorvastatin 20 mg Tablet Sig: 1 Tablet PO QPM (once a day (in the evening)) for NSTEMI.
+Disp:*60 Tablet(s)* Refills:*1*
+4. Propranolol 20 mg Tablet Sig: One (1) Tablet IV Q6H (every 6 hours) for variceal bleeding prophylaxis.
+Disp:*60 Tablet(s)* Refills:*1*
+5. Neurontin 600 mg Capsule Sig: 1 Capsule PO QHS.
+Disp:*20 Capsule(s)* Refills:*2*
+6. Eliquis 2.5 mg Tablet Sig: Two (2) Tablet PO BID (2 times a day) for 7 days.
+Disp:*20 Tablet(s)* Refills:*0*
+7. Lisinopril 20 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*2*
+8. Loop Diuretic 40 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*0*
+
+Discharge Disposition:
+Home
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Thyroid storm / Amiodarone-induced thyrotoxicosis
+
+Secondary Diagnoses:
+Atrial fibrillation with RVR
+Hypertension
+Heart failure
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Out of Bed with assistance to chair or wheelchair.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 5148**], you were admitted to [**Hospital1
+18**] for thyroid storm precipitated by amiodarone-induced thyrotoxicosis.
+Your condition improved with medical management and you are now ready for
+discharge. Please continue taking Pacerone as directed. Do not resume
+Prilosec until cleared by your primary care physician. Your dose of
+omeprazole was adjusted during this admission. Please seek immediate medical
+attention if you experience worsening shortness of breath, chest pain,
+dizziness, fever, new rash, or unusual bleeding. Bring an updated list of
+all medications to every outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 3526**], MD Phone:[**Telephone/Fax (1) 2876**] Date/Time:[**2123-9-27**] 11:00
+
+
+                             [**First Name8 (NamePattern2) 654**] [**Last Name (NamePattern1) 8244**] MD [**MD Number(2) 3529**]
+
+Completed by:[**2123-9-20**]

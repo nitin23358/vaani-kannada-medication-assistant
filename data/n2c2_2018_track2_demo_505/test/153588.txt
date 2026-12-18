@@ -1,0 +1,190 @@
+Admission Date:  [**2163-1-11**]              Discharge Date:   [**2163-1-16**]
+
+Date of Birth:   [**2121-3-24**]             Sex:   M
+
+Service: MEDICINE
+
+Allergies:
+Erythromycin Base (GI Upset)
+
+Attending:[**First Name3 (LF) 8000**]
+Chief Complaint:
+Acute agitation, psychosis, and neck dystonia
+
+Major Surgical or Invasive Procedure:
+None
+
+History of Present Illness:
+42 yo male with PMH significant for Major depressive disorder, Bipolar I
+disorder, and Schizophrenia who presented to the [**Hospital1 96**] ED with
+lithium toxicity with coarse tremor and ataxia consistent with acute
+psychotic agitation complicated by extrapyramidal symptoms. Symptoms began 2
+days prior to admission and progressively worsened. In the ED, initial vital
+signs were notable for T 97.7, BP 148/95, HR 116, RR 21, O2 sat 95% on 2L
+NC. Regimen included Haloperidol 5 mg for 3 days for acute psychosis.
+Patient received Ativan One (1) PO q6h PRN for insomnia. Home benztropine
+was last taken the evening before admission. On review of systems, the
+patient denied chest trauma, hemoptysis, or focal visual changes. Patient
+was admitted to the medical floor for further evaluation and management.
+
+Past Medical History:
+1. Hypothyroidism
+2. Hypertension
+3. Tobacco use disorder
+4. Schizophrenia
+5. Major depressive disorder
+6. Bipolar I disorder
+
+Social History:
+Independent at baseline; lives in single-family home. Remote tobacco
+history, no current EtOH or drug use.
+
+Family History:
+Family history significant for stroke in father at age 72 and atrial
+fibrillation in sister.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 99.3 BP 163/91 HR 104 RR 21 O2 sat 99% on 2L NC
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.5 BP 130/69 HR 66 RR 14 O2 sat 96% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2163-1-11**] 06:19AM BLOOD WBC-7.6 RBC-4.85 Hgb-14.6 Hct-44.0 MCV-88 MCH-28.4 MCHC-34.3 RDW-14.9 Plt Ct-333
+[**2163-1-11**] 06:24AM BLOOD Glucose-106 UreaN-14 Creat-1.0 Na-137 K-4.0 Cl-106 HCO3-27 AnGap-4
+[**2163-1-16**] 06:15AM BLOOD WBC-5.3 Hgb-14.6 Plt Ct-333 Creat-0.8 K-4.0
+
+IMAGING:
+CT Head: Normal brain parenchyma, no acute intracranial abnormality.
+
+MICROBIOLOGY:
+Urine toxicology screen: Negative for illicit substances.
+
+Brief Hospital Course:
+42 yo male admitted to the MEDICINE service with acute psychotic agitation
+complicated by extrapyramidal symptoms.
+
+# Acute Psychosis / Agitation:
+Patient presented with clinical and laboratory evidence of acute psychotic
+agitation complicated by extrapyramidal symptoms. Hemodynamics and volume
+status were monitored serially throughout the admission. Patient was treated
+with quetiapine for insomnia. Combination therapy with Norvasc and
+ACE inhibitor for hypertension. During the hospitalization, NS was
+temporarily held. Home lithium was continued without complication. Prior to
+discharge, Synthroid was resumed at baseline. Symptoms gradually improved
+prior to discharge with outpatient follow-up arranged.
+
+# Extrapyramidal Symptoms:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. Patient received 0.9% Sodium Chloride 0.9 % IV for
+acute kidney injury. Serum levels and clinical response to Sertraline were
+monitored closely. Concurrent administration of Zestril and Carvedilol for
+heart failure. Patient remained hemodynamically stable on this regimen at
+the time of discharge.
+
+# Mood Stabilizer Toxicity:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+Therapy was initiated with Cogentin 2 mg for extrapyramidal symptoms.
+Regimen included acetaminophen 650 mg IV for post-operative pain. Home
+Ativan was continued without complication. Prior to discharge, Colace was
+resumed at baseline. Prior to discharge, Lithium was resumed at baseline.
+Laboratory parameters trended favorably and outpatient monitoring was
+scheduled.
+
+# Medical Comorbidities:
+Followed closely by the primary medical team with specialist input as
+needed. Patient was treated with Zyprexa 5 mg at bedtime for agitation.
+Prior to discharge, Levothyroxine was resumed at baseline. After
+stabilization, Zoloft was restarted. Dispensed as tablet preparations of
+ACE inhibitor and statin. Tolerated inpatient adjustments well and cleared
+for home transition.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+1. Olanzapine 2.5 mg DAILY
+2. Lisinopril 5 mg oral DAILY
+3. Gabapentin 100 mg PO QHS
+4. Sertraline 50 mg Tablet DAILY
+5. Levothyroxine 100 mcg QAM
+6. Quetiapine 200 mg Tablet PO BID
+7. Benztropine 2 mg PO BID
+8. Lithium Carbonate 300 mg Capsule
+
+Discharge Medications:
+1. Quetiapine 50 mg Tablet Sig: 1 Tablet PO QHS (at bedtime).
+Disp:*90 Tablet(s)* Refills:*2*
+2. Potassium Chloride 20 mEq Tablet Extended Release Sig: One (1) Tablet Extended Release PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*0*
+3. Olanzapine 2.5 mg Tablet Sig: One (1) Tablet PO QHS (at bedtime).
+Disp:*20 Tablet(s)* Refills:*1*
+4. Levothyroxine 75 mcg Tablet Sig: 1 PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*2*
+5. Folic Acid 1 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*2*
+6. Lisinopril 5 mg tablet Sig: One (1) tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*0*
+7. Colace 100 mg Capsule Sig: One (1) PO DAILY (Daily).
+Disp:*30 Capsule(s)* Refills:*3*
+8. Amlodipine 10 mg Tablet Sig: 1 Tablet PO DAILY (Daily) for angina.
+Disp:*30 Tablet(s)* Refills:*1*
+9. Sertraline 100 mg Tablet Sig: One (1) Tablet PO DAILY (Daily) for major depressive disorder.
+Disp:*14 Tablet(s)* Refills:*2*
+10. Cogentin 2 mg Tablet Sig: One (1) Tablet PO BID (2 times a day).
+Disp:*60 Tablet(s)* Refills:*3*
+11. Miralax 17 g Powder Packet Sig: 17 g PO DAILY (Daily) for constipation.
+Disp:*20 Packet(s)* Refills:*0*
+
+Discharge Disposition:
+Home With Service
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Schizophrenia exacerbation with antipsychotic-induced acute dystonia
+
+Secondary Diagnoses:
+Lithium toxicity (resolved)
+Hypothyroidism
+Hypertension
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 6110**], you were admitted to [**Hospital1
+18**] for acute psychotic agitation complicated by extrapyramidal symptoms.
+Your condition improved with medical management and you are now ready for
+discharge. Please continue taking Haloperidol as directed. Do not resume
+docusate until cleared by your primary care physician. Do not resume
+Cogentin until cleared by your primary care physician. Please continue
+taking lorazepam as directed. Please seek immediate medical attention if you
+experience worsening shortness of breath, chest pain, dizziness, fever, new
+rash, or unusual bleeding. Bring an updated list of all medications to every
+outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 2949**], MD Phone:[**Telephone/Fax (1) 2969**] Date/Time:[**2163-1-23**] 9:00
+
+
+                             [**First Name8 (NamePattern2) 486**] [**Last Name (NamePattern1) 2783**] MD [**MD Number(2) 2611**]
+
+Completed by:[**2163-1-16**]

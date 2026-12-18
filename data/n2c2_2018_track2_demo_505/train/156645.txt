@@ -1,0 +1,186 @@
+Admission Date:  [**2196-2-17**]              Discharge Date:   [**2196-2-25**]
+
+Date of Birth:   [**2123-3-19**]             Sex:   M
+
+Service: MEDICINE
+
+Allergies:
+Penicillins / Sulfa (Sulfonamides)
+
+Attending:[**First Name3 (LF) 5055**]
+Chief Complaint:
+Nausea, vomiting, and hyperglycemia
+
+Major Surgical or Invasive Procedure:
+Peripheral IV access
+
+History of Present Illness:
+73 yo male with PMH significant for Type 2 diabetes mellitus, Diabetic
+neuropathy, and Chronic kidney disease stage III who presented to the
+[**Hospital1 85**] ED with altered mental status and diaphoresis consistent
+with severe sulfonylurea-induced hypoglycemia. Symptoms began 4 days prior
+to admission and progressively worsened. In the ED, initial vital signs were
+notable for T 100.1, BP 170/93, HR 68, RR 16, O2 sat 89% on 4L NC. Therapy
+was initiated with Dextrose 50% 50 % stat. Patient received normal saline
+0.9 % for 2 days for dehydration. Prior to presentation, the patient had
+taken Metformin earlier that morning. Prior to presentation, the patient had
+taken Dextrose 50% earlier that morning. On review of systems, the patient
+denied chest trauma, hemoptysis, or focal visual changes. Patient was
+admitted to the medical floor for further evaluation and management.
+
+Past Medical History:
+1. Type 2 diabetes mellitus
+2. Hypertension
+3. Chronic kidney disease stage III
+4. Obesity
+5. Diabetic neuropathy
+6. Hyperlipidemia
+
+Social History:
+Resides in assisted living facility. Denies tobacco, alcohol, or illicit
+substance use.
+
+Family History:
+Family history significant for stroke in father at age 72 and atrial
+fibrillation in sister.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 99.5 BP 120/96 HR 120 RR 24 O2 sat 94% on RA
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.6 BP 113/64 HR 69 RR 15 O2 sat 98% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2196-2-17**] 06:25AM BLOOD WBC-6.9 RBC-4.08 Hgb-12.3 Hct-37.0 MCV-83 MCH-30.3 MCHC-32.1 RDW-14.0 Plt Ct-313
+[**2196-2-17**] 06:11AM BLOOD Glucose-139* UreaN-18 Creat-1.1 Na-140 K-4.7 Cl-106 HCO3-23 AnGap-11
+[**2196-2-25**] 06:15AM BLOOD WBC-4.8 Hgb-12.3 Plt Ct-313 Creat-0.8 K-4.7
+
+IMAGING:
+CXR: Clear lungs, no acute abnormality.
+CT Head: No acute hemorrhage or territorial infarct.
+
+MICROBIOLOGY:
+Urine culture: No growth.
+
+Brief Hospital Course:
+73 yo male admitted to the MEDICINE service with severe sulfonylurea-induced
+hypoglycemia.
+
+# Severe Hypoglycemia:
+Patient presented with clinical and laboratory evidence of severe
+sulfonylurea-induced hypoglycemia. Hemodynamics and volume status were
+monitored serially throughout the admission. The patient subsequently
+developed lactic acidosis attributed to Glucophage; offending agent was stopped.
+Combination therapy with Amlodipine and Zestril for hypertension. During the
+hospitalization, Zofran was temporarily held. Serum levels and clinical
+response to Gabapentin were monitored closely. After stabilization,
+Ondansetron was restarted. Concurrent administration of Aspirin and
+Clopidogrel for coronary artery disease. Laboratory parameters trended
+favorably and outpatient monitoring was scheduled.
+
+# Type 2 Diabetes Regimen Adjustment:
+Followed closely by the primary medical team with specialist input as
+needed. Prior to discharge, gabapentin was resumed at baseline. Serum levels
+and clinical response to Lisinopril were monitored closely. Empiric therapy
+with ACE inhibitor and carvedilol for heart failure. On clinical evaluation,
+the patient manifested gastritis attributed to NSAID and aspirin, both of which were held.
+Tolerated inpatient adjustments well and cleared for home transition.
+
+# Acute Kidney Injury:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. Patient was treated with insulin lispro for
+postprandial hyperglycemia. The patient received Glucophage and
+insulin glargine for type 2 diabetes mellitus. Symptoms gradually improved
+prior to discharge with outpatient follow-up arranged.
+
+# Diabetic Neuropathy:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. Therapy was initiated with insulin glargine 100 unit/mL
+subcutaneously once daily for DKA transition. Serum levels and clinical
+response to ondansetron were monitored closely. Serum levels and clinical
+response to Heparin were monitored closely. The patient tolerated Lipitor
+well throughout the stay. Concurrent administration of Metformin and
+Insulin Glargine for type 2 diabetes mellitus. Notably, the patient
+experienced epistaxis attributed to Coumadin and Aspirin, both of which were held.
+Patient remained hemodynamically stable on this regimen at the time of
+discharge.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+1. Lisinopril 20 mg oral QD
+2. Insulin Glargine 100 unit/mL DAILY
+3. Atorvastatin 40 mg DAILY
+4. ASA 325 mg Tablet, Delayed Release oral DAILY
+5. Sulfonylurea 10 mg DAILY
+6. Metformin 500 mg Tablet Extended Release DAILY
+
+Discharge Medications:
+1. Gabapentin 300 mg Capsule Sig: One (1) Capsule PO TID (3 times a day).
+Disp:*30 Capsule(s)* Refills:*1*
+2. Aspirin 325 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*3*
+3. Metformin HCl 1000 mg Tablet Sig: 1 Tablet PO BID (2 times a day).
+Disp:*90 Tablet(s)* Refills:*3*
+4. Lipitor 40 mg Tablet Sig: One (1) Tablet PO QPM (once a day (in the evening)).
+Disp:*60 Tablet(s)* Refills:*2*
+5. Lisinopril 20 mg Tablet Sig: Two (2) Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*1*
+6. Lantus 100 unit/mL Solution Sig: 30 units Subcutaneous QHS (at bedtime).
+Disp:*14 mL* Refills:*1*
+7. Multivitamin 1 tablet Tablet Sig: 1 Tablet PO DAILY (Daily) for 30 days.
+Disp:*14 Tablet(s)* Refills:*1*
+8. Insulin Lispro 100 unit/mL Solution Sig: 6 units Subcutaneous TID with meals.
+Disp:*60 mL* Refills:*1*
+
+Discharge Disposition:
+Home With Service
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Severe symptomatic hypoglycemia secondary to glipizide
+
+Secondary Diagnoses:
+Type 2 diabetes mellitus
+Acute kidney injury (resolved)
+Hypertension
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 1478**], you were admitted to [**Hospital1
+18**] for severe sulfonylurea-induced hypoglycemia. Your condition improved
+with medical management and you are now ready for discharge. Your dose of
+insulin lispro was adjusted during this admission. Please continue taking
+Dextrose 50% as directed. Please seek immediate medical attention if you
+experience worsening shortness of breath, chest pain, dizziness, fever, new
+rash, or unusual bleeding. Bring an updated list of all medications to every
+outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 1713**], MD Phone:[**Telephone/Fax (1) 6703**] Date/Time:[**2196-2-28**] 14:00
+
+
+                             [**First Name8 (NamePattern2) 938**] [**Last Name (NamePattern1) 7582**] MD [**MD Number(2) 2819**]
+
+Completed by:[**2196-2-25**]

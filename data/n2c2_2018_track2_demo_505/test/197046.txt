@@ -1,0 +1,195 @@
+Admission Date:  [**2141-9-6**]              Discharge Date:   [**2141-9-12**]
+
+Date of Birth:   [**2086-2-24**]             Sex:   M
+
+Service: MEDICINE
+
+Allergies:
+Penicillins (Hives / Rash)
+
+Attending:[**First Name3 (LF) 3032**]
+Chief Complaint:
+Alcohol withdrawal and hypertension
+
+Major Surgical or Invasive Procedure:
+None
+
+History of Present Illness:
+55 yo male with PMH significant for Hypertension, Depression, and Vitamin
+deficiency who presented to the [**Hospital1 80**] ED with tremulousness,
+diaphoresis, and visual hallucinations consistent with severe alcohol
+withdrawal syndrome. Symptoms began 5 days prior to admission and
+progressively worsened. In the ED, initial vital signs were notable for T
+98.8, BP 119/72, HR 110, RR 20, O2 sat 89% on 4L NC. Admission was
+complicated by somnolence attributed to lorazepam; offending agent was stopped.
+Regimen included Ativan 1 mg IV as needed. Regimen included Thiamine for
+alcohol withdrawal. On presentation, the patient was noted to have
+angioedema secondary to lisinopril, prompting discontinuation. Home
+gabapentin was last taken the evening before admission. Outpatient records
+noted recent adherence to Potassium Chloride. Prior to presentation, the
+patient had taken K-Dur earlier that morning. Home magnesium sulfate was
+last taken the evening before admission. On review of systems, the patient
+denied chest trauma, hemoptysis, or focal visual changes. Patient was
+admitted to the medical floor for further evaluation and management.
+
+Past Medical History:
+1. Hypertension
+2. Depression
+3. Vitamin deficiency
+4. Gastritis
+5. Alcohol withdrawal seizures
+6. Alcohol use disorder
+
+Social History:
+Independent at baseline; lives in single-family home. Remote tobacco
+history, no current EtOH or drug use.
+
+Family History:
+Mother with breast cancer; brother with hypertension and hyperlipidemia.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 99.2 BP 128/73 HR 60 RR 19 O2 sat 98% on RA
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.3 BP 109/65 HR 80 RR 15 O2 sat 98% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2141-9-6**] 06:39AM BLOOD WBC-7.5 RBC-4.38 Hgb-13.1 Hct-39.7 MCV-86 MCH-29.1 MCHC-33.8 RDW-13.5 Plt Ct-180
+[**2141-9-6**] 06:46AM BLOOD Glucose-196* UreaN-17 Creat-1.1 Na-138 K-3.8 Cl-101 HCO3-19 AnGap-18
+[**2141-9-12**] 06:15AM BLOOD WBC-5.2 Hgb-13.1 Plt Ct-180 Creat-0.9 K-3.8
+
+IMAGING:
+CT Head: Mild generalized cerebral atrophy; no acute intracranial hemorrhage.
+
+MICROBIOLOGY:
+Blood alcohol level: <10 mg/dL on hospital day 2.
+
+Brief Hospital Course:
+55 yo male admitted to the MEDICINE service with severe alcohol withdrawal
+syndrome.
+
+# Alcohol Withdrawal / CIWA Protocol:
+Patient presented with clinical and laboratory evidence of severe alcohol
+withdrawal syndrome. Hemodynamics and volume status were monitored serially
+throughout the admission. Clinical course was complicated by hypermagnesemia
+induced by magnesium sulfate 4 g x1, which was promptly discontinued.
+Concurrent administration of ACE inhibitor and carvedilol for heart failure.
+Serum levels and clinical response to normal saline were monitored closely.
+After stabilization, Lisinopril was restarted. Serum levels and clinical
+response to Multivitamin were monitored closely. Regimen was transitioned to
+PO Senokot and docusate sodium. Tolerated inpatient adjustments well and
+cleared for home transition.
+
+# Electrolyte & Vitamin Supplementation:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. Patient was treated with Potassium Chloride 10 mEq for
+potassium repletion. Serum levels and clinical response to gabapentin were
+monitored closely. The patient tolerated gabapentin well throughout the
+stay. During the hospitalization, Multivitamin was temporarily held. Serum
+levels and clinical response to lorazepam were monitored closely. Home
+Gabapentin was continued without complication. Notably, the patient
+experienced somnolence secondary to oxycodone and Ativan, both of which were held.
+Hospital course was complicated by hyperkalemia secondary to Zestril and
+Spironolactone, both of which were held. Symptoms gradually improved prior
+to discharge with outpatient follow-up arranged.
+
+# Depression / Relapse Prevention:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. Therapy was initiated with folic acid 1 mg PO daily. Patient was
+treated with Normal Saline for volume resuscitation. Patient remained
+hemodynamically stable on this regimen at the time of discharge.
+
+# GI Prophylaxis:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+Therapy was initiated with multivitamin 1 tablet for 30 days for
+vitamin deficiency. The patient tolerated folate well throughout the stay.
+Prior to discharge, KCl was resumed at baseline. Laboratory parameters
+trended favorably and outpatient monitoring was scheduled.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+1. Multivitamin 1 tablet PO DAILY
+2. Sertraline Tablet 1 PO
+3. Folate 1 mg PO DAILY
+4. Vitamin B1 100 mg PO
+5. Prilosec PO
+6. Polyethylene Glycol 3350 17 g PO
+7. Lisinopril 20 mg PO QD
+8. Toprol XL 50 mg
+
+Discharge Medications:
+1. Furosemide 40 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*60 Tablet(s)* Refills:*1*
+2. Metoprolol 100 mg Tablet Extended Release 24 hr Sig: One (1) PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*2*
+3. Folic Acid 1 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*3*
+4. Thiamine 100 mg Tablet Sig: 100 mg PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*0*
+5. Senna 8.6 mg Tablet Sig: Two (2) Tablet PO QHS (at bedtime) as needed.
+Disp:*60 Tablet(s)* Refills:*3*
+6. Zoloft 100 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*0*
+7. Omeprazole 20 mg Capsule, Delayed Release Sig: 1 PO BID (2 times a day) for GERD.
+Disp:*20 Capsule(s)* Refills:*3*
+8. Gabapentin 600 mg Capsule Sig: One (1) Capsule PO QHS for neuropathic pain for 30 days.
+Disp:*14 Capsule(s)* Refills:*3*
+9. Docusate Sodium 100 mg Capsule Sig: 1 Capsule PO DAILY (Daily).
+Disp:*20 Capsule(s)* Refills:*3*
+10. Lisinopril 5 mg Tablet Sig: Half (0.5) Tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*3*
+11. Multivitamin 1 tablet Tablet Sig: One (1) Tablet PO DAILY (Daily) for 30 days.
+Disp:*90 Tablet(s)* Refills:*0*
+
+Discharge Disposition:
+Rehab
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Severe alcohol withdrawal syndrome
+
+Secondary Diagnoses:
+Benzodiazepine-induced oversedation
+Hypomagnesemia
+Gastritis
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - requires assistance or aid (walker or cane).
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 5415**], you were admitted to [**Hospital1
+18**] for severe alcohol withdrawal syndrome. Your condition improved with
+medical management and you are now ready for discharge. Please continue
+taking K-Dur as directed. Please continue taking Magnesium Sulfate as
+directed. Please seek immediate medical attention if you experience
+worsening shortness of breath, chest pain, dizziness, fever, new rash, or
+unusual bleeding. Bring an updated list of all medications to every
+outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 3306**], MD Phone:[**Telephone/Fax (1) 6423**] Date/Time:[**2141-9-19**] 13:00
+
+
+                             [**First Name8 (NamePattern2) 384**] [**Last Name (NamePattern1) 1337**] MD [**MD Number(2) 2209**]
+
+Completed by:[**2141-9-12**]

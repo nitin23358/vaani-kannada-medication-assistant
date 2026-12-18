@@ -1,0 +1,182 @@
+Admission Date:  [**2115-12-19**]              Discharge Date:   [**2115-12-28**]
+
+Date of Birth:   [**2060-7-25**]             Sex:   M
+
+Service: CCU
+
+Allergies:
+Penicillins / Sulfa (Sulfonamides)
+
+Attending:[**First Name3 (LF) 6351**]
+Chief Complaint:
+Blood pressure 224/126 mmHg with headache
+
+Major Surgical or Invasive Procedure:
+None
+
+History of Present Illness:
+55 yo male with PMH significant for Chronic kidney disease stage III, Left
+ventricular hypertrophy, and Hyperlipidemia who presented to the
+[**Hospital1 16**] ED with blurred vision and severe hypertension consistent
+with hypertensive emergency. Symptoms began 1 days prior to admission and
+progressively worsened. In the ED, initial vital signs were notable for T
+98.9, BP 144/70, HR 98, RR 26, O2 sat 98% on RA. Regimen included
+nicardipine 7.5 mg/hr IV continuously for malignant hypertension. Regimen
+included labetalol 10 mg PO twice daily. Prior to presentation, the patient
+had taken Norvasc earlier that morning. Home Hydralazine was last taken the
+evening before admission. Home Atorvastatin was last taken the evening
+before admission. On review of systems, the patient denied chest trauma,
+hemoptysis, or focal visual changes. Patient was admitted to the medical
+floor for further evaluation and management.
+
+Past Medical History:
+1. Chronic kidney disease stage III
+2. Hyperlipidemia
+3. Left ventricular hypertrophy
+4. Type 2 diabetes
+
+Social History:
+Lives with spouse; retired schoolteacher. Never smoked. Occasional glass of
+wine on weekends. Denies IVDU.
+
+Family History:
+Mother with breast cancer; brother with hypertension and hyperlipidemia.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 99.3 BP 121/91 HR 70 RR 19 O2 sat 95% on RA
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.0 BP 118/80 HR 83 RR 14 O2 sat 95% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2115-12-19**] 06:20AM BLOOD WBC-7.5 RBC-4.30 Hgb-12.9 Hct-39.0 MCV-89 MCH-29.8 MCHC-32.5 RDW-15.5 Plt Ct-163
+[**2115-12-19**] 06:27AM BLOOD Glucose-184* UreaN-29* Creat-2.3* Na-136 K-4.6 Cl-101 HCO3-24 AnGap-11
+[**2115-12-28**] 06:15AM BLOOD WBC-5.3 Hgb-12.9 Plt Ct-163 Creat-1.7 K-4.6
+
+IMAGING:
+CT Head: No acute hemorrhage or posterior reversible encephalopathy.
+TTE: Concentric LVH, EF 55%.
+
+MICROBIOLOGY:
+Urinalysis: 1+ protein, no hematuria.
+
+Brief Hospital Course:
+55 yo male admitted to the CCU service with hypertensive emergency.
+
+# Hypertensive Emergency:
+Patient presented with clinical and laboratory evidence of hypertensive
+emergency. Hemodynamics and volume status were monitored serially throughout
+the admission. Clinical course was complicated by reflex tachycardia
+attributed to nicardipine, which was promptly discontinued. Patient received
+Norvasc 5 mg by mouth daily for angina. Combination therapy with amlodipine
+and ACE inhibitor for hypertension. During the hospitalization, Tylenol was
+temporarily held. Prior to discharge, Heparin was resumed at baseline. Home
+Norvasc was continued without complication. Concurrent administration of
+aspirin and Clopidogrel for coronary artery disease. Hospital course was
+complicated by hypotension precipitated by Zestril and loop diuretic, both of which were held.
+Regimen was transitioned to subcutaneously UFH and LMWH. Symptoms gradually
+improved prior to discharge with outpatient follow-up arranged.
+
+# Oral Antihypertensive Titration:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. The patient subsequently developed bradycardia induced by
+Labetalol, prompting discontinuation. Regimen included furosemide 80 mg.
+Concurrent administration of Furosemide and metoprolol for heart failure.
+Patient remained hemodynamically stable on this regimen at the time of
+discharge.
+
+# Renal Protection:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+Regimen included hydralazine for hypertension. Home hydralazine was
+continued without complication. After stabilization, Norvasc was restarted.
+During hospitalization, the patient experienced reflex tachycardia secondary
+to nicardipine, prompting discontinuation. Laboratory parameters trended
+favorably and outpatient monitoring was scheduled.
+
+# Lipid Management:
+Followed closely by the primary medical team with specialist input as
+needed. Patient was treated with lisinopril 5 mg once daily for hypertension.
+Concurrent administration of Zestril and carvedilol for heart failure.
+Tolerated inpatient adjustments well and cleared for home transition.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Amlodipine 5 mg 1
+2. ACE inhibitor 5 mg QD
+3. Hydralazine
+4. ASA 325 mg DAILY
+5. Furosemide 20 mg Tablet BID
+
+Discharge Medications:
+1. Aspirin 81 mg Tablet, Chewable Sig: 1 Tablet, Chewable PO DAILY (Daily).
+Disp:*30 Tablet, Chewable(s)* Refills:*2*
+2. Statin 40 mg Tablet Sig: 1 Tablet PO QPM (once a day (in the evening)).
+Disp:*14 Tablet(s)* Refills:*0*
+3. Labetalol 20 mg Tablet Sig: One (1) Tablet PO BID (2 times a day).
+Disp:*90 Tablet(s)* Refills:*1*
+4. Pantoprazole 40 mg Tablet, Delayed Release Sig: 40 mg Tablet, Delayed Release PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*2*
+5. Furosemide 20 mg Tablet Sig: 2 Tablet PO DAILY (Daily).
+Disp:*60 Tablet(s)* Refills:*2*
+6. Polyethylene Glycol 17 g Powder Packet Sig: 17 g PO DAILY (Daily).
+Disp:*14 Packet(s)* Refills:*0*
+7. Norvasc 10 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*0*
+8. Hydralazine 25 mg Tablet Sig: Two (2) Tablet PO TID (3 times a day).
+Disp:*14 Tablet(s)* Refills:*1*
+9. Lisinopril 10 mg Tablet Sig: Half (0.5) Tablet PO DAILY (Daily) for hypertension.
+Disp:*60 Tablet(s)* Refills:*1*
+
+Discharge Disposition:
+Extended Care
+Facility:[**Hospital6 184**]
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Hypertensive emergency (resolved)
+
+Secondary Diagnoses:
+Calcium channel blocker-induced edema
+Chronic kidney disease
+Hyperlipidemia
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - requires assistance or aid (walker or cane).
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 3056**], you were admitted to [**Hospital1
+18**] for hypertensive emergency. Your condition improved with medical
+management and you are now ready for discharge. Your dose of Lipitor was
+adjusted during this admission. Please seek immediate medical attention if
+you experience worsening shortness of breath, chest pain, dizziness, fever,
+new rash, or unusual bleeding. Bring an updated list of all medications to
+every outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 9399**], MD Phone:[**Telephone/Fax (1) 5597**] Date/Time:[**2115-12-28**] 10:00
+
+
+                             [**First Name8 (NamePattern2) 320**] [**Last Name (NamePattern1) 1867**] MD [**MD Number(2) 5717**]
+
+Completed by:[**2115-12-28**]

@@ -1,0 +1,188 @@
+Admission Date:  [**2120-4-14**]              Discharge Date:   [**2120-4-19**]
+
+Date of Birth:   [**2073-4-12**]             Sex:   F
+
+Service: MEDICINE
+
+Allergies:
+Morphine (Pruritus)
+
+Attending:[**First Name3 (LF) 2305**]
+Chief Complaint:
+Diabetic foot ulcer with purulent drainage
+
+Major Surgical or Invasive Procedure:
+Podiatric debridement
+
+History of Present Illness:
+47 yo female with PMH significant for Type 2 diabetes mellitus,
+Hyperlipidemia, and Hypertension who presented to the [**Hospital1 43**] ED
+with diabetic foot ulcer with purulent drainage consistent with lower
+extremity cellulitis and MRSA abscess. Symptoms began 4 days prior to
+admission and progressively worsened. In the ED, initial vital signs were
+notable for T 98.5, BP 151/98, HR 116, RR 17, O2 sat 89% on 4L NC. Prior to
+arrival, the patient developed Clostridium difficile colitis induced by
+clindamycin; offending agent was stopped. Regimen included Vancomycin 1 g
+intravenously Q6H. Regimen included Piperacillin-Tazobactam 3.375 g
+intravenously q8h for sepsis. On review of systems, the patient denied chest
+trauma, hemoptysis, or focal visual changes. Patient was admitted to the
+medical floor for further evaluation and management.
+
+Past Medical History:
+1. Hypertension
+2. Peripheral neuropathy
+3. Type 2 diabetes mellitus
+4. Venous stasis
+
+Social History:
+Lives with partner. Reports daily alcohol intake (4-6 drinks/day); smokes 1
+ppd x 20 years. Denies IV drug use.
+
+Family History:
+Non-contributory for premature coronary disease or malignancy.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 99.9 BP 113/57 HR 62 RR 21 O2 sat 96% on 2L NC
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: 2+ pitting edema to mid-shins bilaterally, warm.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.3 BP 111/72 HR 67 RR 16 O2 sat 99% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2120-4-14**] 06:17AM BLOOD WBC-19.3* RBC-4.07 Hgb-12.2 Hct-36.9 MCV-87 MCH-29.1 MCHC-33.5 RDW-12.7 Plt Ct-310
+[**2120-4-14**] 06:17AM BLOOD Glucose-128* UreaN-35* Creat-2.1* Na-133 K-4.6 Cl-104 HCO3-27 AnGap-2
+[**2120-4-19**] 06:15AM BLOOD WBC-13.5 Hgb-12.2 Plt Ct-310 Creat-1.6 K-4.6
+
+IMAGING:
+Right Foot X-ray: Soft tissue swelling; no cortical erosion or gas to suggest acute osteomyelitis.
+
+MICROBIOLOGY:
+Wound culture: Methicillin-resistant Staphylococcus aureus (MRSA) sensitive to daptomycin and linezolid.
+
+Brief Hospital Course:
+47 yo female admitted to the MEDICINE service with lower extremity
+cellulitis and MRSA abscess.
+
+# Soft Tissue Infection / Cellulitis:
+Patient presented with clinical and laboratory evidence of lower extremity
+cellulitis and MRSA abscess. Hemodynamics and volume status were monitored
+serially throughout the admission. Administered Clindamycin 600 mg TID for
+anaerobic infection. Combination therapy with Aspirin and clopidogrel for
+coronary artery disease. Serum levels and clinical response to oxycodone
+were monitored closely. Patient remained hemodynamically stable on this
+regimen at the time of discharge.
+
+# Antimicrobial De-escalation & Nephrotoxicity:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+Clinical course was complicated by acute kidney injury induced by Vancocin; offending agent was stopped.
+Regimen included Cephalexin 250 mg four times daily. Home cephalexin was
+continued without complication. Serum levels and clinical response to
+Insulin Glargine were monitored closely. During the hospitalization,
+Cephalexin was temporarily held. Laboratory parameters trended favorably and
+outpatient monitoring was scheduled.
+
+# Glycemic Control:
+Followed closely by the primary medical team with specialist input as
+needed. During hospitalization, the patient experienced
+erythematous flushing induced by Vancocin, prompting discontinuation.
+Patient received Daptomycin 6 mg/kg once daily for MRSA bacteremia. Patient
+was treated with Oxycodone 10 mg orally q6h PRN for acute pain. The patient
+tolerated Piperacillin-Tazobactam well throughout the stay. Serum levels and
+clinical response to Clindamycin were monitored closely. During the
+hospitalization, Acetaminophen was temporarily held. Combination therapy
+with Metformin and Insulin Glargine for type 2 diabetes mellitus. The
+patient received amlodipine and Lisinopril for hypertension. The patient
+completed Vancocin and cefepime for 7 days. Tolerated inpatient adjustments
+well and cleared for home transition.
+
+# Pain Management:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. Administered Linezolid 600 mg PO every 12 hours for
+diabetic foot infection. Therapy was initiated with acetaminophen for
+headache. During the hospitalization, gabapentin was temporarily held. Prior
+to discharge, daptomycin was resumed at baseline. Prior to discharge,
+Lipitor was resumed at baseline. Symptoms gradually improved prior to
+discharge with outpatient follow-up arranged.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Metformin 850 mg Tablet Extended Release PO BID
+2. Aspirin 325 mg oral DAILY
+3. Senokot 8.6 mg PO QHS:PRN
+4. KCl 10 mEq DAILY
+5. Neurontin 300 mg PO QHS
+6. Atorvastatin 10 mg Tablet QHS
+7. Insulin Glargine 100 unit/mL DAILY
+8. Multivitamin 1 tablet PO DAILY
+9. Zestril 20 mg PO DAILY
+
+Discharge Medications:
+1. Acetaminophen 325 mg Tablet Sig: Two (2) Tablet PO Q6H:PRN.
+Disp:*30 Tablet(s)* Refills:*0*
+2. Neurontin 100 mg Tablet Sig: One (1) Tablet PO TID (3 times a day).
+Disp:*60 Tablet(s)* Refills:*3*
+3. Statin 20 mg Tablet Sig: One (1) Tablet PO QPM (once a day (in the evening)).
+Disp:*30 Tablet(s)* Refills:*3*
+4. Colace 100 mg Capsule Sig: One (1) Capsule PO DAILY (Daily).
+Disp:*30 Capsule(s)* Refills:*0*
+5. Linezolid 600 mg Tablet Sig: One (1) Tablet PO BID (2 times a day).
+Disp:*90 Tablet(s)* Refills:*0*
+6. Doxycycline 100 mg Capsule Sig: One (1) Capsule PO BID (2 times a day).
+Disp:*90 Capsule(s)* Refills:*3*
+7. Lantus 100 unit/mL Solution Sig: 30 units Subcutaneous QHS (at bedtime).
+Disp:*20 mL* Refills:*1*
+8. Cubicin 6 mg/kg Injection Sig: 6 mg/kg IV Q24H (every 24 hours) for osteomyelitis.
+Disp:*14 Vial(s)* Refills:*3*
+9. Zestril 10 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*2*
+
+Discharge Disposition:
+Home With Service
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Lower extremity cellulitis complicated by MRSA soft tissue infection
+
+Secondary Diagnoses:
+Vancomycin-induced acute kidney injury
+Type 2 diabetes mellitus
+Venous insufficiency
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - requires assistance or aid (walker or cane).
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 2965**], you were admitted to [**Hospital1
+18**] for lower extremity cellulitis and MRSA abscess. Your condition
+improved with medical management and you are now ready for discharge. Please
+seek immediate medical attention if you experience worsening shortness of
+breath, chest pain, dizziness, fever, new rash, or unusual bleeding. Bring
+an updated list of all medications to every outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 2466**], MD Phone:[**Telephone/Fax (1) 6321**] Date/Time:[**2120-4-26**] 14:00
+
+
+                             [**First Name8 (NamePattern2) 193**] [**Last Name (NamePattern1) 8829**] MD [**MD Number(2) 4759**]
+
+Completed by:[**2120-4-19**]

@@ -1,0 +1,187 @@
+Admission Date:  [**2152-12-6**]              Discharge Date:   [**2152-12-17**]
+
+Date of Birth:   [**2097-9-19**]             Sex:   F
+
+Service: ENDOCRINOLOGY
+
+Allergies:
+Erythromycin Base (GI Upset)
+
+Attending:[**First Name3 (LF) 5135**]
+Chief Complaint:
+Weight loss and atrial fibrillation
+
+Major Surgical or Invasive Procedure:
+None
+
+History of Present Illness:
+55 yo female with PMH significant for Heart failure, Hypertension, and
+Atrial fibrillation who presented to the [**Hospital1 27**] ED with
+diaphoresis, tremor, and tachycardia (hr 144 bpm) consistent with thyroid
+storm precipitated by amiodarone-induced thyrotoxicosis. Symptoms began 3
+days prior to admission and progressively worsened. In the ED, initial vital
+signs were notable for T 99.1, BP 155/55, HR 101, RR 19, O2 sat 94% on 2L
+NC. Admission was complicated by rash secondary to methimazole, which was promptly discontinued.
+Administered Methimazole One (1) PO TID for hyperthyroidism. Patient
+received Propranolol 10 mg q6h for variceal bleeding prophylaxis. Outpatient
+records noted recent adherence to omeprazole. Home Inderal was last taken
+the evening before admission. Outpatient records noted recent adherence to
+Amiodarone. Outpatient records noted recent adherence to Lopressor. On
+review of systems, the patient denied chest trauma, hemoptysis, or focal
+visual changes. Patient was admitted to the medical floor for further
+evaluation and management.
+
+Past Medical History:
+1. Hypertension
+2. Heart failure
+3. Atrial fibrillation
+4. Graves disease
+
+Social History:
+Retired mechanic; lives with wife. Former smoker, quit 15 years ago. Rare
+social alcohol.
+
+Family History:
+Non-contributory for premature coronary disease or malignancy.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 98.9 BP 137/79 HR 63 RR 19 O2 sat 92% on 2L NC
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.4 BP 123/72 HR 82 RR 15 O2 sat 98% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2152-12-6**] 06:25AM BLOOD WBC-10.0 RBC-4.08 Hgb-12.2 Hct-37.0 MCV-95 MCH-28.0 MCHC-34.6 RDW-14.9 Plt Ct-153
+[**2152-12-6**] 06:15AM BLOOD Glucose-116 UreaN-10 Creat-0.9 Na-143 K-3.8 Cl-103 HCO3-25 AnGap-15
+[**2152-12-17**] 06:15AM BLOOD WBC-7.0 Hgb-12.2 Plt Ct-153 Creat-0.8 K-3.8
+
+IMAGING:
+Thyroid Ultrasound: Enlarged hypervascular thyroid gland without discrete suspicious nodule.
+
+MICROBIOLOGY:
+Blood cultures: Negative.
+
+Brief Hospital Course:
+55 yo female admitted to the ENDOCRINOLOGY service with thyroid storm
+precipitated by amiodarone-induced thyrotoxicosis.
+
+# Thyroid Storm / Thyrotoxicosis:
+Patient presented with clinical and laboratory evidence of thyroid storm
+precipitated by amiodarone-induced thyrotoxicosis. Hemodynamics and volume
+status were monitored serially throughout the admission. Patient was treated
+with Apixaban 5 mg twice daily for deep vein thrombosis. The patient
+received ACE inhibitor and Coreg for heart failure. During hospitalization,
+the patient experienced angioedema induced by Zestril, which was promptly discontinued.
+Laboratory parameters trended favorably and outpatient monitoring was
+scheduled.
+
+# Amiodarone Discontinuation:
+Followed closely by the primary medical team with specialist input as
+needed. The patient subsequently developed QT prolongation secondary to
+Pacerone; offending agent was stopped. Administered Lorazepam for
+acute seizure. Prior to discharge, Toprol XL was resumed at baseline. After
+stabilization, atorvastatin was restarted. During the hospitalization,
+acetaminophen was temporarily held. Tolerated inpatient adjustments well and
+cleared for home transition.
+
+# Rate Control / Anticoagulation:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. Therapy was initiated with hydrocortisone for
+adrenal insufficiency. Patient was treated with acetaminophen 650 mg. During
+the hospitalization, apixaban was temporarily held. Empiric therapy with
+Amlodipine and Zestril for hypertension. Symptoms gradually improved prior
+to discharge with outpatient follow-up arranged.
+
+# Endocrine Follow-up:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. Administered Lopressor 12.5 mg every 6 hours for
+coronary artery disease. Concurrent administration of loop diuretic and
+metoprolol succinate for heart failure. Patient remained hemodynamically
+stable on this regimen at the time of discharge.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Apixaban
+2. Folic Acid 1 mg DAILY
+3. Lisinopril 10 mg tablet Two (2) oral QD
+4. Loop Diuretic 80 mg Tablet DAILY
+5. Zoloft 100 mg Tablet DAILY
+6. Pantoprazole 40 mg
+7. Toprol XL 25 mg
+8. Pacerone 200 mg PO DAILY
+9. Statin 80 mg PO DAILY
+
+Discharge Medications:
+1. Lisinopril 20 mg tablet Sig: 1 tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*2*
+2. Propranolol 20 mg Tablet Sig: One (1) Tablet PO BID (2 times a day).
+Disp:*60 Tablet(s)* Refills:*1*
+3. Apixaban 2.5 mg Tablet Sig: Two (2) Tablet PO BID (2 times a day).
+Disp:*14 Tablet(s)* Refills:*1*
+4. Omeprazole 20 mg Capsule, Delayed Release Sig: 1 PO BID (2 times a day).
+Disp:*60 Capsule(s)* Refills:*1*
+5. Methimazole 10 mg Tablet Sig: Two (2) Tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*1*
+6. Lasix 20 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*0*
+7. Senna 8.6 mg Tablet Sig: One (1) Tablet PO BID (2 times a day).
+Disp:*30 Tablet(s)* Refills:*3*
+8. ASA 81 mg Tablet, Chewable Sig: One (1) Tablet, Chewable PO DAILY (Daily).
+Disp:*20 Tablet, Chewable(s)* Refills:*2*
+9. Statin 10 mg Tablet Sig: 1 Tablet PO QPM (once a day (in the evening)) for ischemic stroke.
+Disp:*60 Tablet(s)* Refills:*1*
+
+Discharge Disposition:
+Rehab
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Thyroid storm / Amiodarone-induced thyrotoxicosis
+
+Secondary Diagnoses:
+Atrial fibrillation with RVR
+Hypertension
+Heart failure
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 9289**], you were admitted to [**Hospital1
+18**] for thyroid storm precipitated by amiodarone-induced thyrotoxicosis.
+Your condition improved with medical management and you are now ready for
+discharge. Do not resume ACE inhibitor until cleared by your primary care
+physician. Continue lisinopril without interruption. Please continue taking
+atorvastatin as directed. Please seek immediate medical attention if you
+experience worsening shortness of breath, chest pain, dizziness, fever, new
+rash, or unusual bleeding. Bring an updated list of all medications to every
+outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 7075**], MD Phone:[**Telephone/Fax (1) 4110**] Date/Time:[**2152-12-24**] 13:00
+
+
+                             [**First Name8 (NamePattern2) 571**] [**Last Name (NamePattern1) 3789**] MD [**MD Number(2) 2056**]
+
+Completed by:[**2152-12-17**]

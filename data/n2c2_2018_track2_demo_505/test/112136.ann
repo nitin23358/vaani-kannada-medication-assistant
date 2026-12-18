@@ -1,0 +1,198 @@
+T1	ADE 811 823	hyperkalemia
+T2	Drug 838 845	Bactrim
+T3	Drug 889 906	Calcium Gluconate
+T4	Dosage 907 910	1 g
+T5	Frequency 911 915	stat
+T6	Reason 920 932	hyperkalemia
+T7	Drug 951 966	regular insulin
+T8	Strength 967 978	100 unit/mL
+T9	Drug 3250 3263	loop diuretic
+T10	Reason 3268 3301	acute decompensated heart failure
+T11	Drug 3324 3337	loop diuretic
+T12	Drug 3342 3351	Aldactone
+T13	Reason 3356 3363	ascites
+T14	Drug 3387 3415	Sodium Polystyrene Sulfonate
+T15	ADE 3477 3489	hyponatremia
+T16	Drug 3504 3518	Spironolactone
+T17	Drug 3523 3536	loop diuretic
+T18	Drug 3775 3804	trimethoprim-sulfamethoxazole
+T19	Drug 3848 3858	tamsulosin
+T20	Drug 3906 3919	Metformin HCl
+T21	Drug 3924 3930	Lantus
+T22	Reason 3935 3959	type 2 diabetes mellitus
+T23	Drug 3982 3992	Glucophage
+T24	Drug 3997 4013	insulin glargine
+T25	Reason 4018 4042	type 2 diabetes mellitus
+T26	Drug 4244 4265	Dextrose 50% in Water
+T27	Route 4266 4273	IV push
+T28	Frequency 4274 4283	as needed
+T29	Reason 4288 4309	hyperkalemia protocol
+T30	ADE 4346 4364	drug-induced lupus
+T31	Drug 4378 4389	hydralazine
+T32	Drug 4458 4486	Sodium Polystyrene Sulfonate
+T33	Drug 4540 4554	insulin lispro
+T34	Drug 4559 4563	D50W
+T35	Reason 4568 4580	hyperkalemia
+T36	Drug 4603 4616	Oxycodone HCl
+T37	Drug 4621 4634	Acetaminophen
+T38	Reason 4639 4658	post-operative pain
+T39	Drug 4681 4694	loop diuretic
+T40	Drug 4699 4708	Toprol XL
+T41	Reason 4713 4726	heart failure
+T42	Drug 4753 4762	Oxycodone
+T43	Drug 4767 4780	Acetaminophen
+T44	Reason 4785 4804	post-operative pain
+T45	Drug 5008 5036	Sodium Polystyrene Sulfonate
+T46	Strength 5037 5041	30 g
+T47	Reason 5046 5065	potassium reduction
+T48	Drug 5095 5102	Tylenol
+T49	Drug 5560 5569	Aldactone
+T50	Strength 5570 5575	25 mg
+T51	Frequency 5576 5581	DAILY
+T52	Drug 5585 5594	Metformin
+T53	Strength 5595 5601	500 mg
+T54	Frequency 5602 5605	BID
+T55	Drug 5609 5616	Zestril
+T56	Strength 5617 5622	40 mg
+T57	Route 5623 5627	oral
+T58	Frequency 5628 5630	QD
+T59	Drug 5634 5645	Allopurinol
+T60	Strength 5646 5652	300 mg
+T61	Frequency 5653 5658	DAILY
+T62	Drug 5662 5675	Loop Diuretic
+T63	Drug 5679 5708	Trimethoprim-Sulfamethoxazole
+T64	Strength 5709 5719	160-800 mg
+T65	Frequency 5720 5723	BID
+T66	Drug 5727 5734	Norvasc
+T67	Strength 5735 5741	2.5 mg
+T68	Frequency 5742 5747	DAILY
+T69	Drug 5775 5791	Insulin Glargine
+T70	Strength 5792 5803	100 unit/mL
+T71	Form 5804 5812	Solution
+T72	Dosage 5818 5826	24 units
+T73	Route 5827 5839	Subcutaneous
+T74	Frequency 5840 5856	QHS (at bedtime)
+T75	Drug 5886 5896	Tamsulosin
+T76	Strength 5897 5903	0.4 mg
+T77	Form 5904 5929	Capsule, Extended Release
+T78	Dosage 5935 5942	One (1)
+T79	Route 5943 5945	PO
+T80	Frequency 5946 5962	QHS (at bedtime)
+T81	Drug 6000 6008	Zyloprim
+T82	Strength 6009 6015	100 mg
+T83	Form 6016 6022	Tablet
+T84	Dosage 6028 6029	1
+T85	Form 6030 6036	Tablet
+T86	Route 6037 6039	PO
+T87	Frequency 6040 6053	DAILY (Daily)
+T88	Drug 6090 6100	Amlodipine
+T89	Strength 6101 6105	5 mg
+T90	Form 6106 6112	Tablet
+T91	Dosage 6118 6125	One (1)
+T92	Form 6126 6132	Tablet
+T93	Route 6133 6135	PO
+T94	Frequency 6136 6149	DAILY (Daily)
+T95	Drug 6186 6197	Hydralazine
+T96	Strength 6198 6203	10 mg
+T97	Form 6204 6210	Tablet
+T98	Dosage 6216 6217	1
+T99	Form 6218 6224	Tablet
+T100	Route 6225 6227	PO
+T101	Frequency 6228 6247	TID (3 times a day)
+T102	Drug 6284 6294	Furosemide
+T103	Strength 6295 6300	80 mg
+T104	Form 6301 6307	Tablet
+T105	Dosage 6313 6314	2
+T106	Form 6315 6321	Tablet
+T107	Route 6322 6324	PO
+T108	Frequency 6325 6338	DAILY (Daily)
+T109	Duration 6343 6349	7 days
+T110	Drug 6386 6393	Tylenol
+T111	Strength 6394 6400	650 mg
+T112	Form 6401 6407	Tablet
+T113	Dosage 6413 6419	650 mg
+T114	Form 6420 6426	Tablet
+T115	Route 6427 6429	PO
+T116	Frequency 6430 6437	Q6H:PRN
+R1	ADE-Drug Arg1:T1 Arg2:T2
+R2	Dosage-Drug Arg1:T4 Arg2:T3
+R3	Frequency-Drug Arg1:T5 Arg2:T3
+R4	Reason-Drug Arg1:T6 Arg2:T3
+R5	Strength-Drug Arg1:T8 Arg2:T7
+R6	Reason-Drug Arg1:T10 Arg2:T9
+R7	Reason-Drug Arg1:T13 Arg2:T11
+R8	Reason-Drug Arg1:T13 Arg2:T12
+R9	ADE-Drug Arg1:T15 Arg2:T16
+R10	ADE-Drug Arg1:T15 Arg2:T17
+R11	Reason-Drug Arg1:T22 Arg2:T20
+R12	Reason-Drug Arg1:T22 Arg2:T21
+R13	Reason-Drug Arg1:T25 Arg2:T23
+R14	Reason-Drug Arg1:T25 Arg2:T24
+R15	Route-Drug Arg1:T27 Arg2:T26
+R16	Frequency-Drug Arg1:T28 Arg2:T26
+R17	Reason-Drug Arg1:T29 Arg2:T26
+R18	ADE-Drug Arg1:T30 Arg2:T31
+R19	Reason-Drug Arg1:T35 Arg2:T33
+R20	Reason-Drug Arg1:T35 Arg2:T34
+R21	Reason-Drug Arg1:T38 Arg2:T36
+R22	Reason-Drug Arg1:T38 Arg2:T37
+R23	Reason-Drug Arg1:T41 Arg2:T39
+R24	Reason-Drug Arg1:T41 Arg2:T40
+R25	Reason-Drug Arg1:T44 Arg2:T42
+R26	Reason-Drug Arg1:T44 Arg2:T43
+R27	Strength-Drug Arg1:T46 Arg2:T45
+R28	Reason-Drug Arg1:T47 Arg2:T45
+R29	Strength-Drug Arg1:T50 Arg2:T49
+R30	Frequency-Drug Arg1:T51 Arg2:T49
+R31	Strength-Drug Arg1:T53 Arg2:T52
+R32	Frequency-Drug Arg1:T54 Arg2:T52
+R33	Strength-Drug Arg1:T56 Arg2:T55
+R34	Route-Drug Arg1:T57 Arg2:T55
+R35	Frequency-Drug Arg1:T58 Arg2:T55
+R36	Strength-Drug Arg1:T60 Arg2:T59
+R37	Frequency-Drug Arg1:T61 Arg2:T59
+R38	Strength-Drug Arg1:T64 Arg2:T63
+R39	Frequency-Drug Arg1:T65 Arg2:T63
+R40	Strength-Drug Arg1:T67 Arg2:T66
+R41	Frequency-Drug Arg1:T68 Arg2:T66
+R42	Strength-Drug Arg1:T70 Arg2:T69
+R43	Form-Drug Arg1:T71 Arg2:T69
+R44	Dosage-Drug Arg1:T72 Arg2:T69
+R45	Route-Drug Arg1:T73 Arg2:T69
+R46	Frequency-Drug Arg1:T74 Arg2:T69
+R47	Strength-Drug Arg1:T76 Arg2:T75
+R48	Form-Drug Arg1:T77 Arg2:T75
+R49	Dosage-Drug Arg1:T78 Arg2:T75
+R50	Route-Drug Arg1:T79 Arg2:T75
+R51	Frequency-Drug Arg1:T80 Arg2:T75
+R52	Strength-Drug Arg1:T82 Arg2:T81
+R53	Form-Drug Arg1:T83 Arg2:T81
+R54	Form-Drug Arg1:T85 Arg2:T81
+R55	Dosage-Drug Arg1:T84 Arg2:T81
+R56	Route-Drug Arg1:T86 Arg2:T81
+R57	Frequency-Drug Arg1:T87 Arg2:T81
+R58	Strength-Drug Arg1:T89 Arg2:T88
+R59	Form-Drug Arg1:T90 Arg2:T88
+R60	Form-Drug Arg1:T92 Arg2:T88
+R61	Dosage-Drug Arg1:T91 Arg2:T88
+R62	Route-Drug Arg1:T93 Arg2:T88
+R63	Frequency-Drug Arg1:T94 Arg2:T88
+R64	Strength-Drug Arg1:T96 Arg2:T95
+R65	Form-Drug Arg1:T97 Arg2:T95
+R66	Form-Drug Arg1:T99 Arg2:T95
+R67	Dosage-Drug Arg1:T98 Arg2:T95
+R68	Route-Drug Arg1:T100 Arg2:T95
+R69	Frequency-Drug Arg1:T101 Arg2:T95
+R70	Strength-Drug Arg1:T103 Arg2:T102
+R71	Form-Drug Arg1:T104 Arg2:T102
+R72	Form-Drug Arg1:T106 Arg2:T102
+R73	Dosage-Drug Arg1:T105 Arg2:T102
+R74	Route-Drug Arg1:T107 Arg2:T102
+R75	Frequency-Drug Arg1:T108 Arg2:T102
+R76	Duration-Drug Arg1:T109 Arg2:T102
+R77	Strength-Drug Arg1:T111 Arg2:T110
+R78	Form-Drug Arg1:T112 Arg2:T110
+R79	Form-Drug Arg1:T114 Arg2:T110
+R80	Dosage-Drug Arg1:T113 Arg2:T110
+R81	Route-Drug Arg1:T115 Arg2:T110
+R82	Frequency-Drug Arg1:T116 Arg2:T110

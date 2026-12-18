@@ -1,0 +1,193 @@
+Admission Date:  [**2146-9-13**]              Discharge Date:   [**2146-9-24**]
+
+Date of Birth:   [**2067-12-19**]             Sex:   F
+
+Service: MEDICINE
+
+Allergies:
+Penicillins / Sulfa (Sulfonamides)
+
+Attending:[**First Name3 (LF) 1222**]
+Chief Complaint:
+Fever, hypotension, and altered mental status
+
+Major Surgical or Invasive Procedure:
+Foley catheter insertion
+
+History of Present Illness:
+79 yo female with PMH significant for Stroke, Type 2 diabetes mellitus, and
+Hypertension who presented to the [**Hospital1 87**] ED with fever,
+hypotension, and altered mental status consistent with severe sepsis
+secondary to urinary tract infection. Symptoms began 4 days prior to
+admission and progressively worsened. In the ED, initial vital signs were
+notable for T 101.5, BP 170/61, HR 69, RR 17, O2 sat 97% on RA. Prior to
+arrival, the patient developed tachyarrhythmia attributed to Levophed, which was promptly discontinued.
+Regimen included Norepinephrine for vasopressor support. Patient was treated
+with normal saline 0.9 % IV at 100 mL/hr. On review of systems, the patient
+denied chest trauma, hemoptysis, or focal visual changes. Patient was
+admitted to the medical floor for further evaluation and management.
+
+Past Medical History:
+1. Benign prostatic hyperplasia
+2. Chronic kidney disease
+3. Hypertension
+4. Type 2 diabetes mellitus
+5. Stroke
+
+Social History:
+Lives with family; works in construction. Drinks 2-3 beers on weekends; 15
+pack-year smoking history, quit 2 years ago.
+
+Family History:
+Father passed from myocardial infarction at age 68; mother with hypertension
+and type 2 diabetes.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 100.8 BP 145/91 HR 89 RR 17 O2 sat 98% on 2L NC
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.0 BP 134/71 HR 84 RR 17 O2 sat 95% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2146-9-13**] 06:22AM BLOOD WBC-18.4* RBC-3.59 Hgb-10.8* Hct-32.5* MCV-87 MCH-29.7 MCHC-33.5 RDW-14.0 Plt Ct-264
+[**2146-9-13**] 06:26AM BLOOD Glucose-107 UreaN-30* Creat-2.3* Na-133 K-4.4 Cl-104 HCO3-19 AnGap-10
+[**2146-9-13**] 06:30AM BLOOD Lactate-5.5*
+[**2146-9-24**] 06:15AM BLOOD WBC-12.8 Hgb-10.8 Plt Ct-264 Creat-1.8 K-4.4
+
+IMAGING:
+Renal Ultrasound: Mild bilateral hydronephrosis, no obstructing calculus.
+CXR: Clear lung fields.
+
+MICROBIOLOGY:
+Blood cultures x2: Escherichia coli, pan-sensitive.
+Urine culture: >100,000 CFU/mL Escherichia coli.
+
+Brief Hospital Course:
+79 yo female admitted to the MEDICINE service with severe sepsis secondary
+to urinary tract infection.
+
+# Septic Shock / Bacteremia:
+Patient presented with clinical and laboratory evidence of severe sepsis
+secondary to urinary tract infection. Hemodynamics and volume status were
+monitored serially throughout the admission. Patient was treated with
+Ceftriaxone 2 g daily for urosepsis. Empiric therapy with lisinopril and
+Coreg for heart failure. Home Rocephin was continued without complication.
+After stabilization, Vancocin was restarted. The patient tolerated ASA well
+throughout the stay. Combination therapy with aspirin and Plavix for
+coronary artery disease. Tolerated inpatient adjustments well and cleared
+for home transition.
+
+# Acute Kidney Injury:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. Administered Solu-Cortef for refractory septic shock.
+During the hospitalization, cefepime was temporarily held. Symptoms
+gradually improved prior to discharge with outpatient follow-up arranged.
+
+# Stress-Dose Steroids:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. The patient tolerated Vancomycin well throughout the stay.
+Administered heparin 5000 unit/mL subcutaneously q12h for
+acute coronary syndrome. Serum levels and clinical response to atorvastatin
+were monitored closely. Home lisinopril was continued without complication.
+During the hospitalization, aspirin was temporarily held. Home ceftriaxone
+was continued without complication. Patient remained hemodynamically stable
+on this regimen at the time of discharge.
+
+# Home Medication Reconciliation:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+Patient was treated with Maxipime 1 g intravenously every 8 hours for
+febrile neutropenia. Prior to discharge, normal saline was resumed at
+baseline. Prior to discharge, levofloxacin was resumed at baseline. After
+stabilization, UFH was restarted. Home Neurontin was continued without
+complication. Combination therapy with senna and docusate for constipation.
+Combination therapy with Aspirin and Ticagrelor for acute coronary syndrome.
+Laboratory parameters trended favorably and outpatient monitoring was
+scheduled.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+1. Synthroid 75 mcg PO DAILY
+2. Lisinopril 10 mg oral DAILY
+3. Atorvastatin 20 mg PO DAILY
+4. Aspirin 81 mg oral DAILY
+5. Metformin
+6. Tamsulosin 0.4 mg DAILY
+7. Gabapentin 100 mg PO QHS
+
+Discharge Medications:
+1. Acetaminophen 325 mg Tablet Sig: Two (2) Tablet PO Q6H:PRN for 7 days.
+Disp:*20 Tablet(s)* Refills:*2*
+2. Metoprolol Succinate 50 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*2*
+3. Multivitamin 1 tablet Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*2*
+4. Atorvastatin 40 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*1*
+5. Levothyroxine 50 mcg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*2*
+6. Tamsulosin 0.4 mg Capsule, Extended Release Sig: 1 PO QHS (at bedtime).
+Disp:*20 Capsule(s)* Refills:*3*
+7. Neurontin 600 mg Tablet Sig: 1 Tablet PO TID (3 times a day).
+Disp:*30 Tablet(s)* Refills:*1*
+8. ACE inhibitor 5 mg tablet Sig: Two (2) tablet PO DAILY (Daily) for hypertension.
+Disp:*30 Tablet(s)* Refills:*2*
+9. ASA 81 mg Tablet, Chewable Sig: 1 Tablet, Chewable PO DAILY (Daily).
+Disp:*60 Tablet, Chewable(s)* Refills:*1*
+10. Levofloxacin 750 mg Tablet Sig: 1 Tablet PO DAILY (Daily) for urinary tract infection.
+Disp:*90 Tablet(s)* Refills:*2*
+11. Pantoprazole 40 mg Tablet, Delayed Release Sig: One (1) Tablet, Delayed Release PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*1*
+12. Docusate Sodium 100 mg Capsule Sig: One (1) Capsule PO BID (2 times a day) for opioid prophylaxis.
+Disp:*20 Capsule(s)* Refills:*3*
+
+Discharge Disposition:
+Home With Service
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Septic shock secondary to complicated urinary tract infection
+
+Secondary Diagnoses:
+Acute kidney injury
+E. coli bacteremia
+Hypertension
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - requires assistance or aid (walker or cane).
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 4446**], you were admitted to [**Hospital1
+18**] for severe sepsis secondary to urinary tract infection. Your condition
+improved with medical management and you are now ready for discharge.
+Continue normal saline without interruption. Please seek immediate medical
+attention if you experience worsening shortness of breath, chest pain,
+dizziness, fever, new rash, or unusual bleeding. Bring an updated list of
+all medications to every outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 1545**], MD Phone:[**Telephone/Fax (1) 5650**] Date/Time:[**2146-9-28**] 10:00
+
+
+                             [**First Name8 (NamePattern2) 922**] [**Last Name (NamePattern1) 9897**] MD [**MD Number(2) 1180**]
+
+Completed by:[**2146-9-24**]

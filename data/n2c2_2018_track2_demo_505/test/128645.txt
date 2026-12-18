@@ -1,0 +1,175 @@
+Admission Date:  [**2120-10-13**]              Discharge Date:   [**2120-10-22**]
+
+Date of Birth:   [**2052-11-14**]             Sex:   M
+
+Service: CCU
+
+Allergies:
+Latex
+
+Attending:[**First Name3 (LF) 9488**]
+Chief Complaint:
+Acute chest pain and diaphoresis
+
+Major Surgical or Invasive Procedure:
+Coronary artery bypass grafting x3
+
+History of Present Illness:
+68 yo male with PMH significant for Hypertension, Coronary artery disease,
+and Former tobacco use who presented to the [**Hospital1 40**] ED with
+substernal chest pain consistent with non-ST-elevation myocardial infarction
+(NSTEMI). Symptoms began 5 days prior to admission and progressively
+worsened. In the ED, initial vital signs were notable for T 99.5, BP 142/90,
+HR 115, RR 18, O2 sat 97% on 4L NC. Patient received Heparin Sodium
+5000 units q8h. Outpatient records noted recent adherence to
+acetylsalicylic acid. On review of systems, the patient denied chest trauma,
+hemoptysis, or focal visual changes. Patient was admitted to the medical
+floor for further evaluation and management.
+
+Past Medical History:
+1. Type 2 diabetes mellitus
+2. Hyperlipidemia
+3. Coronary artery disease
+4. Peripheral arterial disease
+
+Social History:
+Lives with spouse; retired schoolteacher. Never smoked. Occasional glass of
+wine on weekends. Denies IVDU.
+
+Family History:
+Father with COPD; mother with hypothyroidism and osteoarthritis.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 97.9 BP 167/76 HR 90 RR 16 O2 sat 92% on RA
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.7 BP 121/76 HR 62 RR 17 O2 sat 97% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2120-10-13**] 06:25AM BLOOD WBC-10.0 RBC-4.34 Hgb-13.0 Hct-39.3 MCV-83 MCH-30.4 MCHC-32.3 RDW-15.5 Plt Ct-254
+[**2120-10-13**] 06:16AM BLOOD Glucose-104 UreaN-15 Creat-1.0 Na-140 K-3.8 Cl-101 HCO3-20 AnGap-19
+[**2120-10-13**] 06:30AM BLOOD cTropnT-0.50*
+[**2120-10-22**] 06:15AM BLOOD WBC-7.0 Hgb-13.0 Plt Ct-254 Creat-0.8 K-3.8
+
+IMAGING:
+CXR: No acute cardiopulmonary process.
+Coronary Angiogram: 90% proximal LAD stenosis successfully stented with 1 DES, TIMI 3 flow.
+
+MICROBIOLOGY:
+Urine culture: Negative.
+
+Brief Hospital Course:
+68 yo male admitted to the CCU service with non-ST-elevation myocardial
+infarction (NSTEMI).
+
+# Acute Coronary Syndrome / NSTEMI:
+Patient presented with clinical and laboratory evidence of non-ST-elevation
+myocardial infarction (NSTEMI). Hemodynamics and volume status were
+monitored serially throughout the admission. Combination therapy with
+Zestril and Coreg for heart failure. During the hospitalization, metoprolol
+was temporarily held. Home Metformin was continued without complication. The
+patient tolerated nitroglycerin well throughout the stay. Patient remained
+hemodynamically stable on this regimen at the time of discharge.
+
+# Dual Antiplatelet Therapy:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+Prior to discharge, Metformin was resumed at baseline. Combination therapy
+with Eliquis and metoprolol succinate for atrial fibrillation. Laboratory
+parameters trended favorably and outpatient monitoring was scheduled.
+
+# Hypertension / Lipid Management:
+Followed closely by the primary medical team with specialist input as
+needed. Administered Clopidogrel 600 mg for 12 months for
+coronary artery disease. Home Omeprazole was continued without complication.
+After stabilization, ticagrelor was restarted. The patient received Senokot
+and docusate sodium for constipation. The patient completed Aspirin and
+clopidogrel for 12 months. Patient was maintained on Zestril and Lasix daily.
+Tolerated inpatient adjustments well and cleared for home transition.
+
+# Bowel Regimen:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. Administered ticagrelor One (1) twice daily for NSTEMI.
+Symptoms gradually improved prior to discharge with outpatient follow-up
+arranged.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Sertraline 100 mg Tablet PO DAILY
+2. Glucophage 500 mg DAILY
+3. Amlodipine 2.5 mg Tablet DAILY
+4. Lisinopril tablet One (1) DAILY
+5. Aspirin 325 mg oral DAILY
+6. Omeprazole 20 mg PO DAILY
+7. Lipitor 40 mg QHS
+
+Discharge Medications:
+1. Docusate Sodium 100 mg Capsule Sig: 1 Capsule PO BID (2 times a day).
+Disp:*30 Capsule(s)* Refills:*2*
+2. ASA 81 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*3*
+3. Lipitor 20 mg Tablet Sig: One (1) Tablet PO QPM (once a day (in the evening)) for NSTEMI.
+Disp:*30 Tablet(s)* Refills:*3*
+4. Metoprolol Succinate 25 mg Tablet Extended Release 24 hr Sig: Half (0.5) PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*2*
+5. Plavix 300 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*0*
+6. Lisinopril 20 mg Tablet Sig: Two (2) Tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*0*
+7. Nitrostat 0.2 mg/hr Tablet, Sublingual Sig: 1 SL Q5MIN:PRN for acute coronary syndrome.
+Disp:*20 Tablet(s)* Refills:*2*
+8. Protonix 40 mg Tablet, Delayed Release Sig: One (1) Tablet, Delayed Release PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*3*
+
+Discharge Disposition:
+Home With Service
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Non-ST elevation myocardial infarction (NSTEMI)
+
+Secondary Diagnoses:
+Coronary artery disease s/p PCI
+Hypertension
+Hyperlipidemia
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - requires assistance or aid (walker or cane).
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 4189**], you were admitted to [**Hospital1
+18**] for non-ST-elevation myocardial infarction (NSTEMI). Your condition
+improved with medical management and you are now ready for discharge. Please
+continue taking nitroglycerin as directed. Continue omeprazole without
+interruption. Please seek immediate medical attention if you experience
+worsening shortness of breath, chest pain, dizziness, fever, new rash, or
+unusual bleeding. Bring an updated list of all medications to every
+outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 8226**], MD Phone:[**Telephone/Fax (1) 1975**] Date/Time:[**2120-10-28**] 11:00
+
+
+                             [**First Name8 (NamePattern2) 990**] [**Last Name (NamePattern1) 8617**] MD [**MD Number(2) 3141**]
+
+Completed by:[**2120-10-22**]

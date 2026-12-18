@@ -1,0 +1,188 @@
+Admission Date:  [**2167-8-11**]              Discharge Date:   [**2167-8-17**]
+
+Date of Birth:   [**2132-3-3**]             Sex:   M
+
+Service: MEDICINE
+
+Allergies:
+Penicillins (Hives / Rash)
+
+Attending:[**First Name3 (LF) 7589**]
+Chief Complaint:
+Epistaxis and gross hematuria
+
+Major Surgical or Invasive Procedure:
+Nasal packing
+
+History of Present Illness:
+35 yo male with PMH significant for Hyperlipidemia, Hypertension, and Heart
+failure who presented to the [**Hospital1 25**] ED with epistaxis and gross
+hematuria consistent with supratherapeutic INR with active bleeding.
+Symptoms began 1 days prior to admission and progressively worsened. In the
+ED, initial vital signs were notable for T 99.8, BP 142/67, HR 59, RR 26, O2
+sat 96% on 4L NC. On presentation, the patient was noted to have
+gross hematuria secondary to Warfarin Sodium; offending agent was stopped.
+Patient received Phytonadione 5 mg for 2 days. Administered Diltiazem 180 mg
+daily for hypertension. Home acetaminophen was last taken the evening before
+admission. Home docusate was last taken the evening before admission.
+Outpatient records noted recent adherence to Levothyroxine. Prior to
+presentation, the patient had taken Warfarin Sodium earlier that morning.
+Home warfarin was last taken the evening before admission. On review of
+systems, the patient denied chest trauma, hemoptysis, or focal visual
+changes. Patient was admitted to the medical floor for further evaluation
+and management.
+
+Past Medical History:
+1. Hypertension
+2. Hyperlipidemia
+3. Heart failure
+4. Hypothyroidism
+
+Social History:
+Independent at baseline; lives in single-family home. Remote tobacco
+history, no current EtOH or drug use.
+
+Family History:
+Sister with rheumatoid arthritis; father with coronary artery disease s/p
+CABG.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 100.1 BP 164/65 HR 90 RR 19 O2 sat 98% on RA
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.3 BP 124/70 HR 64 RR 17 O2 sat 95% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2167-8-11**] 06:38AM BLOOD WBC-9.3 RBC-3.20 Hgb-9.6* Hct-29.0* MCV-95 MCH-28.4 MCHC-32.7 RDW-13.0 Plt Ct-325
+[**2167-8-11**] 06:38AM BLOOD Glucose-110 UreaN-12 Creat-1.1 Na-141 K-4.1 Cl-107 HCO3-24 AnGap-10
+[**2167-8-11**] 06:30AM BLOOD PT-104.1* PTT-39.0 INR(PT)-9.3*
+[**2167-8-17**] 06:15AM BLOOD WBC-6.5 Hgb-9.6 Plt Ct-325 Creat-0.9 K-4.1
+
+IMAGING:
+CT Head without contrast: No acute intracranial hemorrhage.
+Renal/Bladder US: Mild bladder wall thickening, no mass.
+
+MICROBIOLOGY:
+Urinalysis: Gross blood, negative leukocyte esterase and nitrites.
+
+Brief Hospital Course:
+35 yo male admitted to the MEDICINE service with supratherapeutic INR with
+active bleeding.
+
+# Warfarin Toxicity / Coagulopathy:
+Patient presented with clinical and laboratory evidence of supratherapeutic
+INR with active bleeding. Hemodynamics and volume status were monitored
+serially throughout the admission. Patient received apixaban 2.5 mg orally
+twice daily. The patient received amlodipine and lisinopril for hypertension.
+Serum levels and clinical response to metoprolol were monitored closely.
+During the hospitalization, Lisinopril was temporarily held. Patient
+remained hemodynamically stable on this regimen at the time of discharge.
+
+# Atrial Fibrillation Rate Control:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+Clinical course was complicated by epistaxis attributed to warfarin; offending agent was stopped.
+Therapy was initiated with NS 500 mL IV for volume resuscitation. Serum
+levels and clinical response to furosemide were monitored closely. Serum
+levels and clinical response to loop diuretic were monitored closely. The
+patient tolerated diltiazem hydrochloride well throughout the stay.
+Laboratory parameters trended favorably and outpatient monitoring was
+scheduled.
+
+# Anticoagulation Transition:
+Followed closely by the primary medical team with specialist input as
+needed. Patient was treated with Lopressor 25 mg PO twice daily for
+tachycardia. Home Synthroid was continued without complication. After
+stabilization, levothyroxine was restarted. During the hospitalization,
+Pantoprazole was temporarily held. Home levothyroxine was continued without
+complication. Tolerated inpatient adjustments well and cleared for home
+transition.
+
+# Acute Anemia:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. Patient received Protonix 40 mg. Prior to discharge,
+Zestril was resumed at baseline. Dispensed as capsule preparations of
+Prilosec and Colace. Symptoms gradually improved prior to discharge with
+outpatient follow-up arranged.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+1. Levothyroxine 25 mcg Tablet QAM
+2. Warfarin 5 mg oral DAILY
+3. Cardizem 60 mg PO Q6H
+4. ACE inhibitor 5 mg oral QD
+5. Furosemide Tablet One (1) PO BID
+6. Metoprolol 25 mg Tablet DAILY
+7. Atorvastatin Tablet One (1) QHS
+
+Discharge Medications:
+1. Metoprolol Succinate 200 mg Tablet Extended Release 24 hr Sig: Half (0.5) PO DAILY (Daily).
+Disp:*60 Tablet(s)* Refills:*0*
+2. Levothyroxine 100 mcg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*1*
+3. Apixaban 5 mg Tablet Sig: Two (2) Tablet PO BID (2 times a day).
+Disp:*20 Tablet(s)* Refills:*0*
+4. Tylenol 325 mg Tablet Sig: Two (2) Tablet PO Q6H:PRN.
+Disp:*30 Tablet(s)* Refills:*0*
+5. Lasix 40 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*2*
+6. Docusate Sodium 100 mg Capsule Sig: One (1) Capsule PO DAILY (Daily) for bowel regimen.
+Disp:*14 Capsule(s)* Refills:*0*
+7. Lipitor 20 mg Tablet Sig: One (1) Tablet PO QPM (once a day (in the evening)).
+Disp:*60 Tablet(s)* Refills:*3*
+8. Lisinopril 10 mg Tablet Sig: Half (0.5) Tablet PO DAILY (Daily).
+Disp:*60 Tablet(s)* Refills:*0*
+9. Pantoprazole 40 mg Tablet, Delayed Release Sig: 40 mg Tablet, Delayed Release PO DAILY (Daily) for gastritis.
+Disp:*90 Tablet(s)* Refills:*2*
+
+Discharge Disposition:
+Home With Service
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Warfarin-associated coagulopathy with epistaxis and hematuria
+
+Secondary Diagnoses:
+Atrial fibrillation
+Acute blood loss anemia
+Hypertension
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Out of Bed with assistance to chair or wheelchair.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 1864**], you were admitted to [**Hospital1
+18**] for supratherapeutic INR with active bleeding. Your condition improved
+with medical management and you are now ready for discharge. Continue
+Warfarin without interruption. Please continue taking atorvastatin as
+directed. Please seek immediate medical attention if you experience
+worsening shortness of breath, chest pain, dizziness, fever, new rash, or
+unusual bleeding. Bring an updated list of all medications to every
+outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 7169**], MD Phone:[**Telephone/Fax (1) 3766**] Date/Time:[**2167-8-24**] 14:00
+
+
+                             [**First Name8 (NamePattern2) 472**] [**Last Name (NamePattern1) 5378**] MD [**MD Number(2) 9134**]
+
+Completed by:[**2167-8-17**]

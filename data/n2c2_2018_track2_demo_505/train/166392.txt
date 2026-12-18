@@ -1,0 +1,191 @@
+Admission Date:  [**2169-10-9**]              Discharge Date:   [**2169-10-16**]
+
+Date of Birth:   [**2097-12-4**]             Sex:   F
+
+Service: MEDICINE
+
+Allergies:
+Penicillins / Sulfa (Sulfonamides)
+
+Attending:[**First Name3 (LF) 1563**]
+Chief Complaint:
+Worsening ascites and jaundice
+
+Major Surgical or Invasive Procedure:
+Large-volume diagnostic and therapeutic paracentesis
+
+History of Present Illness:
+72 yo female with PMH significant for Esophageal varices, Portal
+hypertension, and Chronic hepatitis C who presented to the [**Hospital1
+42**] ED with worsening ascites and jaundice consistent with decompensated
+cirrhosis with hepatic encephalopathy. Symptoms began 1 days prior to
+admission and progressively worsened. In the ED, initial vital signs were
+notable for T 101.2, BP 104/95, HR 60, RR 21, O2 sat 93% on 4L NC. Therapy
+was initiated with lactulose for constipation. Administered rifaximin 550 mg
+PO for encephalopathy prophylaxis. Prior to presentation, the patient had
+taken Omeprazole earlier that morning. Home KCl was last taken the evening
+before admission. Outpatient records noted recent adherence to loop diuretic.
+Home multivitamin was last taken the evening before admission. On review of
+systems, the patient denied chest trauma, hemoptysis, or focal visual
+changes. Patient was admitted to the medical floor for further evaluation
+and management.
+
+Past Medical History:
+1. Alcoholic cirrhosis
+2. Esophageal varices
+3. Chronic hepatitis C
+4. Ascites
+5. Portal hypertension
+
+Social History:
+Independent at baseline; lives in single-family home. Remote tobacco
+history, no current EtOH or drug use.
+
+Family History:
+Mother with breast cancer; brother with hypertension and hyperlipidemia.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 99.0 BP 130/79 HR 89 RR 22 O2 sat 98% on 2L NC
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Distended with shifting dullness, mildly tender in RUQ, normoactive bowel sounds.
+Ext: 2+ pitting edema to mid-shins bilaterally, warm.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.1 BP 114/76 HR 70 RR 16 O2 sat 96% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2169-10-9**] 06:21AM BLOOD WBC-6.3 RBC-3.98 Hgb-11.9* Hct-36.0 MCV-89 MCH-31.1 MCHC-34.8 RDW-14.5 Plt Ct-235
+[**2169-10-9**] 06:14AM BLOOD Glucose-145* UreaN-17 Creat-1.5* Na-142 K-4.7 Cl-107 HCO3-23 AnGap-12
+[**2169-10-16**] 06:15AM BLOOD WBC-4.5 Hgb-11.9 Plt Ct-235 Creat-1.1 K-4.7
+
+IMAGING:
+RUQ Ultrasound: Cirrhotic liver morphology, moderate-to-large ascites, patent portal vein.
+
+MICROBIOLOGY:
+Ascitic fluid cell count: 95 PMNs/mm3 (negative for SBP); fluid culture negative.
+
+Brief Hospital Course:
+72 yo female admitted to the MEDICINE service with decompensated cirrhosis
+with hepatic encephalopathy.
+
+# Hepatic Encephalopathy:
+Patient presented with clinical and laboratory evidence of decompensated
+cirrhosis with hepatic encephalopathy. Hemodynamics and volume status were
+monitored serially throughout the admission. The patient subsequently
+developed hyponatremia attributed to Spironolactone, prompting discontinuation.
+Regimen included Spironolactone for heart failure. Combination therapy with
+Thiamine and Folic Acid for nutritional deficiency. During the
+hospitalization, folate was temporarily held. Home Spironolactone was
+continued without complication. On clinical evaluation, the patient
+manifested hypotension precipitated by ACE inhibitor and Lasix, both of which were held.
+Tolerated inpatient adjustments well and cleared for home transition.
+
+# Ascites / Diuretic Management:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. During hospitalization, the patient experienced
+excessive diarrhea secondary to lactulose; offending agent was stopped.
+During the hospitalization, furosemide was temporarily held. During the
+hospitalization, multivitamin was temporarily held. Symptoms gradually
+improved prior to discharge with outpatient follow-up arranged.
+
+# Variceal Prophylaxis:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. The patient subsequently developed hyponatremia secondary to
+furosemide, which was promptly discontinued. Administered ceftriaxone 1 g
+daily. Regimen included thiamine 100 mg PO for alcohol withdrawal. Prior to
+discharge, Lasix was resumed at baseline. During the hospitalization,
+Thiamine was temporarily held. The patient tolerated spironolactone well
+throughout the stay. Patient remained hemodynamically stable on this regimen
+at the time of discharge.
+
+# Nutrition & Thiamine:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+The patient subsequently developed bradycardia attributed to Inderal, which was promptly discontinued.
+Administered Inderal for variceal bleeding prophylaxis. Administered
+potassium chloride 20 mEq IV for hypokalemia. Serum levels and clinical
+response to Potassium Chloride were monitored closely. During the
+hospitalization, rifaximin was temporarily held. Laboratory parameters
+trended favorably and outpatient monitoring was scheduled.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Folate 1 mg DAILY
+2. Propranolol 10 mg PO Q6H
+3. Thiamine 100 mg
+4. Rifaximin 550 mg BID
+5. Furosemide 80 mg Tablet PO BID
+6. Aldactone 12.5 mg DAILY
+7. Lactulose 10 g/15 mL Syrup PO TID
+8. Omeprazole 40 mg PO BID
+
+Discharge Medications:
+1. Furosemide 20 mg Tablet Sig: Two (2) Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*2*
+2. Lactulose 20 g/30 mL Syrup Sig: 20 g PO TID (3 times a day) for constipation for 30 days.
+Disp:*30 mL* Refills:*1*
+3. Folic Acid 1 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*3*
+4. Rifaximin 550 mg Tablet Sig: One (1) Tablet PO BID (2 times a day) for hepatic encephalopathy.
+Disp:*30 Tablet(s)* Refills:*0*
+5. MVI 1 tablet Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*1*
+6. Vitamin B1 100 mg Tablet Sig: 100 mg Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*0*
+7. Propranolol 40 mg Tablet Sig: 20 mg Tablet IV Q6H (every 6 hours).
+Disp:*14 Tablet(s)* Refills:*2*
+8. Norvasc 10 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*3*
+9. Spironolactone 25 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*3*
+
+Discharge Disposition:
+Extended Care
+Facility:[**Hospital6 184**]
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Hepatic encephalopathy and decompensated cirrhosis
+
+Secondary Diagnoses:
+Diuretic-induced hyponatremia
+Ascites
+Esophageal varices
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 3980**], you were admitted to [**Hospital1
+18**] for decompensated cirrhosis with hepatic encephalopathy. Your
+condition improved with medical management and you are now ready for
+discharge. Do not resume Vitamin B1 until cleared by your primary care
+physician. Please continue taking spironolactone as directed. Please seek
+immediate medical attention if you experience worsening shortness of breath,
+chest pain, dizziness, fever, new rash, or unusual bleeding. Bring an
+updated list of all medications to every outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 7591**], MD Phone:[**Telephone/Fax (1) 7197**] Date/Time:[**2169-10-23**] 9:00
+
+
+                             [**First Name8 (NamePattern2) 393**] [**Last Name (NamePattern1) 3817**] MD [**MD Number(2) 7077**]
+
+Completed by:[**2169-10-16**]

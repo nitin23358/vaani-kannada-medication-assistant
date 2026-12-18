@@ -1,0 +1,305 @@
+T1	Drug 767 776	lorazepam
+T2	Strength 777 781	2 mg
+T3	Frequency 782 789	q6h PRN
+T4	Reason 794 802	insomnia
+T5	Drug 821 829	thiamine
+T6	Strength 830 836	100 mg
+T7	Duration 841 848	30 days
+T8	Reason 853 875	nutritional deficiency
+T9	Drug 922 932	Vitamin B1
+T10	Drug 1000 1010	folic acid
+T11	Drug 1078 1081	MVI
+T12	Drug 1109 1114	K-Dur
+T13	ADE 3492 3500	flushing
+T14	Drug 3512 3517	MgSO4
+T15	Dosage 3518 3521	2 g
+T16	Drug 3579 3584	MgSO4
+T17	Strength 3585 3588	4 g
+T18	Duration 3593 3598	1 day
+T19	Reason 3603 3634	torsades de pointes prophylaxis
+T20	Drug 3665 3670	K-Dur
+T21	Drug 3675 3680	MgSO4
+T22	Reason 3685 3706	electrolyte repletion
+T23	Drug 3725 3733	Prilosec
+T24	Strength 3734 3739	40 mg
+T25	Drug 3746 3754	Protonix
+T26	Drug 3820 3830	Amlodipine
+T27	Drug 3835 3845	lisinopril
+T28	Reason 3850 3862	hypertension
+T29	Drug 4086 4104	potassium chloride
+T30	Strength 4105 4111	10 mEq
+T31	Route 4112 4114	IV
+T32	Frequency 4115 4118	BID
+T33	Reason 4123 4134	hypokalemia
+T34	Drug 4141 4144	MVI
+T35	Drug 4203 4210	Senokot
+T36	Drug 4215 4221	Colace
+T37	Duration 4226 4233	14 days
+T38	Drug 4454 4464	Folic Acid
+T39	Dosage 4465 4466	1
+T40	Route 4467 4469	PO
+T41	Frequency 4470 4475	daily
+T42	Reason 4480 4513	methotrexate toxicity prophylaxis
+T43	Drug 4532 4545	normal saline
+T44	Strength 4546 4551	0.9 %
+T45	Duration 4556 4564	24 hours
+T46	Reason 4569 4589	volume resuscitation
+T47	Drug 4619 4631	pantoprazole
+T48	Drug 4683 4696	ACE inhibitor
+T49	Drug 4701 4711	carvedilol
+T50	Reason 4716 4729	heart failure
+T51	Drug 4931 4943	Multivitamin
+T52	Strength 4944 4952	1 tablet
+T53	Dosage 4953 4960	One (1)
+T54	Route 4961 4963	PO
+T55	Duration 4968 4975	30 days
+T56	Reason 4980 5007	nutritional supplementation
+T57	Drug 5014 5022	Protonix
+T58	Drug 5081 5089	docusate
+T59	Drug 5144 5150	Colace
+T60	Drug 5194 5197	KCl
+T61	Drug 5202 5219	magnesium sulfate
+T62	Reason 5224 5245	electrolyte repletion
+T63	Drug 5621 5629	Thiamine
+T64	Strength 5630 5636	100 mg
+T65	Form 5637 5643	Tablet
+T66	Route 5644 5646	PO
+T67	Frequency 5647 5652	DAILY
+T68	Drug 5656 5675	Polyethylene Glycol
+T69	Strength 5676 5680	17 g
+T70	Form 5681 5694	Powder Packet
+T71	Frequency 5695 5704	DAILY:PRN
+T72	Drug 5708 5711	MVI
+T73	Strength 5712 5720	1 tablet
+T74	Form 5721 5727	Tablet
+T75	Route 5728 5730	PO
+T76	Frequency 5731 5736	DAILY
+T77	Drug 5740 5750	Folic Acid
+T78	Strength 5751 5755	1 mg
+T79	Form 5756 5762	Tablet
+T80	Route 5763 5765	PO
+T81	Frequency 5766 5771	DAILY
+T82	Drug 5775 5785	Omeprazole
+T83	Strength 5786 5791	20 mg
+T84	Form 5792 5816	Capsule, Delayed Release
+T85	Route 5817 5819	PO
+T86	Frequency 5820 5823	BID
+T87	Drug 5827 5837	Sertraline
+T88	Form 5838 5844	Tablet
+T89	Dosage 5845 5852	One (1)
+T90	Frequency 5853 5858	DAILY
+T91	Drug 5862 5872	Lisinopril
+T92	Strength 5873 5878	40 mg
+T93	Route 5879 5883	oral
+T94	Frequency 5884 5889	DAILY
+T95	Drug 5917 5935	Potassium Chloride
+T96	Strength 5936 5942	40 mEq
+T97	Form 5943 5966	Tablet Extended Release
+T98	Dosage 5972 5979	One (1)
+T99	Form 5980 6003	Tablet Extended Release
+T100	Route 6004 6006	PO
+T101	Frequency 6007 6020	DAILY (Daily)
+T102	Drug 6057 6067	Amlodipine
+T103	Strength 6068 6074	2.5 mg
+T104	Form 6075 6081	Tablet
+T105	Dosage 6087 6088	1
+T106	Form 6089 6095	Tablet
+T107	Route 6096 6098	PO
+T108	Frequency 6099 6112	DAILY (Daily)
+T109	Drug 6149 6159	Omeprazole
+T110	Strength 6160 6165	40 mg
+T111	Form 6166 6190	Capsule, Delayed Release
+T112	Dosage 6196 6203	One (1)
+T113	Route 6204 6206	PO
+T114	Frequency 6207 6226	BID (2 times a day)
+T115	Drug 6264 6270	Zoloft
+T116	Strength 6271 6276	50 mg
+T117	Form 6277 6283	Tablet
+T118	Dosage 6289 6290	1
+T119	Form 6291 6297	Tablet
+T120	Route 6298 6300	PO
+T121	Frequency 6301 6314	DAILY (Daily)
+T122	Drug 6351 6360	Neurontin
+T123	Strength 6361 6367	300 mg
+T124	Form 6368 6375	Capsule
+T125	Dosage 6381 6388	One (1)
+T126	Form 6389 6396	Capsule
+T127	Route 6397 6399	PO
+T128	Frequency 6400 6403	QHS
+T129	Drug 6441 6451	Furosemide
+T130	Strength 6452 6457	40 mg
+T131	Form 6458 6464	Tablet
+T132	Dosage 6470 6477	Two (2)
+T133	Form 6478 6484	Tablet
+T134	Route 6485 6487	PO
+T135	Frequency 6488 6501	DAILY (Daily)
+T136	Reason 6506 6521	volume overload
+T137	Drug 6558 6568	Lisinopril
+T138	Strength 6569 6573	5 mg
+T139	Form 6574 6580	tablet
+T140	Dosage 6586 6593	One (1)
+T141	Form 6594 6600	tablet
+T142	Route 6601 6603	PO
+T143	Frequency 6604 6617	DAILY (Daily)
+T144	Drug 6654 6666	Multivitamin
+T145	Strength 6667 6675	1 tablet
+T146	Form 6676 6682	Tablet
+T147	Dosage 6688 6689	1
+T148	Form 6690 6696	Tablet
+T149	Route 6697 6699	PO
+T150	Frequency 6700 6713	DAILY (Daily)
+T151	Drug 6750 6756	Colace
+T152	Strength 6757 6763	100 mg
+T153	Form 6764 6771	Capsule
+T154	Dosage 6777 6778	1
+T155	Form 6779 6786	Capsule
+T156	Route 6787 6789	PO
+T157	Frequency 6790 6803	DAILY (Daily)
+T158	Drug 6842 6848	Folate
+T159	Strength 6849 6853	1 mg
+T160	Form 6854 6860	Tablet
+T161	Dosage 6866 6867	1
+T162	Form 6868 6874	Tablet
+T163	Route 6875 6877	PO
+T164	Frequency 6878 6891	DAILY (Daily)
+T165	Reason 6896 6918	folate supplementation
+T166	Duration 6923 6930	30 days
+T167	Drug 6968 6978	Vitamin B1
+T168	Strength 6979 6985	100 mg
+T169	Form 6986 6992	Tablet
+T170	Dosage 6998 7004	100 mg
+T171	Form 7005 7011	Tablet
+T172	Route 7012 7014	PO
+T173	Frequency 7015 7028	DAILY (Daily)
+T174	Drug 7685 7694	Lorazepam
+R1	Strength-Drug Arg1:T2 Arg2:T1
+R2	Frequency-Drug Arg1:T3 Arg2:T1
+R3	Reason-Drug Arg1:T4 Arg2:T1
+R4	Strength-Drug Arg1:T6 Arg2:T5
+R5	Duration-Drug Arg1:T7 Arg2:T5
+R6	Reason-Drug Arg1:T8 Arg2:T5
+R7	ADE-Drug Arg1:T13 Arg2:T14
+R8	Dosage-Drug Arg1:T15 Arg2:T14
+R9	Strength-Drug Arg1:T17 Arg2:T16
+R10	Duration-Drug Arg1:T18 Arg2:T16
+R11	Reason-Drug Arg1:T19 Arg2:T16
+R12	Reason-Drug Arg1:T22 Arg2:T20
+R13	Reason-Drug Arg1:T22 Arg2:T21
+R14	Strength-Drug Arg1:T24 Arg2:T23
+R15	Reason-Drug Arg1:T28 Arg2:T26
+R16	Reason-Drug Arg1:T28 Arg2:T27
+R17	Strength-Drug Arg1:T30 Arg2:T29
+R18	Route-Drug Arg1:T31 Arg2:T29
+R19	Frequency-Drug Arg1:T32 Arg2:T29
+R20	Reason-Drug Arg1:T33 Arg2:T29
+R21	Duration-Drug Arg1:T37 Arg2:T35
+R22	Duration-Drug Arg1:T37 Arg2:T36
+R23	Dosage-Drug Arg1:T39 Arg2:T38
+R24	Route-Drug Arg1:T40 Arg2:T38
+R25	Frequency-Drug Arg1:T41 Arg2:T38
+R26	Reason-Drug Arg1:T42 Arg2:T38
+R27	Strength-Drug Arg1:T44 Arg2:T43
+R28	Duration-Drug Arg1:T45 Arg2:T43
+R29	Reason-Drug Arg1:T46 Arg2:T43
+R30	Reason-Drug Arg1:T50 Arg2:T48
+R31	Reason-Drug Arg1:T50 Arg2:T49
+R32	Strength-Drug Arg1:T52 Arg2:T51
+R33	Dosage-Drug Arg1:T53 Arg2:T51
+R34	Route-Drug Arg1:T54 Arg2:T51
+R35	Duration-Drug Arg1:T55 Arg2:T51
+R36	Reason-Drug Arg1:T56 Arg2:T51
+R37	Reason-Drug Arg1:T62 Arg2:T60
+R38	Reason-Drug Arg1:T62 Arg2:T61
+R39	Strength-Drug Arg1:T64 Arg2:T63
+R40	Form-Drug Arg1:T65 Arg2:T63
+R41	Route-Drug Arg1:T66 Arg2:T63
+R42	Frequency-Drug Arg1:T67 Arg2:T63
+R43	Strength-Drug Arg1:T69 Arg2:T68
+R44	Form-Drug Arg1:T70 Arg2:T68
+R45	Frequency-Drug Arg1:T71 Arg2:T68
+R46	Strength-Drug Arg1:T73 Arg2:T72
+R47	Form-Drug Arg1:T74 Arg2:T72
+R48	Route-Drug Arg1:T75 Arg2:T72
+R49	Frequency-Drug Arg1:T76 Arg2:T72
+R50	Strength-Drug Arg1:T78 Arg2:T77
+R51	Form-Drug Arg1:T79 Arg2:T77
+R52	Route-Drug Arg1:T80 Arg2:T77
+R53	Frequency-Drug Arg1:T81 Arg2:T77
+R54	Strength-Drug Arg1:T83 Arg2:T82
+R55	Form-Drug Arg1:T84 Arg2:T82
+R56	Route-Drug Arg1:T85 Arg2:T82
+R57	Frequency-Drug Arg1:T86 Arg2:T82
+R58	Form-Drug Arg1:T88 Arg2:T87
+R59	Dosage-Drug Arg1:T89 Arg2:T87
+R60	Frequency-Drug Arg1:T90 Arg2:T87
+R61	Strength-Drug Arg1:T92 Arg2:T91
+R62	Route-Drug Arg1:T93 Arg2:T91
+R63	Frequency-Drug Arg1:T94 Arg2:T91
+R64	Strength-Drug Arg1:T96 Arg2:T95
+R65	Form-Drug Arg1:T97 Arg2:T95
+R66	Form-Drug Arg1:T99 Arg2:T95
+R67	Dosage-Drug Arg1:T98 Arg2:T95
+R68	Route-Drug Arg1:T100 Arg2:T95
+R69	Frequency-Drug Arg1:T101 Arg2:T95
+R70	Strength-Drug Arg1:T103 Arg2:T102
+R71	Form-Drug Arg1:T104 Arg2:T102
+R72	Form-Drug Arg1:T106 Arg2:T102
+R73	Dosage-Drug Arg1:T105 Arg2:T102
+R74	Route-Drug Arg1:T107 Arg2:T102
+R75	Frequency-Drug Arg1:T108 Arg2:T102
+R76	Strength-Drug Arg1:T110 Arg2:T109
+R77	Form-Drug Arg1:T111 Arg2:T109
+R78	Dosage-Drug Arg1:T112 Arg2:T109
+R79	Route-Drug Arg1:T113 Arg2:T109
+R80	Frequency-Drug Arg1:T114 Arg2:T109
+R81	Strength-Drug Arg1:T116 Arg2:T115
+R82	Form-Drug Arg1:T117 Arg2:T115
+R83	Form-Drug Arg1:T119 Arg2:T115
+R84	Dosage-Drug Arg1:T118 Arg2:T115
+R85	Route-Drug Arg1:T120 Arg2:T115
+R86	Frequency-Drug Arg1:T121 Arg2:T115
+R87	Strength-Drug Arg1:T123 Arg2:T122
+R88	Form-Drug Arg1:T124 Arg2:T122
+R89	Form-Drug Arg1:T126 Arg2:T122
+R90	Dosage-Drug Arg1:T125 Arg2:T122
+R91	Route-Drug Arg1:T127 Arg2:T122
+R92	Frequency-Drug Arg1:T128 Arg2:T122
+R93	Strength-Drug Arg1:T130 Arg2:T129
+R94	Form-Drug Arg1:T131 Arg2:T129
+R95	Form-Drug Arg1:T133 Arg2:T129
+R96	Dosage-Drug Arg1:T132 Arg2:T129
+R97	Route-Drug Arg1:T134 Arg2:T129
+R98	Frequency-Drug Arg1:T135 Arg2:T129
+R99	Reason-Drug Arg1:T136 Arg2:T129
+R100	Strength-Drug Arg1:T138 Arg2:T137
+R101	Form-Drug Arg1:T139 Arg2:T137
+R102	Form-Drug Arg1:T141 Arg2:T137
+R103	Dosage-Drug Arg1:T140 Arg2:T137
+R104	Route-Drug Arg1:T142 Arg2:T137
+R105	Frequency-Drug Arg1:T143 Arg2:T137
+R106	Strength-Drug Arg1:T145 Arg2:T144
+R107	Form-Drug Arg1:T146 Arg2:T144
+R108	Form-Drug Arg1:T148 Arg2:T144
+R109	Dosage-Drug Arg1:T147 Arg2:T144
+R110	Route-Drug Arg1:T149 Arg2:T144
+R111	Frequency-Drug Arg1:T150 Arg2:T144
+R112	Strength-Drug Arg1:T152 Arg2:T151
+R113	Form-Drug Arg1:T153 Arg2:T151
+R114	Form-Drug Arg1:T155 Arg2:T151
+R115	Dosage-Drug Arg1:T154 Arg2:T151
+R116	Route-Drug Arg1:T156 Arg2:T151
+R117	Frequency-Drug Arg1:T157 Arg2:T151
+R118	Strength-Drug Arg1:T159 Arg2:T158
+R119	Form-Drug Arg1:T160 Arg2:T158
+R120	Form-Drug Arg1:T162 Arg2:T158
+R121	Dosage-Drug Arg1:T161 Arg2:T158
+R122	Route-Drug Arg1:T163 Arg2:T158
+R123	Frequency-Drug Arg1:T164 Arg2:T158
+R124	Reason-Drug Arg1:T165 Arg2:T158
+R125	Duration-Drug Arg1:T166 Arg2:T158
+R126	Strength-Drug Arg1:T168 Arg2:T167
+R127	Form-Drug Arg1:T169 Arg2:T167
+R128	Form-Drug Arg1:T171 Arg2:T167
+R129	Dosage-Drug Arg1:T170 Arg2:T167
+R130	Route-Drug Arg1:T172 Arg2:T167
+R131	Frequency-Drug Arg1:T173 Arg2:T167

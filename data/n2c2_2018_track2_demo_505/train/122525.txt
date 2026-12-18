@@ -1,0 +1,187 @@
+Admission Date:  [**2190-10-9**]              Discharge Date:   [**2190-10-11**]
+
+Date of Birth:   [**2156-11-15**]             Sex:   F
+
+Service: CCU
+
+Allergies:
+No Known Drug Allergies
+
+Attending:[**First Name3 (LF) 2728**]
+Chief Complaint:
+Blurred vision and severe hypertension
+
+Major Surgical or Invasive Procedure:
+Radial arterial line monitoring
+
+History of Present Illness:
+34 yo female with PMH significant for Left ventricular hypertrophy, Chronic
+kidney disease stage III, and Hyperlipidemia who presented to the
+[**Hospital1 39**] ED with blood pressure 224/126 mmhg with headache
+consistent with hypertensive emergency. Symptoms began 1 days prior to
+admission and progressively worsened. In the ED, initial vital signs were
+notable for T 97.9, BP 148/74, HR 73, RR 18, O2 sat 97% on RA. Patient was
+treated with Nicardipine for aortic dissection. Therapy was initiated with
+Labetalol 100 mg IV q6h PRN for hypertensive urgency. Home Norvasc was last
+taken the evening before admission. Therapy was initiated with Cardene
+5 mg/hr. Outpatient records noted recent adherence to Lipitor. On review of
+systems, the patient denied chest trauma, hemoptysis, or focal visual
+changes. Patient was admitted to the medical floor for further evaluation
+and management.
+
+Past Medical History:
+1. Chronic kidney disease stage III
+2. Left ventricular hypertrophy
+3. Hyperlipidemia
+4. Type 2 diabetes
+5. Severe essential hypertension
+
+Social History:
+Lives with partner. Reports daily alcohol intake (4-6 drinks/day); smokes 1
+ppd x 20 years. Denies IV drug use.
+
+Family History:
+No known family history of sudden cardiac death, clotting disorders, or
+autoimmune disease.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 99.7 BP 172/60 HR 79 RR 19 O2 sat 99% on 2L NC
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.0 BP 121/79 HR 66 RR 16 O2 sat 99% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2190-10-9**] 06:40AM BLOOD WBC-7.6 RBC-4.16 Hgb-12.5 Hct-37.7 MCV-85 MCH-30.8 MCHC-34.0 RDW-14.8 Plt Ct-352
+[**2190-10-9**] 06:44AM BLOOD Glucose-134* UreaN-28* Creat-1.9* Na-134 K-4.0 Cl-98 HCO3-24 AnGap-12
+[**2190-10-11**] 06:15AM BLOOD WBC-5.3 Hgb-12.5 Plt Ct-352 Creat-1.4 K-4.0
+
+IMAGING:
+CT Head: No acute hemorrhage or posterior reversible encephalopathy.
+TTE: Concentric LVH, EF 55%.
+
+MICROBIOLOGY:
+Urinalysis: 1+ protein, no hematuria.
+
+Brief Hospital Course:
+34 yo female admitted to the CCU service with hypertensive emergency.
+
+# Hypertensive Emergency:
+Patient presented with clinical and laboratory evidence of hypertensive
+emergency. Hemodynamics and volume status were monitored serially throughout
+the admission. Clinical course was complicated by headache induced by
+hydralazine, which was promptly discontinued. Regimen included Norvasc for
+blood pressure control. Empiric therapy with Lisinopril and Carvedilol for
+heart failure. Serum levels and clinical response to acetaminophen were
+monitored closely. Regimen included Heparin 1000 unit/mL. The patient
+tolerated heparin well throughout the stay. The patient received furosemide
+and Spironolactone for ascites. Symptoms gradually improved prior to
+discharge with outpatient follow-up arranged.
+
+# Oral Antihypertensive Titration:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. During hospitalization, the patient experienced bradycardia
+secondary to labetalol, which was promptly discontinued. Therapy was
+initiated with acetaminophen 325 mg for 5 days. The patient tolerated
+amlodipine well throughout the stay. Home Lisinopril was continued without
+complication. Patient remained hemodynamically stable on this regimen at the
+time of discharge.
+
+# Renal Protection:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+Administered hydralazine 50 mg IV TID for hypertension. Regimen included UFH
+1000 unit/mL subcutaneously for 3 days for pulmonary embolism. The patient
+tolerated atorvastatin well throughout the stay. Home Lipitor was continued
+without complication. Combination therapy with aspirin and Brilinta for
+acute coronary syndrome. Laboratory parameters trended favorably and
+outpatient monitoring was scheduled.
+
+# Lipid Management:
+Followed closely by the primary medical team with specialist input as
+needed. Regimen included lisinopril Half (0.5) by mouth daily for
+diabetic nephropathy. Patient received Cardene 20 mg/200 mL IV for 48 hours
+for malignant hypertension. Home Cardene was continued without complication.
+Serum levels and clinical response to Tylenol were monitored closely.
+Tolerated inpatient adjustments well and cleared for home transition.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Amlodipine Tablet 1 DAILY
+2. ACE inhibitor 10 mg tablet DAILY
+3. Furosemide 80 mg PO BID
+4. Atorvastatin
+5. Hydralazine 25 mg Tablet PO Q6H:PRN
+6. Aspirin 325 mg oral DAILY
+
+Discharge Medications:
+1. Furosemide 40 mg Tablet Sig: Two (2) Tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*1*
+2. Norvasc 2.5 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*3*
+3. ACE inhibitor 10 mg tablet Sig: Half (0.5) tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*3*
+4. Levothyroxine 75 mcg Tablet Sig: One (1) Tablet PO DAILY (Daily) for hypothyroidism for 30 days.
+Disp:*14 Tablet(s)* Refills:*3*
+5. Multivitamin 1 tablet Tablet Sig: 1 Tablet PO DAILY (Daily) for 30 days.
+Disp:*20 Tablet(s)* Refills:*3*
+6. Polyethylene Glycol 3350 17 g Powder Packet Sig: One (1) PO DAILY (Daily).
+Disp:*30 Packet(s)* Refills:*1*
+7. Acetylsalicylic Acid 325 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*3*
+8. Labetalol 100 mg Tablet Sig: 10 mg Tablet PO BID (2 times a day).
+Disp:*90 Tablet(s)* Refills:*0*
+9. Atorvastatin 40 mg Tablet Sig: One (1) Tablet PO QHS (once a day (at bedtime)).
+Disp:*30 Tablet(s)* Refills:*2*
+10. Hydralazine 10 mg Tablet Sig: 1 Tablet PO TID (3 times a day).
+Disp:*20 Tablet(s)* Refills:*3*
+
+Discharge Disposition:
+Home
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Hypertensive emergency (resolved)
+
+Secondary Diagnoses:
+Calcium channel blocker-induced edema
+Chronic kidney disease
+Hyperlipidemia
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - requires assistance or aid (walker or cane).
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 2462**], you were admitted to [**Hospital1
+18**] for hypertensive emergency. Your condition improved with medical
+management and you are now ready for discharge. Please seek immediate
+medical attention if you experience worsening shortness of breath, chest
+pain, dizziness, fever, new rash, or unusual bleeding. Bring an updated list
+of all medications to every outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 8976**], MD Phone:[**Telephone/Fax (1) 9469**] Date/Time:[**2190-10-18**] 10:00
+
+
+                             [**First Name8 (NamePattern2) 799**] [**Last Name (NamePattern1) 1909**] MD [**MD Number(2) 9963**]
+
+Completed by:[**2190-10-11**]

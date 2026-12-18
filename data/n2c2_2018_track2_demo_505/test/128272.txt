@@ -1,0 +1,198 @@
+Admission Date:  [**2141-9-11**]              Discharge Date:   [**2141-9-15**]
+
+Date of Birth:   [**2091-6-22**]             Sex:   M
+
+Service: ENDOCRINOLOGY
+
+Allergies:
+Latex
+
+Attending:[**First Name3 (LF) 2382**]
+Chief Complaint:
+Diaphoresis, tremor, and tachycardia (HR 144 bpm)
+
+Major Surgical or Invasive Procedure:
+Thyroid ultrasound
+
+History of Present Illness:
+50 yo male with PMH significant for Graves disease, Hypertension, and Heart
+failure who presented to the [**Hospital1 38**] ED with diaphoresis, tremor,
+and tachycardia (hr 144 bpm) consistent with thyroid storm precipitated by
+amiodarone-induced thyrotoxicosis. Symptoms began 3 days prior to admission
+and progressively worsened. In the ED, initial vital signs were notable for
+T 99.3, BP 122/62, HR 93, RR 26, O2 sat 99% on RA. On presentation, the
+patient was noted to have QT prolongation secondary to Amiodarone, which was promptly discontinued.
+Prior to presentation, the patient had taken Methimazole earlier that
+morning. Patient received propranolol 20 mg PO for thyroid storm. Outpatient
+records noted recent adherence to acetaminophen. Home metoprolol was last
+taken the evening before admission. Admission was complicated by
+fluid retention induced by Solu-Cortef; offending agent was stopped. On
+review of systems, the patient denied chest trauma, hemoptysis, or focal
+visual changes. Patient was admitted to the medical floor for further
+evaluation and management.
+
+Past Medical History:
+1. Graves disease
+2. Heart failure
+3. Atrial fibrillation
+4. Hypertension
+5. Hyperlipidemia
+
+Social History:
+Retired mechanic; lives with wife. Former smoker, quit 15 years ago. Rare
+social alcohol.
+
+Family History:
+Sister with rheumatoid arthritis; father with coronary artery disease s/p
+CABG.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 98.0 BP 131/86 HR 107 RR 20 O2 sat 92% on RA
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.5 BP 134/80 HR 63 RR 18 O2 sat 95% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2141-9-11**] 06:33AM BLOOD WBC-9.5 RBC-4.05 Hgb-12.1 Hct-36.7 MCV-83 MCH-28.7 MCHC-33.2 RDW-12.7 Plt Ct-333
+[**2141-9-11**] 06:33AM BLOOD Glucose-164* UreaN-13 Creat-1.0 Na-136 K-4.1 Cl-102 HCO3-19 AnGap-15
+[**2141-9-15**] 06:15AM BLOOD WBC-6.7 Hgb-12.1 Plt Ct-333 Creat-0.8 K-4.1
+
+IMAGING:
+Thyroid Ultrasound: Enlarged hypervascular thyroid gland without discrete suspicious nodule.
+
+MICROBIOLOGY:
+Blood cultures: Negative.
+
+Brief Hospital Course:
+50 yo male admitted to the ENDOCRINOLOGY service with thyroid storm
+precipitated by amiodarone-induced thyrotoxicosis.
+
+# Thyroid Storm / Thyrotoxicosis:
+Patient presented with clinical and laboratory evidence of thyroid storm
+precipitated by amiodarone-induced thyrotoxicosis. Hemodynamics and volume
+status were monitored serially throughout the admission. Patient received
+Apixaban 2.5 mg twice daily. The patient received lisinopril and carvedilol
+for heart failure. Prior to discharge, hydrocortisone was resumed at
+baseline. Prior to discharge, Toprol XL was resumed at baseline. Home
+metoprolol was continued without complication. The patient received
+loop diuretic and Aldactone for ascites. Laboratory parameters trended
+favorably and outpatient monitoring was scheduled.
+
+# Amiodarone Discontinuation:
+Followed closely by the primary medical team with specialist input as
+needed. Administered Lorazepam 2 mg for 3 days for alcohol withdrawal. Prior
+to discharge, propranolol was resumed at baseline. Prior to discharge,
+Metoprolol Tartrate was resumed at baseline. Combination therapy with
+Amlodipine and Lisinopril for hypertension. The patient completed vancomycin
+and Maxipime for 7 days. Tolerated inpatient adjustments well and cleared
+for home transition.
+
+# Rate Control / Anticoagulation:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. Patient was treated with Solu-Cortef 50 mg every 8 hours
+for refractory septic shock. Regimen included Acetaminophen 650 mg IV
+q6h PRN for pain. Prior to discharge, Tapazole was resumed at baseline.
+During the hospitalization, Tylenol was temporarily held. The patient
+subsequently developed oversedation secondary to Ativan, prompting discontinuation.
+Serum levels and clinical response to Metoprolol Succinate were monitored
+closely. Symptoms gradually improved prior to discharge with outpatient
+follow-up arranged.
+
+# Endocrine Follow-up:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. Home metoprolol tartrate was continued without complication.
+Patient was treated with Methimazole 10 mg PO for thyroid storm. After
+stabilization, loop diuretic was restarted. Serum levels and clinical
+response to metoprolol were monitored closely. Patient remained
+hemodynamically stable on this regimen at the time of discharge.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Toprol XL 50 mg Tablet oral DAILY
+2. Zoloft 50 mg DAILY
+3. Eliquis 2.5 mg oral BID
+4. Lasix 20 mg Q12H
+5. Lisinopril 5 mg Tablet PO QD
+6. Folate 1 mg PO DAILY
+7. Lipitor 20 mg PO
+8. Amiodarone
+9. Omeprazole 40 mg PO DAILY
+
+Discharge Medications:
+1. Norvasc 5 mg Tablet Sig: One (1) Tablet PO DAILY (Daily) for angina for 30 days.
+Disp:*14 Tablet(s)* Refills:*2*
+2. Eliquis 5 mg Tablet Sig: 1 Tablet PO BID (2 times a day).
+Disp:*60 Tablet(s)* Refills:*1*
+3. Senokot 8.6 mg Tablet Sig: One (1) Tablet PO QHS (at bedtime) as needed for bowel regimen.
+Disp:*20 Tablet(s)* Refills:*1*
+4. Synthroid 25 mcg Tablet Sig: One (1) PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*3*
+5. Metoprolol Succinate 100 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*0*
+6. Lisinopril 40 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*0*
+7. Propranolol 20 mg Tablet Sig: 20 mg Tablet PO Q6H (every 6 hours).
+Disp:*60 Tablet(s)* Refills:*3*
+8. Omeprazole 20 mg Capsule, Delayed Release Sig: 1 PO BID (2 times a day).
+Disp:*20 Capsule(s)* Refills:*3*
+9. Tapazole 10 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*0*
+10. K-Dur 10 mEq Tablet Extended Release Sig: One (1) Tablet Extended Release PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*3*
+11. Statin 40 mg Tablet Sig: 1 Tablet PO DAILY (Daily) for ischemic stroke.
+Disp:*90 Tablet(s)* Refills:*3*
+12. Lasix 80 mg Tablet Sig: 2 Tablet PO DAILY (Daily).
+Disp:*60 Tablet(s)* Refills:*0*
+
+Discharge Disposition:
+Home With Service
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Thyroid storm / Amiodarone-induced thyrotoxicosis
+
+Secondary Diagnoses:
+Atrial fibrillation with RVR
+Hypertension
+Heart failure
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Out of Bed with assistance to chair or wheelchair.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 3622**], you were admitted to [**Hospital1
+18**] for thyroid storm precipitated by amiodarone-induced thyrotoxicosis.
+Your condition improved with medical management and you are now ready for
+discharge. Please seek immediate medical attention if you experience
+worsening shortness of breath, chest pain, dizziness, fever, new rash, or
+unusual bleeding. Bring an updated list of all medications to every
+outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 6636**], MD Phone:[**Telephone/Fax (1) 2160**] Date/Time:[**2141-9-22**] 15:00
+
+
+                             [**First Name8 (NamePattern2) 680**] [**Last Name (NamePattern1) 2033**] MD [**MD Number(2) 4649**]
+
+Completed by:[**2141-9-15**]

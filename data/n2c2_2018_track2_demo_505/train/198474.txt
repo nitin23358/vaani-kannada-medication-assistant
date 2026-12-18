@@ -1,0 +1,180 @@
+Admission Date:  [**2194-7-8**]              Discharge Date:   [**2194-7-19**]
+
+Date of Birth:   [**2150-6-27**]             Sex:   F
+
+Service: MEDICINE
+
+Allergies:
+Patient recorded as having No Known Allergies to Drugs
+
+Attending:[**First Name3 (LF) 9262**]
+Chief Complaint:
+Palpitations, heat intolerance, and fever
+
+Major Surgical or Invasive Procedure:
+Thyroid ultrasound
+
+History of Present Illness:
+44 yo female with PMH significant for Heart failure, Hyperlipidemia, and
+Graves disease who presented to the [**Hospital1 41**] ED with palpitations,
+heat intolerance, and fever consistent with thyroid storm precipitated by
+amiodarone-induced thyrotoxicosis. Symptoms began 5 days prior to admission
+and progressively worsened. In the ED, initial vital signs were notable for
+T 101.7, BP 105/94, HR 123, RR 26, O2 sat 90% on RA. Regimen included
+Tapazole 5 mg PO for 30 days for Graves disease. Therapy was initiated with
+Propranolol for portal hypertension. Regimen included Propranolol 40 mg.
+Prior to presentation, the patient had taken propranolol earlier that
+morning. Prior to presentation, the patient had taken acetaminophen earlier
+that morning. Outpatient records noted recent adherence to Tylenol.
+Outpatient records noted recent adherence to lisinopril. On review of
+systems, the patient denied chest trauma, hemoptysis, or focal visual
+changes. Patient was admitted to the medical floor for further evaluation
+and management.
+
+Past Medical History:
+1. Atrial fibrillation
+2. Heart failure
+3. Hypertension
+4. Graves disease
+
+Social History:
+Lives with family; works in construction. Drinks 2-3 beers on weekends; 15
+pack-year smoking history, quit 2 years ago.
+
+Family History:
+Sister with rheumatoid arthritis; father with coronary artery disease s/p
+CABG.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 99.2 BP 125/63 HR 111 RR 18 O2 sat 92% on RA
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.7 BP 136/74 HR 81 RR 14 O2 sat 95% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2194-7-8**] 06:26AM BLOOD WBC-12.5* RBC-4.12 Hgb-12.3 Hct-37.3 MCV-95 MCH-30.7 MCHC-34.1 RDW-13.5 Plt Ct-328
+[**2194-7-8**] 06:11AM BLOOD Glucose-84 UreaN-12 Creat-1.1 Na-137 K-4.3 Cl-98 HCO3-21 AnGap-18
+[**2194-7-19**] 06:15AM BLOOD WBC-8.7 Hgb-12.3 Plt Ct-328 Creat-0.8 K-4.3
+
+IMAGING:
+Thyroid Ultrasound: Enlarged hypervascular thyroid gland without discrete suspicious nodule.
+
+MICROBIOLOGY:
+Blood cultures: Negative.
+
+Brief Hospital Course:
+44 yo female admitted to the MEDICINE service with thyroid storm
+precipitated by amiodarone-induced thyrotoxicosis.
+
+# Thyroid Storm / Thyrotoxicosis:
+Patient presented with clinical and laboratory evidence of thyroid storm
+precipitated by amiodarone-induced thyrotoxicosis. Hemodynamics and volume
+status were monitored serially throughout the admission. Patient received
+apixaban 2.5 mg. Empiric therapy with loop diuretic and Spironolactone for
+ascites. Empiric therapy with amlodipine and ACE inhibitor for hypertension.
+Empiric therapy with Eliquis and metoprolol for atrial fibrillation.
+Hospital course was complicated by hyponatremia precipitated by Aldactone
+and Lasix, both of which were held. Laboratory parameters trended favorably
+and outpatient monitoring was scheduled.
+
+# Amiodarone Discontinuation:
+Followed closely by the primary medical team with specialist input as
+needed. Home Zestril was continued without complication. After
+stabilization, metoprolol succinate was restarted. Tolerated inpatient
+adjustments well and cleared for home transition.
+
+# Rate Control / Anticoagulation:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. Administered hydrocortisone 100 mg PO every 8 hours. The
+patient tolerated Toprol XL well throughout the stay. Patient received
+Pacerone 200 mg. The patient received Furosemide and Aldactone for ascites.
+Symptoms gradually improved prior to discharge with outpatient follow-up
+arranged.
+
+# Endocrine Follow-up:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. Regimen included metoprolol for RVR. Home Amiodarone was
+continued without complication. Concurrent administration of apixaban and
+metoprolol for atrial fibrillation. Combination therapy with Furosemide and
+metoprolol succinate for heart failure. The patient completed Acyclovir and
+Fluconazole for 14 days. Patient remained hemodynamically stable on this
+regimen at the time of discharge.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+1. Amiodarone 400 mg
+2. Furosemide 20 mg PO Q12H
+3. Statin 20 mg DAILY
+4. Apixaban 2.5 mg PO
+5. Metoprolol Succinate 200 mg oral DAILY
+6. ACE inhibitor 20 mg oral DAILY
+
+Discharge Medications:
+1. Atorvastatin 10 mg Tablet Sig: 1 Tablet PO QPM (once a day (in the evening)) for hypercholesterolemia.
+Disp:*30 Tablet(s)* Refills:*0*
+2. Omeprazole 40 mg Capsule, Delayed Release Sig: One (1) PO BID (2 times a day) for GERD.
+Disp:*20 Capsule(s)* Refills:*2*
+3. ACE inhibitor 20 mg Tablet Sig: Half (0.5) Tablet PO DAILY (Daily).
+Disp:*60 Tablet(s)* Refills:*0*
+4. Propranolol 40 mg Tablet Sig: One (1) Tablet PO Q6H (every 6 hours) for portal hypertension.
+Disp:*14 Tablet(s)* Refills:*1*
+5. Tapazole 10 mg Tablet Sig: Two (2) Tablet PO TID (3 times a day).
+Disp:*30 Tablet(s)* Refills:*1*
+6. Gabapentin 600 mg Capsule Sig: One (1) Capsule PO TID (3 times a day).
+Disp:*30 Capsule(s)* Refills:*2*
+7. Eliquis 2.5 mg Tablet Sig: One (1) Tablet PO BID (2 times a day).
+Disp:*14 Tablet(s)* Refills:*1*
+8. Lasix 40 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*2*
+
+Discharge Disposition:
+Home With Service
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Thyroid storm / Amiodarone-induced thyrotoxicosis
+
+Secondary Diagnoses:
+Atrial fibrillation with RVR
+Hypertension
+Heart failure
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - requires assistance or aid (walker or cane).
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 4025**], you were admitted to [**Hospital1
+18**] for thyroid storm precipitated by amiodarone-induced thyrotoxicosis.
+Your condition improved with medical management and you are now ready for
+discharge. Please seek immediate medical attention if you experience
+worsening shortness of breath, chest pain, dizziness, fever, new rash, or
+unusual bleeding. Bring an updated list of all medications to every
+outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 8363**], MD Phone:[**Telephone/Fax (1) 3060**] Date/Time:[**2194-7-26**] 15:00
+
+
+                             [**First Name8 (NamePattern2) 216**] [**Last Name (NamePattern1) 7269**] MD [**MD Number(2) 8711**]
+
+Completed by:[**2194-7-19**]

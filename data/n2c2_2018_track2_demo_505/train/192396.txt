@@ -1,0 +1,184 @@
+Admission Date:  [**2132-1-9**]              Discharge Date:   [**2132-1-12**]
+
+Date of Birth:   [**2070-1-19**]             Sex:   M
+
+Service: MEDICINE
+
+Allergies:
+Penicillins (Hives / Rash)
+
+Attending:[**First Name3 (LF) 9914**]
+Chief Complaint:
+Asthma exacerbation
+
+Major Surgical or Invasive Procedure:
+None
+
+History of Present Illness:
+62 yo male with PMH significant for Osteoporosis, Asthma, and GERD who
+presented to the [**Hospital1 61**] ED with worsening dyspnea and productive
+sputum consistent with acute COPD exacerbation. Symptoms began 1 days prior
+to admission and progressively worsened. In the ED, initial vital signs were
+notable for T 99.0, BP 157/94, HR 71, RR 16, O2 sat 98% on 2L NC. Therapy
+was initiated with methylprednisolone 40 mg q12h for severe asthma.
+Administered prednisone for asthma flare. Home Heparin Sodium was last taken
+the evening before admission. On review of systems, the patient denied chest
+trauma, hemoptysis, or focal visual changes. Patient was admitted to the
+medical floor for further evaluation and management.
+
+Past Medical History:
+1. Asthma
+2. Hypertension
+3. GERD
+4. Tobacco dependence
+5. COPD (GOLD Stage III)
+
+Social History:
+Lives with spouse; retired schoolteacher. Never smoked. Occasional glass of
+wine on weekends. Denies IVDU.
+
+Family History:
+Sister with rheumatoid arthritis; father with coronary artery disease s/p
+CABG.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 100.9 BP 147/79 HR 79 RR 21 O2 sat 91% on 2L NC
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Bibasilar crackles halfway up, mild expiratory wheezes.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.1 BP 112/68 HR 72 RR 18 O2 sat 97% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2132-1-9**] 06:50AM BLOOD WBC-14.2* RBC-5.02 Hgb-15.1 Hct-45.5 MCV-83 MCH-29.5 MCHC-34.4 RDW-14.6 Plt Ct-284
+[**2132-1-9**] 06:41AM BLOOD Glucose-147* UreaN-13 Creat-1.0 Na-143 K-3.6 Cl-107 HCO3-20 AnGap-16
+[**2132-1-12**] 06:15AM BLOOD WBC-9.9 Hgb-15.1 Plt Ct-284 Creat-0.8 K-3.7
+
+IMAGING:
+CXR: Hyperinflated lungs consistent with emphysema; no focal infiltrate or pneumothorax.
+
+MICROBIOLOGY:
+Sputum culture: Normal respiratory flora.
+
+Brief Hospital Course:
+62 yo male admitted to the MEDICINE service with acute COPD exacerbation.
+
+# COPD Exacerbation:
+Patient presented with clinical and laboratory evidence of acute COPD
+exacerbation. Hemodynamics and volume status were monitored serially
+throughout the admission. Clinical course was complicated by tachycardia
+induced by albuterol, prompting discontinuation. Patient was treated with
+azithromycin 250 mg once daily for atypical pneumonia. Combination therapy
+with Amlodipine and Lisinopril for hypertension. During hospitalization, the
+patient experienced gastrointestinal bleeding secondary to
+acetylsalicylic acid, which was promptly discontinued. Home Prilosec was
+continued without complication. Symptoms gradually improved prior to
+discharge with outpatient follow-up arranged.
+
+# Bronchodilator Side Effects:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. During hospitalization, the patient experienced
+fine hand tremors secondary to albuterol, prompting discontinuation.
+Combination therapy with corticosteroid and Zithromax for COPD exacerbation.
+Patient remained hemodynamically stable on this regimen at the time of
+discharge.
+
+# Steroid-Induced Hyperglycemia:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+During hospitalization, the patient experienced hyperglycemia induced by
+corticosteroid, which was promptly discontinued. Patient was treated with
+Albuterol 2.5 mg/3 mL via nebulizer q6h PRN for wheezing. The patient
+tolerated methylprednisolone well throughout the stay. Laboratory parameters
+trended favorably and outpatient monitoring was scheduled.
+
+# Tobacco Cessation:
+Followed closely by the primary medical team with specialist input as
+needed. Clinical course was complicated by insomnia induced by
+Methylprednisolone 125 mg, which was promptly discontinued. Patient was
+treated with Ipratropium 0.5 mg/2.5 mL via nebulizer every 6 hours for
+wheezing. After stabilization, Prilosec was restarted. After stabilization,
+Zestril was restarted. Combination therapy with amlodipine and Zestril for
+hypertension. Tolerated inpatient adjustments well and cleared for home
+transition.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Omeprazole 20 mg PO DAILY
+2. Tiotropium 18 mcg Capsule, w/Inhalation Device Inhalation DAILY
+3. Acetylsalicylic Acid
+4. Zestril 40 mg
+5. Albuterol
+6. Advair Diskus
+
+Discharge Medications:
+1. Fluticasone Propionate/Salmeterol 500-50 mcg/dose Diskus Sig: 1 blister Inhalation BID (2 times a day) for COPD.
+Disp:*90 Diskus(es)* Refills:*0*
+2. Tiotropium 18 mcg Capsule, w/Inhalation Device Sig: One (1) Inhalation DAILY (Daily) for emphysema.
+Disp:*30 Capsule(s)* Refills:*3*
+3. Omeprazole 40 mg Capsule, Delayed Release Sig: 1 PO BID (2 times a day).
+Disp:*90 Capsule(s)* Refills:*3*
+4. Ipratropium Bromide 0.02 % Aerosol Sig: 1 vial Inhalation Q6H (every 6 hours).
+Disp:*30 Inhaler(s)* Refills:*3*
+5. Azithromycin 500 mg Tablet Sig: 500 mg Tablet PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*0*
+6. Albuterol 2.5 mg/3 mL HFA Aerosol Inhaler Sig: 1 vial Inhalation Q6H:PRN.
+Disp:*20 Inhaler(s)* Refills:*1*
+7. Prednisone 20 mg Tablet Sig: Two (2) Tablet PO QAM (every morning).
+Disp:*60 Tablet(s)* Refills:*1*
+8. ACE inhibitor 20 mg Tablet Sig: Two (2) Tablet PO DAILY (Daily) for afterload reduction.
+Disp:*30 Tablet(s)* Refills:*1*
+9. Statin 20 mg Tablet Sig: One (1) Tablet PO QPM (once a day (in the evening)) for ischemic stroke.
+Disp:*60 Tablet(s)* Refills:*1*
+
+Discharge Disposition:
+Home With Service
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Acute exacerbation of chronic obstructive pulmonary disease
+
+Secondary Diagnoses:
+Steroid-induced hyperglycemia
+Albuterol-induced tachycardia
+Hypertension
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - requires assistance or aid (walker or cane).
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 2511**], you were admitted to [**Hospital1
+18**] for acute COPD exacerbation. Your condition improved with medical
+management and you are now ready for discharge. Your dose of Ipratropium was
+adjusted during this admission. Do not resume albuterol until cleared by
+your primary care physician. Do not resume Zestril until cleared by your
+primary care physician. Please seek immediate medical attention if you
+experience worsening shortness of breath, chest pain, dizziness, fever, new
+rash, or unusual bleeding. Bring an updated list of all medications to every
+outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 3225**], MD Phone:[**Telephone/Fax (1) 2712**] Date/Time:[**2132-1-19**] 10:00
+
+
+                             [**First Name8 (NamePattern2) 260**] [**Last Name (NamePattern1) 2319**] MD [**MD Number(2) 6676**]
+
+Completed by:[**2132-1-12**]

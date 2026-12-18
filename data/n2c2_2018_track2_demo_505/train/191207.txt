@@ -1,0 +1,217 @@
+Admission Date:  [**2138-8-4**]              Discharge Date:   [**2138-8-6**]
+
+Date of Birth:   [**2106-11-17**]             Sex:   F
+
+Service: MEDICINE
+
+Allergies:
+Patient recorded as having No Known Allergies to Drugs
+
+Attending:[**First Name3 (LF) 8825**]
+Chief Complaint:
+Lethargy and rigors
+
+Major Surgical or Invasive Procedure:
+Right internal jugular central line placement
+
+History of Present Illness:
+32 yo female with PMH significant for Benign prostatic hyperplasia,
+Hypertension, and Atrial fibrillation who presented to the [**Hospital1
+21**] ED with fever, hypotension, and altered mental status consistent with
+severe sepsis secondary to urinary tract infection. Symptoms began 2 days
+prior to admission and progressively worsened. In the ED, initial vital
+signs were notable for T 100.9, BP 162/76, HR 88, RR 16, O2 sat 93% on 2L
+NC. Admission was complicated by nephrotoxicity induced by Vancocin 15 mg/kg, prompting discontinuation.
+Patient was treated with Norepinephrine 4 mg/250 mL IV continuously for
+hypotension. Patient received 0.9% Sodium Chloride 0.9 % 1000 mL IV x1 for
+hypotension. Outpatient records noted recent adherence to pantoprazole.
+Prior to presentation, the patient had taken Hydrocortisone earlier that
+morning. On review of systems, the patient denied chest trauma, hemoptysis,
+or focal visual changes. Patient was admitted to the medical floor for
+further evaluation and management.
+
+Past Medical History:
+1. Stroke
+2. Type 2 diabetes mellitus
+3. Benign prostatic hyperplasia
+4. Atrial fibrillation
+5. Hypertension
+6. Chronic kidney disease
+
+Social History:
+Lives with partner. Reports daily alcohol intake (4-6 drinks/day); smokes 1
+ppd x 20 years. Denies IV drug use.
+
+Family History:
+No known family history of sudden cardiac death, clotting disorders, or
+autoimmune disease.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 98.4 BP 161/88 HR 121 RR 21 O2 sat 96% on 2L NC
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.7 BP 108/78 HR 68 RR 14 O2 sat 98% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2138-8-4**] 06:35AM BLOOD WBC-20.5* RBC-3.82 Hgb-11.5* Hct-34.7* MCV-89 MCH-30.6 MCHC-32.6 RDW-14.8 Plt Ct-331
+[**2138-8-4**] 06:34AM BLOOD Glucose-196* UreaN-44* Creat-2.8* Na-134 K-4.5 Cl-104 HCO3-24 AnGap-6
+[**2138-8-4**] 06:30AM BLOOD Lactate-3.6*
+[**2138-8-6**] 06:15AM BLOOD WBC-14.4 Hgb-11.5 Plt Ct-331 Creat-2.1 K-4.5
+
+IMAGING:
+Renal Ultrasound: Mild bilateral hydronephrosis, no obstructing calculus.
+CXR: Clear lung fields.
+
+MICROBIOLOGY:
+Blood cultures x2: Escherichia coli, pan-sensitive.
+Urine culture: >100,000 CFU/mL Escherichia coli.
+
+Brief Hospital Course:
+32 yo female admitted to the MEDICINE service with severe sepsis secondary
+to urinary tract infection.
+
+# Septic Shock / Bacteremia:
+Patient presented with clinical and laboratory evidence of severe sepsis
+secondary to urinary tract infection. Hemodynamics and volume status were
+monitored serially throughout the admission. Administered Ceftriaxone 2 g
+every 24 hours for spontaneous bacterial peritonitis. Regimen included
+Norepinephrine 4 mg/250 mL IV continuously for hypotension. Empiric therapy
+with acetylsalicylic acid and Clopidogrel for coronary artery disease. Prior
+to discharge, ceftriaxone was resumed at baseline. The patient tolerated
+Levofloxacin well throughout the stay. Regimen included Rocephin 1 g.
+Empiric therapy with Aspirin and Clopidogrel for coronary artery disease.
+The patient received Vancomycin and cefepime for
+healthcare-associated pneumonia. Patient was maintained on Aspirin and
+statin daily. Tolerated inpatient adjustments well and cleared for home
+transition.
+
+# Acute Kidney Injury:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. During hospitalization, the patient experienced
+tachyarrhythmia secondary to Norepinephrine; offending agent was stopped.
+Administered hydrocortisone 100 mg PO every 8 hours for stress-dose steroids.
+The patient subsequently developed volume overload attributed to
+normal saline 0.9 % after 2 days, prompting discontinuation. Prior to
+discharge, Neurontin was resumed at baseline. Symptoms gradually improved
+prior to discharge with outpatient follow-up arranged.
+
+# Stress-Dose Steroids:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. During hospitalization, the patient experienced
+C. difficile diarrhea attributed to Levaquin, prompting discontinuation.
+Therapy was initiated with Vancocin for healthcare-associated pneumonia.
+Therapy was initiated with Heparin 1000 unit/mL subcutaneously for 7 days
+for acute coronary syndrome. Clinical course was complicated by
+thrombocytopenia secondary to vancomycin, prompting discontinuation. Home
+statin was continued without complication. After stabilization, Solu-Cortef
+was restarted. During the hospitalization, atorvastatin was temporarily
+held. Serum levels and clinical response to Neurontin were monitored
+closely. Patient remained hemodynamically stable on this regimen at the time
+of discharge.
+
+# Home Medication Reconciliation:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+Regimen included Maxipime 2 g IV q12h for febrile neutropenia. Therapy was
+initiated with acetaminophen 325 mg PO q6h PRN for headache. After
+stabilization, Normal Saline was restarted. Prior to discharge,
+0.9% Sodium Chloride was resumed at baseline. The patient tolerated Lipitor
+well throughout the stay. During the hospitalization, Neurontin was
+temporarily held. Given One (1) of aspirin or Clopidogrel. Laboratory
+parameters trended favorably and outpatient monitoring was scheduled.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Aspirin 325 mg oral DAILY
+2. Gabapentin 100 mg PO QHS
+3. Colace 100 mg DAILY
+4. Prilosec 20 mg PO BID
+5. Tamsulosin 0.4 mg Capsule, Extended Release PO DAILY
+6. Miralax 17 g Powder Packet PO DAILY:PRN
+7. Zestril tablet Half (0.5)
+8. Metformin 850 mg Tablet oral BID
+9. Atorvastatin 40 mg PO QHS
+
+Discharge Medications:
+1. Levofloxacin 750 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*60 Tablet(s)* Refills:*0*
+2. Acetaminophen 325 mg Tablet Sig: One (1) Tablet PO Q6H:PRN.
+Disp:*60 Tablet(s)* Refills:*1*
+3. ASA 81 mg Tablet, Chewable Sig: 1 Tablet, Chewable PO DAILY (Daily).
+Disp:*30 Tablet, Chewable(s)* Refills:*0*
+4. Neurontin 600 mg Capsule Sig: One (1) Capsule PO TID (3 times a day).
+Disp:*30 Capsule(s)* Refills:*3*
+5. Polyethylene Glycol 3350 17 g Powder Packet Sig: One (1) PO DAILY (Daily) as needed.
+Disp:*90 Packet(s)* Refills:*2*
+6. Tamsulosin 0.4 mg Capsule, Extended Release Sig: 1 PO QHS (at bedtime).
+Disp:*60 Capsule(s)* Refills:*0*
+7. Omeprazole 40 mg Capsule, Delayed Release Sig: 1 PO BID (2 times a day).
+Disp:*60 Capsule(s)* Refills:*3*
+8. Lasix 40 mg Tablet Sig: Two (2) Tablet PO DAILY (Daily) for 7 days.
+Disp:*60 Tablet(s)* Refills:*0*
+9. K-Dur 40 mEq Tablet Extended Release Sig: 20 mEq Tablet Extended Release PO DAILY (Daily) for hypokalemia.
+Disp:*60 Tablet(s)* Refills:*2*
+10. MVI 1 tablet Tablet Sig: One (1) Tablet PO DAILY (Daily) for vitamin deficiency.
+Disp:*60 Tablet(s)* Refills:*0*
+11. Amlodipine 10 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*60 Tablet(s)* Refills:*0*
+12. Lipitor 10 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*2*
+13. Pantoprazole 40 mg Tablet, Delayed Release Sig: 40 mg Tablet, Delayed Release PO DAILY (Daily).
+Disp:*60 Tablet(s)* Refills:*0*
+14. Docusate Sodium 100 mg Capsule Sig: 1 PO BID (2 times a day).
+Disp:*90 Capsule(s)* Refills:*2*
+
+Discharge Disposition:
+Home
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Septic shock secondary to complicated urinary tract infection
+
+Secondary Diagnoses:
+Acute kidney injury
+E. coli bacteremia
+Hypertension
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Out of Bed with assistance to chair or wheelchair.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 3646**], you were admitted to [**Hospital1
+18**] for severe sepsis secondary to urinary tract infection. Your condition
+improved with medical management and you are now ready for discharge. Please
+continue taking Solu-Cortef as directed. Take Glucophage 850 mg. Continue
+Zestril without interruption. Your dose of Solu-Cortef was adjusted during
+this admission. Please seek immediate medical attention if you experience
+worsening shortness of breath, chest pain, dizziness, fever, new rash, or
+unusual bleeding. Bring an updated list of all medications to every
+outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 3873**], MD Phone:[**Telephone/Fax (1) 2825**] Date/Time:[**2138-8-13**] 14:00
+
+
+                             [**First Name8 (NamePattern2) 928**] [**Last Name (NamePattern1) 5431**] MD [**MD Number(2) 6872**]
+
+Completed by:[**2138-8-6**]

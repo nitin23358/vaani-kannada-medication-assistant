@@ -1,0 +1,181 @@
+Admission Date:  [**2187-10-5**]              Discharge Date:   [**2187-10-14**]
+
+Date of Birth:   [**2138-5-2**]             Sex:   F
+
+Service: PULMONARY
+
+Allergies:
+Penicillins (Hives / Rash)
+
+Attending:[**First Name3 (LF) 6596**]
+Chief Complaint:
+Worsening dyspnea and productive sputum
+
+Major Surgical or Invasive Procedure:
+None
+
+History of Present Illness:
+49 yo female with PMH significant for Hypertension, Asthma, and Tobacco
+dependence who presented to the [**Hospital1 46**] ED with worsening dyspnea
+and productive sputum consistent with acute COPD exacerbation. Symptoms
+began 3 days prior to admission and progressively worsened. In the ED,
+initial vital signs were notable for T 100.5, BP 131/69, HR 95, RR 17, O2
+sat 95% on RA. Patient was treated with Solu-Medrol 40 mg q12h for
+severe asthma. Administered Prednisone 20 mg orally daily for
+rheumatoid arthritis flare. On review of systems, the patient denied chest
+trauma, hemoptysis, or focal visual changes. Patient was admitted to the
+medical floor for further evaluation and management.
+
+Past Medical History:
+1. COPD (GOLD Stage III)
+2. GERD
+3. Asthma
+4. Osteoporosis
+5. Tobacco dependence
+
+Social History:
+Lives alone in an apartment, independent with ADLs. Former smoker (25
+pack-years, quit 8 years ago). Denies alcohol or illicit drug use.
+
+Family History:
+Non-contributory for premature coronary disease or malignancy.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 101.0 BP 138/66 HR 62 RR 17 O2 sat 95% on RA
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Bibasilar crackles halfway up, mild expiratory wheezes.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.1 BP 132/72 HR 62 RR 18 O2 sat 99% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2187-10-5**] 06:48AM BLOOD WBC-15.5* RBC-5.18 Hgb-15.5 Hct-46.9 MCV-89 MCH-31.0 MCHC-32.7 RDW-12.9 Plt Ct-285
+[**2187-10-5**] 06:33AM BLOOD Glucose-126* UreaN-18 Creat-1.3* Na-143 K-4.3 Cl-101 HCO3-23 AnGap-19
+[**2187-10-14**] 06:15AM BLOOD WBC-10.8 Hgb-15.5 Plt Ct-285 Creat-1.0 K-4.3
+
+IMAGING:
+CXR: Hyperinflated lungs consistent with emphysema; no focal infiltrate or pneumothorax.
+
+MICROBIOLOGY:
+Sputum culture: Normal respiratory flora.
+
+Brief Hospital Course:
+49 yo female admitted to the PULMONARY service with acute COPD exacerbation.
+
+# COPD Exacerbation:
+Patient presented with clinical and laboratory evidence of acute COPD
+exacerbation. Hemodynamics and volume status were monitored serially
+throughout the admission. During hospitalization, the patient experienced
+fine hand tremors induced by Albuterol, which was promptly discontinued.
+Combination therapy with Albuterol Sulfate and Atrovent for
+COPD exacerbation. Serum levels and clinical response to Azithromycin were
+monitored closely. During the hospitalization, ACE inhibitor was temporarily
+held. Empiric therapy with prednisone and Zithromax for COPD exacerbation.
+Concurrent administration of Aspirin and Plavix for coronary artery disease.
+Concurrent administration of corticosteroid and Azithromycin for
+COPD exacerbation. Empiric therapy with prednisone and Zithromax for
+COPD exacerbation. Symptoms gradually improved prior to discharge with
+outpatient follow-up arranged.
+
+# Bronchodilator Side Effects:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. The patient tolerated Spiriva well throughout the stay. Prior to
+discharge, Methylprednisolone was resumed at baseline. Concurrent
+administration of Albuterol and Ipratropium for COPD exacerbation. Empiric
+therapy with Zestril and carvedilol for heart failure. Patient remained
+hemodynamically stable on this regimen at the time of discharge.
+
+# Steroid-Induced Hyperglycemia:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+Prior to discharge, ProAir HFA was resumed at baseline. Home Aspirin was
+continued without complication. The patient tolerated regular insulin well
+throughout the stay. Concurrent administration of Prednisone and Zithromax
+for COPD exacerbation. Notably, the patient experienced hyperkalemia
+attributed to Lisinopril and Spironolactone, both of which were held.
+Laboratory parameters trended favorably and outpatient monitoring was
+scheduled.
+
+# Tobacco Cessation:
+Followed closely by the primary medical team with specialist input as
+needed. Administered ipratropium 0.02 % for bronchospasm. Clinical course
+was complicated by dysphonia secondary to Advair Diskus, which was promptly discontinued.
+After stabilization, Methylprednisolone was restarted. The patient received
+Albuterol Sulfate and Atrovent for COPD exacerbation. The patient
+subsequently developed hypotension secondary to lisinopril and loop diuretic, both of which were held.
+Tolerated inpatient adjustments well and cleared for home transition.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. ACE inhibitor tablet Half (0.5) PO DAILY
+2. Fluticasone-Salmeterol 500-50 mcg/dose Inhalation BID
+3. Albuterol Sulfate 90 mcg/actuation HFA Aerosol Inhaler
+4. Tiotropium 18 mcg Inhalation DAILY
+5. Ipratropium Bromide 0.02 % Inhalation Q6H
+
+Discharge Medications:
+1. Albuterol Sulfate 90 mcg/actuation HFA Aerosol Inhaler Sig: 2 puffs Inhalation Q6H:PRN.
+Disp:*30 Inhaler(s)* Refills:*0*
+2. Omeprazole 40 mg Capsule, Delayed Release Sig: 1 PO DAILY (Daily).
+Disp:*30 Capsule(s)* Refills:*1*
+3. Atrovent 0.02 % Aerosol Sig: 2 puffs Inhalation Q6H (every 6 hours) for wheezing.
+Disp:*90 Inhaler(s)* Refills:*2*
+4. Zithromax 250 mg Tablet Sig: Two (2) Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*1*
+5. Prednisone 10 mg Tablet Sig: Two (2) PO QAM (every morning).
+Disp:*14 Tablet(s)* Refills:*2*
+6. Tiotropium 18 mcg Capsule, w/Inhalation Device Sig: One (1) Inhalation DAILY (Daily).
+Disp:*20 Capsule(s)* Refills:*1*
+7. ACE inhibitor 10 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*1*
+
+Discharge Disposition:
+Home
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Acute exacerbation of chronic obstructive pulmonary disease
+
+Secondary Diagnoses:
+Steroid-induced hyperglycemia
+Albuterol-induced tachycardia
+Hypertension
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 2846**], you were admitted to [**Hospital1
+18**] for acute COPD exacerbation. Your condition improved with medical
+management and you are now ready for discharge. Continue Aspirin without
+interruption. Your dose of Atrovent was adjusted during this admission.
+Please seek immediate medical attention if you experience worsening
+shortness of breath, chest pain, dizziness, fever, new rash, or unusual
+bleeding. Bring an updated list of all medications to every outpatient
+clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 3485**], MD Phone:[**Telephone/Fax (1) 6179**] Date/Time:[**2187-10-21**] 12:00
+
+
+                             [**First Name8 (NamePattern2) 560**] [**Last Name (NamePattern1) 9148**] MD [**MD Number(2) 6788**]
+
+Completed by:[**2187-10-14**]

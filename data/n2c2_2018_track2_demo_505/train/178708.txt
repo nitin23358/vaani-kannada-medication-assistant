@@ -1,0 +1,195 @@
+Admission Date:  [**2185-5-2**]              Discharge Date:   [**2185-5-7**]
+
+Date of Birth:   [**2120-10-23**]             Sex:   M
+
+Service: MEDICINE
+
+Allergies:
+Latex
+
+Attending:[**First Name3 (LF) 9976**]
+Chief Complaint:
+Altered mental status and diaphoresis
+
+Major Surgical or Invasive Procedure:
+Peripheral IV access
+
+History of Present Illness:
+65 yo male with PMH significant for Obesity, Type 2 diabetes mellitus, and
+Hyperlipidemia who presented to the [**Hospital1 18**] ED with altered
+mental status and diaphoresis consistent with severe sulfonylurea-induced
+hypoglycemia. Symptoms began 4 days prior to admission and progressively
+worsened. In the ED, initial vital signs were notable for T 101.1, BP
+118/59, HR 103, RR 22, O2 sat 97% on 4L NC. Therapy was initiated with
+Dextrose 50% in Water 50 % as needed for hyperkalemia protocol. Therapy was
+initiated with normal saline for volume resuscitation. Outpatient records
+noted recent adherence to MVI. Outpatient records noted recent adherence to
+regular insulin. On review of systems, the patient denied chest trauma,
+hemoptysis, or focal visual changes. Patient was admitted to the medical
+floor for further evaluation and management.
+
+Past Medical History:
+1. Chronic kidney disease stage III
+2. Diabetic neuropathy
+3. Obesity
+4. Hyperlipidemia
+
+Social History:
+Lives with family; works in construction. Drinks 2-3 beers on weekends; 15
+pack-year smoking history, quit 2 years ago.
+
+Family History:
+Father with COPD; mother with hypothyroidism and osteoarthritis.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 101.0 BP 117/85 HR 122 RR 19 O2 sat 99% on 2L NC
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.2 BP 136/71 HR 70 RR 16 O2 sat 98% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2185-5-2**] 06:14AM BLOOD WBC-8.7 RBC-4.11 Hgb-12.3 Hct-37.2 MCV-95 MCH-31.3 MCHC-34.3 RDW-13.2 Plt Ct-196
+[**2185-5-2**] 06:51AM BLOOD Glucose-167* UreaN-20 Creat-1.3* Na-140 K-4.7 Cl-106 HCO3-25 AnGap-9
+[**2185-5-7**] 06:15AM BLOOD WBC-6.1 Hgb-12.3 Plt Ct-196 Creat-0.9 K-4.7
+
+IMAGING:
+CXR: Clear lungs, no acute abnormality.
+CT Head: No acute hemorrhage or territorial infarct.
+
+MICROBIOLOGY:
+Urine culture: No growth.
+
+Brief Hospital Course:
+65 yo male admitted to the MEDICINE service with severe sulfonylurea-induced
+hypoglycemia.
+
+# Severe Hypoglycemia:
+Patient presented with clinical and laboratory evidence of severe
+sulfonylurea-induced hypoglycemia. Hemodynamics and volume status were
+monitored serially throughout the admission. Clinical course was complicated
+by severe hypoglycemia attributed to Glucotrol; offending agent was stopped.
+Patient received ondansetron 8 mg q8h PRN. Patient was treated with
+regular insulin 100 unit/mL before meals for hyperglycemia. The patient
+received lisinopril and Coreg for heart failure. After stabilization,
+0.9% Sodium Chloride was restarted. Clinical course was complicated by
+epistaxis attributed to Heparin Sodium; offending agent was stopped. The
+patient received ACE inhibitor and carvedilol for heart failure. Laboratory
+parameters trended favorably and outpatient monitoring was scheduled.
+
+# Type 2 Diabetes Regimen Adjustment:
+Followed closely by the primary medical team with specialist input as
+needed. Clinical course was complicated by lactic acidosis attributed to
+Metformin; offending agent was stopped. Regimen included heparin
+1000 unit/mL every 8 hours for pulmonary embolism. The patient tolerated
+Dextrose 50% well throughout the stay. After stabilization, glipizide was
+restarted. Regimen included Lantus 100 unit/mL. Concurrent administration of
+Insulin Lispro and Dextrose 50% for hyperkalemia. On clinical evaluation,
+the patient manifested gastritis secondary to ibuprofen and
+acetylsalicylic acid, both of which were held. Tolerated inpatient
+adjustments well and cleared for home transition.
+
+# Acute Kidney Injury:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. Administered insulin lispro 100 unit/mL IV q4h for
+hyperkalemia. Patient was treated with D50W 50 mL as needed. Patient was
+treated with gabapentin 100 mg. Symptoms gradually improved prior to
+discharge with outpatient follow-up arranged.
+
+# Diabetic Neuropathy:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. Patient was treated with Lantus 20 units subcutaneously
+once daily for hyperglycemia. Patient was treated with NS 0.9 % for 24 hours
+for acute kidney injury. Home Glucotrol was continued without complication.
+Combination therapy with ACE inhibitor and Carvedilol for heart failure.
+Patient remained hemodynamically stable on this regimen at the time of
+discharge.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Omeprazole 40 mg PO DAILY
+2. Neurontin 300 mg
+3. Glipizide 5 mg oral BID
+4. Lisinopril 10 mg PO QD
+5. Atorvastatin 20 mg Tablet PO QPM
+6. Lantus 100 unit/mL
+7. Metformin 500 mg Tablet Extended Release DAILY
+8. Aspirin 325 mg Tablet PO DAILY
+
+Discharge Medications:
+1. Furosemide 20 mg Tablet Sig: One (1) PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*3*
+2. Multivitamin 1 tablet Tablet Sig: One (1) Tablet PO DAILY (Daily) for vitamin deficiency.
+Disp:*14 Tablet(s)* Refills:*1*
+3. Zestril 40 mg Tablet Sig: One (1) Tablet PO DAILY (Daily) for diabetic nephropathy.
+Disp:*90 Tablet(s)* Refills:*1*
+4. Folate 1 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*3*
+5. Glucophage 850 mg Tablet Extended Release Sig: One (1) Tablet Extended Release PO BID (2 times a day).
+Disp:*90 Tablet(s)* Refills:*1*
+6. Acetylsalicylic Acid 325 mg Tablet, Chewable Sig: 1 Tablet, Chewable PO DAILY (Daily).
+Disp:*20 Tablet, Chewable(s)* Refills:*2*
+7. Neurontin 600 mg Tablet Sig: 1 Tablet PO TID (3 times a day).
+Disp:*60 Tablet(s)* Refills:*3*
+8. Lantus 100 unit/mL Solution Sig: 10 units Subcutaneous QHS (at bedtime).
+Disp:*14 mL* Refills:*0*
+9. Metoprolol Succinate 25 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*2*
+10. Synthroid 25 mcg Tablet Sig: One (1) Tablet PO DAILY (Daily) for myxedema.
+Disp:*14 Tablet(s)* Refills:*2*
+11. Insulin Lispro 100 unit/mL Solution Sig: 6 units Subcutaneous TID with meals for diabetic ketoacidosis.
+Disp:*60 mL* Refills:*1*
+12. Atorvastatin 80 mg Tablet Sig: 1 Tablet PO QPM (once a day (in the evening)).
+Disp:*20 Tablet(s)* Refills:*1*
+
+Discharge Disposition:
+Home
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Severe symptomatic hypoglycemia secondary to glipizide
+
+Secondary Diagnoses:
+Type 2 diabetes mellitus
+Acute kidney injury (resolved)
+Hypertension
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Out of Bed with assistance to chair or wheelchair.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 4715**], you were admitted to [**Hospital1
+18**] for severe sulfonylurea-induced hypoglycemia. Your condition improved
+with medical management and you are now ready for discharge. Do not resume
+Multivitamin until cleared by your primary care physician. Please seek
+immediate medical attention if you experience worsening shortness of breath,
+chest pain, dizziness, fever, new rash, or unusual bleeding. Bring an
+updated list of all medications to every outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 7549**], MD Phone:[**Telephone/Fax (1) 3533**] Date/Time:[**2185-5-14**] 12:00
+
+
+                             [**First Name8 (NamePattern2) 748**] [**Last Name (NamePattern1) 8123**] MD [**MD Number(2) 1996**]
+
+Completed by:[**2185-5-7**]

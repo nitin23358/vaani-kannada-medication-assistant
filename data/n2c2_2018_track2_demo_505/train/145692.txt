@@ -1,0 +1,177 @@
+Admission Date:  [**2159-9-17**]              Discharge Date:   [**2159-9-21**]
+
+Date of Birth:   [**2083-5-16**]             Sex:   M
+
+Service: MEDICINE
+
+Allergies:
+Penicillins / Sulfa (Sulfonamides)
+
+Attending:[**First Name3 (LF) 1210**]
+Chief Complaint:
+Proximal muscle weakness and dark urine
+
+Major Surgical or Invasive Procedure:
+Video EEG monitoring
+
+History of Present Illness:
+76 yo male with PMH significant for Prior CVA, Hypertension, and Coronary
+artery disease who presented to the [**Hospital1 72**] ED with proximal
+muscle weakness and dark urine consistent with focal seizure and
+statin-induced rhabdomyolysis. Symptoms began 5 days prior to admission and
+progressively worsened. In the ED, initial vital signs were notable for T
+98.9, BP 168/96, HR 74, RR 24, O2 sat 93% on 4L NC. Admission was
+complicated by ataxia secondary to phenytoin, which was promptly discontinued.
+Administered lorazepam 1 mg IV for 5 days for insomnia. Therapy was
+initiated with Levetiracetam 500 mg IV twice daily for seizure prophylaxis.
+Home statin was last taken the evening before admission. Home metoprolol was
+last taken the evening before admission. On review of systems, the patient
+denied chest trauma, hemoptysis, or focal visual changes. Patient was
+admitted to the medical floor for further evaluation and management.
+
+Past Medical History:
+1. Hypertension
+2. Coronary artery disease
+3. Hypercholesterolemia
+4. Prior CVA
+5. Type 2 diabetes
+6. Focal epilepsy
+
+Social History:
+Lives with spouse; retired schoolteacher. Never smoked. Occasional glass of
+wine on weekends. Denies IVDU.
+
+Family History:
+No known family history of sudden cardiac death, clotting disorders, or
+autoimmune disease.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 97.4 BP 94/95 HR 64 RR 23 O2 sat 93% on 2L NC
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.5 BP 133/75 HR 82 RR 18 O2 sat 95% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2159-9-17**] 06:55AM BLOOD WBC-11.9* RBC-4.32 Hgb-13.0 Hct-39.2 MCV-90 MCH-30.9 MCHC-33.3 RDW-13.3 Plt Ct-265
+[**2159-9-17**] 06:39AM BLOOD Glucose-129* UreaN-18 Creat-1.7* Na-142 K-4.5 Cl-103 HCO3-23 AnGap-16
+[**2159-9-21**] 06:15AM BLOOD WBC-8.3 Hgb-13.0 Plt Ct-265 Creat-1.3 K-4.5
+
+IMAGING:
+MRI Brain: Chronic lacunar infarct in left corona radiata; no acute restricted diffusion.
+EEG: Left temporal slowing, no electrographic seizures.
+
+MICROBIOLOGY:
+Urinalysis: Large blood on dipstick with 0-2 RBC/hpf (consistent with myoglobinuria).
+
+Brief Hospital Course:
+76 yo male admitted to the MEDICINE service with focal seizure and
+statin-induced rhabdomyolysis.
+
+# Rhabdomyolysis / Statin Myopathy:
+Patient presented with clinical and laboratory evidence of focal seizure and
+statin-induced rhabdomyolysis. Hemodynamics and volume status were monitored
+serially throughout the admission. Combination therapy with Vitamin B1 and
+folic acid for nutritional deficiency. Home Zestril was continued without
+complication. After stabilization, folic acid was restarted. The patient
+received Thiamine and folate for nutritional deficiency. Symptoms gradually
+improved prior to discharge with outpatient follow-up arranged.
+
+# Seizure Disorder:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. Clinical course was complicated by myalgias induced by statin, prompting discontinuation.
+Home metoprolol was continued without complication. The patient received
+Oxycodone HCl and Tylenol for post-operative pain. Patient remained
+hemodynamically stable on this regimen at the time of discharge.
+
+# Acute Kidney Injury:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+Clinical course was complicated by rhabdomyolysis secondary to atorvastatin, which was promptly discontinued.
+Patient received Normal Saline for sepsis. During the hospitalization,
+folic acid was temporarily held. Combination therapy with Vitamin B1 and
+folic acid for nutritional deficiency. Laboratory parameters trended
+favorably and outpatient monitoring was scheduled.
+
+# Secondary Stroke Prevention:
+Followed closely by the primary medical team with specialist input as
+needed. Administered Aspirin One (1) for secondary prevention. Serum levels
+and clinical response to statin were monitored closely. Concurrent
+administration of loop diuretic and Metoprolol Succinate for heart failure.
+Tolerated inpatient adjustments well and cleared for home transition.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Dilantin 300 mg PO DAILY
+2. Atorvastatin 40 mg oral QPM
+3. Metoprolol Succinate 50 mg DAILY
+4. Prilosec 40 mg Capsule, Delayed Release PO DAILY
+5. Lisinopril 10 mg Tablet QD
+6. Acetylsalicylic Acid 81 mg Tablet, Delayed Release PO DAILY
+
+Discharge Medications:
+1. Toprol XL 100 mg Tablet Extended Release 24 hr Sig: Half (0.5) PO DAILY (Daily) for hypertension.
+Disp:*14 Tablet(s)* Refills:*3*
+2. Keppra 1000 mg Tablet Sig: One (1) Tablet PO BID (2 times a day).
+Disp:*60 Tablet(s)* Refills:*3*
+3. Folic Acid 1 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*3*
+4. Aspirin 325 mg Tablet, Chewable Sig: 1 Tablet, Chewable PO DAILY (Daily).
+Disp:*60 Tablet, Chewable(s)* Refills:*3*
+5. Pravachol 20 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*0*
+6. Omeprazole 20 mg Capsule, Delayed Release Sig: 1 PO DAILY (Daily).
+Disp:*30 Capsule(s)* Refills:*0*
+7. Lisinopril 40 mg tablet Sig: One (1) tablet PO DAILY (Daily) for diabetic nephropathy.
+Disp:*60 Tablet(s)* Refills:*2*
+
+Discharge Disposition:
+Home
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Statin-induced rhabdomyolysis and breakthrough seizure
+
+Secondary Diagnoses:
+Acute kidney injury
+Hypercholesterolemia
+Hypertension
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Out of Bed with assistance to chair or wheelchair.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 8592**], you were admitted to [**Hospital1
+18**] for focal seizure and statin-induced rhabdomyolysis. Your condition
+improved with medical management and you are now ready for discharge. Please
+continue taking Acetaminophen as directed. Please seek immediate medical
+attention if you experience worsening shortness of breath, chest pain,
+dizziness, fever, new rash, or unusual bleeding. Bring an updated list of
+all medications to every outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 2002**], MD Phone:[**Telephone/Fax (1) 4998**] Date/Time:[**2159-9-28**] 11:00
+
+
+                             [**First Name8 (NamePattern2) 166**] [**Last Name (NamePattern1) 5959**] MD [**MD Number(2) 8437**]
+
+Completed by:[**2159-9-21**]

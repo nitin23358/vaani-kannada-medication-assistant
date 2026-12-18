@@ -1,0 +1,186 @@
+Admission Date:  [**2159-9-1**]              Discharge Date:   [**2159-9-4**]
+
+Date of Birth:   [**2068-2-28**]             Sex:   M
+
+Service: MEDICINE
+
+Allergies:
+Sulfa (Sulfonamides) (Rash)
+
+Attending:[**First Name3 (LF) 4667**]
+Chief Complaint:
+Nausea, vomiting, and hyperglycemia
+
+Major Surgical or Invasive Procedure:
+Peripheral IV access
+
+History of Present Illness:
+[**Age over 90 **] male with PMH significant for Chronic kidney disease
+stage III, Obesity, and Hypertension who presented to the [**Hospital1 70**]
+ED with nausea, vomiting, and hyperglycemia consistent with severe
+sulfonylurea-induced hypoglycemia. Symptoms began 1 days prior to admission
+and progressively worsened. In the ED, initial vital signs were notable for
+T 101.6, BP 152/80, HR 83, RR 17, O2 sat 93% on 2L NC. On presentation, the
+patient was noted to have lactic acidosis induced by Metformin HCl, which was promptly discontinued.
+Patient was treated with D50W 25 g/50 mL stat for hypoglycemia rescue.
+Regimen included Normal Saline 0.9 % x1. Admission was complicated by
+muscle weakness induced by atorvastatin; offending agent was stopped. Prior
+to presentation, the patient had taken Insulin Glargine earlier that
+morning. On review of systems, the patient denied chest trauma, hemoptysis,
+or focal visual changes. Patient was admitted to the medical floor for
+further evaluation and management.
+
+Past Medical History:
+1. Obesity
+2. Chronic kidney disease stage III
+3. Hypertension
+4. Hyperlipidemia
+5. Diabetic neuropathy
+6. Type 2 diabetes mellitus
+
+Social History:
+Retired mechanic; lives with wife. Former smoker, quit 15 years ago. Rare
+social alcohol.
+
+Family History:
+Mother with breast cancer; brother with hypertension and hyperlipidemia.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 100.5 BP 98/73 HR 110 RR 23 O2 sat 91% on 2L NC
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.7 BP 111/71 HR 78 RR 18 O2 sat 97% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2159-9-1**] 06:13AM BLOOD WBC-9.3 RBC-4.27 Hgb-12.8 Hct-38.7 MCV-94 MCH-31.0 MCHC-34.0 RDW-13.7 Plt Ct-208
+[**2159-9-1**] 06:26AM BLOOD Glucose-184* UreaN-21* Creat-1.3* Na-137 K-4.5 Cl-104 HCO3-26 AnGap-7
+[**2159-9-4**] 06:15AM BLOOD WBC-6.5 Hgb-12.8 Plt Ct-208 Creat-1.0 K-4.5
+
+IMAGING:
+CXR: Clear lungs, no acute abnormality.
+CT Head: No acute hemorrhage or territorial infarct.
+
+MICROBIOLOGY:
+Urine culture: No growth.
+
+Brief Hospital Course:
+[**Age over 90 **] male admitted to the MEDICINE service with severe
+sulfonylurea-induced hypoglycemia.
+
+# Severe Hypoglycemia:
+Patient presented with clinical and laboratory evidence of severe
+sulfonylurea-induced hypoglycemia. Hemodynamics and volume status were
+monitored serially throughout the admission. Patient was treated with
+ondansetron 4 mg PO q6h PRN for vomiting. Combination therapy with
+amlodipine and lisinopril for hypertension. During the hospitalization,
+glipizide was temporarily held. After stabilization, lisinopril was
+restarted. Empiric therapy with acetylsalicylic acid and ticagrelor for
+acute coronary syndrome. Laboratory parameters trended favorably and
+outpatient monitoring was scheduled.
+
+# Type 2 Diabetes Regimen Adjustment:
+Followed closely by the primary medical team with specialist input as
+needed. During hospitalization, the patient experienced severe hypoglycemia
+secondary to Glipizide, which was promptly discontinued. Therapy was
+initiated with heparin 1000 unit/mL. After stabilization, Dextrose 50% was
+restarted. Empiric therapy with Glucophage and Lantus for
+type 2 diabetes mellitus. Combination therapy with Metformin and Lantus for
+type 2 diabetes mellitus. Tolerated inpatient adjustments well and cleared
+for home transition.
+
+# Acute Kidney Injury:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. During hospitalization, the patient experienced
+hypoglycemia secondary to insulin glargine, which was promptly discontinued.
+Patient received insulin lispro 100 unit/mL subcutaneously. The patient
+tolerated Neurontin well throughout the stay. Empiric therapy with ASA and
+Plavix for coronary artery disease. Symptoms gradually improved prior to
+discharge with outpatient follow-up arranged.
+
+# Diabetic Neuropathy:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. Administered Insulin Glargine 100 unit/mL subcutaneously for
+DKA transition. Concurrent administration of Glucophage and Insulin Glargine
+for type 2 diabetes mellitus. Patient remained hemodynamically stable on
+this regimen at the time of discharge.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+1. Lisinopril 5 mg PO QD
+2. Acetylsalicylic Acid 81 mg
+3. Lipitor 10 mg PO
+4. Metformin HCl 850 mg PO DAILY
+5. Sulfonylurea 10 mg Tablet
+6. Neurontin 300 mg QHS
+7. Lantus 100 unit/mL Subcutaneous DAILY
+
+Discharge Medications:
+1. ASA 81 mg Tablet, Delayed Release Sig: 1 Tablet, Delayed Release PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*2*
+2. Metformin 850 mg Tablet Extended Release Sig: 1 Tablet Extended Release PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*2*
+3. Multivitamin 1 tablet Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*0*
+4. Lisinopril 10 mg tablet Sig: Two (2) PO DAILY (Daily) for afterload reduction.
+Disp:*30 Tablet(s)* Refills:*0*
+5. Insulin Glargine 100 unit/mL Solution Sig: 20 units Subcutaneous QHS (at bedtime) for hyperglycemia.
+Disp:*14 mL* Refills:*2*
+6. Gabapentin 600 mg Tablet Sig: One (1) Tablet PO TID (3 times a day).
+Disp:*60 Tablet(s)* Refills:*2*
+7. Humalog 100 unit/mL Solution Sig: 8 units Subcutaneous TID with meals.
+Disp:*14 mL* Refills:*1*
+8. Atorvastatin 40 mg Tablet Sig: One (1) Tablet PO QHS (once a day (at bedtime)).
+Disp:*60 Tablet(s)* Refills:*2*
+
+Discharge Disposition:
+Rehab
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Severe symptomatic hypoglycemia secondary to glipizide
+
+Secondary Diagnoses:
+Type 2 diabetes mellitus
+Acute kidney injury (resolved)
+Hypertension
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Out of Bed with assistance to chair or wheelchair.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 8036**], you were admitted to [**Hospital1
+18**] for severe sulfonylurea-induced hypoglycemia. Your condition improved
+with medical management and you are now ready for discharge. Do not resume
+Zofran until cleared by your primary care physician. Continue Glucotrol
+without interruption. Please seek immediate medical attention if you
+experience worsening shortness of breath, chest pain, dizziness, fever, new
+rash, or unusual bleeding. Bring an updated list of all medications to every
+outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 9948**], MD Phone:[**Telephone/Fax (1) 5587**] Date/Time:[**2159-9-11**] 16:00
+
+
+                             [**First Name8 (NamePattern2) 518**] [**Last Name (NamePattern1) 5089**] MD [**MD Number(2) 7172**]
+
+Completed by:[**2159-9-4**]

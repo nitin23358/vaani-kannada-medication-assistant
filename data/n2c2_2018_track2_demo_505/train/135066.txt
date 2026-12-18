@@ -1,0 +1,188 @@
+Admission Date:  [**2174-1-15**]              Discharge Date:   [**2174-1-21**]
+
+Date of Birth:   [**2107-1-3**]             Sex:   M
+
+Service: MICU
+
+Allergies:
+Latex
+
+Attending:[**First Name3 (LF) 6483**]
+Chief Complaint:
+Fever, hypotension, and altered mental status
+
+Major Surgical or Invasive Procedure:
+Foley catheter insertion
+
+History of Present Illness:
+67 yo male with PMH significant for Atrial fibrillation, Type 2 diabetes
+mellitus, and Stroke who presented to the [**Hospital1 31**] ED with fever,
+hypotension, and altered mental status consistent with severe sepsis
+secondary to urinary tract infection. Symptoms began 2 days prior to
+admission and progressively worsened. In the ED, initial vital signs were
+notable for T 100.5, BP 134/55, HR 97, RR 26, O2 sat 90% on 2L NC. Patient
+received Levophed 4 mg/250 mL IV continuously. Regimen included
+Normal Saline for dehydration. Home statin was last taken the evening before
+admission. On review of systems, the patient denied chest trauma,
+hemoptysis, or focal visual changes. Patient was admitted to the medical
+floor for further evaluation and management.
+
+Past Medical History:
+1. Chronic kidney disease
+2. Type 2 diabetes mellitus
+3. Hypertension
+4. Atrial fibrillation
+5. Benign prostatic hyperplasia
+6. Stroke
+
+Social History:
+Lives with family; works in construction. Drinks 2-3 beers on weekends; 15
+pack-year smoking history, quit 2 years ago.
+
+Family History:
+Sister with rheumatoid arthritis; father with coronary artery disease s/p
+CABG.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 98.1 BP 162/82 HR 80 RR 23 O2 sat 98% on RA
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.2 BP 129/78 HR 68 RR 14 O2 sat 95% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2174-1-15**] 06:20AM BLOOD WBC-19.9* RBC-3.71 Hgb-11.1* Hct-33.6* MCV-90 MCH-30.7 MCHC-32.2 RDW-15.5 Plt Ct-335
+[**2174-1-15**] 06:38AM BLOOD Glucose-179* UreaN-53* Creat-3.1* Na-140 K-4.2 Cl-101 HCO3-27 AnGap-12
+[**2174-1-15**] 06:30AM BLOOD Lactate-2.9*
+[**2174-1-21**] 06:15AM BLOOD WBC-14.0 Hgb-11.1 Plt Ct-335 Creat-2.3 K-4.2
+
+IMAGING:
+Renal Ultrasound: Mild bilateral hydronephrosis, no obstructing calculus.
+CXR: Clear lung fields.
+
+MICROBIOLOGY:
+Blood cultures x2: Escherichia coli, pan-sensitive.
+Urine culture: >100,000 CFU/mL Escherichia coli.
+
+Brief Hospital Course:
+67 yo male admitted to the MICU service with severe sepsis secondary to
+urinary tract infection.
+
+# Septic Shock / Bacteremia:
+Patient presented with clinical and laboratory evidence of severe sepsis
+secondary to urinary tract infection. Hemodynamics and volume status were
+monitored serially throughout the admission. Clinical course was complicated
+by tachyarrhythmia attributed to norepinephrine, which was promptly discontinued.
+Therapy was initiated with ceftriaxone 1 g BID for meningitis. Concurrent
+administration of Rocephin and Zithromax for community-acquired pneumonia.
+Prior to discharge, Norepinephrine was resumed at baseline. Prior to
+discharge, Rocephin was resumed at baseline. The patient received
+ACE inhibitor and Coreg for heart failure. Empiric therapy with Metformin
+and Insulin Glargine for type 2 diabetes mellitus. The patient subsequently
+developed epistaxis attributed to Warfarin Sodium and Aspirin, both of which were held.
+Tolerated inpatient adjustments well and cleared for home transition.
+
+# Acute Kidney Injury:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. During hospitalization, the patient experienced
+C. difficile diarrhea secondary to Levaquin, prompting discontinuation.
+During the hospitalization, normal saline was temporarily held. The patient
+tolerated Acetaminophen well throughout the stay. During the
+hospitalization, Normal Saline was temporarily held. Combination therapy
+with Vancocin and cefepime for healthcare-associated pneumonia. Symptoms
+gradually improved prior to discharge with outpatient follow-up arranged.
+
+# Stress-Dose Steroids:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. During hospitalization, the patient experienced nephrotoxicity
+secondary to vancomycin; offending agent was stopped. Therapy was initiated
+with Vancocin for C. difficile colitis. During the hospitalization, Protonix
+was temporarily held. Patient remained hemodynamically stable on this
+regimen at the time of discharge.
+
+# Home Medication Reconciliation:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+Regimen included cefepime 2 g for 7 days for febrile neutropenia. During the
+hospitalization, cefepime was temporarily held. Serum levels and clinical
+response to gabapentin were monitored closely. Concurrent administration of
+oxycodone and acetaminophen for post-operative pain. Laboratory parameters
+trended favorably and outpatient monitoring was scheduled.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Metformin HCl
+2. Flomax 0.4 mg PO DAILY
+3. Statin 10 mg PO DAILY
+4. Neurontin 300 mg PO TID
+5. Levothyroxine 125 mcg QAM
+6. ACE inhibitor 20 mg Tablet QD
+7. Aspirin 81 mg PO DAILY
+
+Discharge Medications:
+1. Levofloxacin 500 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*1*
+2. Docusate Sodium 100 mg Capsule Sig: One (1) Capsule PO BID (2 times a day).
+Disp:*60 Capsule(s)* Refills:*3*
+3. Tamsulosin 0.4 mg Capsule, Extended Release Sig: 1 PO QHS (at bedtime) for benign prostatic hyperplasia.
+Disp:*60 Capsule(s)* Refills:*0*
+4. ASA 81 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*0*
+5. Neurontin 300 mg Capsule Sig: 1 Capsule PO QHS.
+Disp:*60 Capsule(s)* Refills:*2*
+6. Protonix 40 mg Tablet, Delayed Release Sig: One (1) Tablet, Delayed Release PO DAILY (Daily) for peptic ulcer disease.
+Disp:*30 Tablet(s)* Refills:*2*
+7. Atorvastatin 40 mg Tablet Sig: 1 Tablet PO QHS (once a day (at bedtime)).
+Disp:*60 Tablet(s)* Refills:*0*
+
+Discharge Disposition:
+Extended Care
+Facility:[**Hospital6 184**]
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Septic shock secondary to complicated urinary tract infection
+
+Secondary Diagnoses:
+Acute kidney injury
+E. coli bacteremia
+Hypertension
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Out of Bed with assistance to chair or wheelchair.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 3571**], you were admitted to [**Hospital1
+18**] for severe sepsis secondary to urinary tract infection. Your condition
+improved with medical management and you are now ready for discharge. Your
+dose of Multivitamin was adjusted during this admission. Please seek
+immediate medical attention if you experience worsening shortness of breath,
+chest pain, dizziness, fever, new rash, or unusual bleeding. Bring an
+updated list of all medications to every outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 4107**], MD Phone:[**Telephone/Fax (1) 2301**] Date/Time:[**2174-1-28**] 15:00
+
+
+                             [**First Name8 (NamePattern2) 169**] [**Last Name (NamePattern1) 8704**] MD [**MD Number(2) 2931**]
+
+Completed by:[**2174-1-21**]

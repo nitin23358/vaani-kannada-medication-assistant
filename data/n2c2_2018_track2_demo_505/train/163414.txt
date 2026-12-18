@@ -1,0 +1,202 @@
+Admission Date:  [**2133-12-9**]              Discharge Date:   [**2133-12-16**]
+
+Date of Birth:   [**2088-8-25**]             Sex:   F
+
+Service: MEDICINE
+
+Allergies:
+No Known Drug Allergies
+
+Attending:[**First Name3 (LF) 3458**]
+Chief Complaint:
+Confusion and dysuria
+
+Major Surgical or Invasive Procedure:
+Radial arterial line placement
+
+History of Present Illness:
+45 yo female with PMH significant for Chronic kidney disease, Benign
+prostatic hyperplasia, and Type 2 diabetes mellitus who presented to the
+[**Hospital1 63**] ED with fever, hypotension, and altered mental status
+consistent with severe sepsis secondary to urinary tract infection. Symptoms
+began 1 days prior to admission and progressively worsened. In the ED,
+initial vital signs were notable for T 99.4, BP 132/72, HR 72, RR 21, O2 sat
+92% on RA. Regimen included Levophed 4 mg/250 mL IV for 3 days for
+hypotension. Prior to presentation, the patient had taken
+0.9% Sodium Chloride earlier that morning. Outpatient records noted recent
+adherence to Flomax. Outpatient records noted recent adherence to Maxipime.
+On review of systems, the patient denied chest trauma, hemoptysis, or focal
+visual changes. Patient was admitted to the medical floor for further
+evaluation and management.
+
+Past Medical History:
+1. Chronic kidney disease
+2. Benign prostatic hyperplasia
+3. Hypertension
+4. Stroke
+5. Type 2 diabetes mellitus
+6. Atrial fibrillation
+
+Social History:
+Lives with family; works in construction. Drinks 2-3 beers on weekends; 15
+pack-year smoking history, quit 2 years ago.
+
+Family History:
+Sister with rheumatoid arthritis; father with coronary artery disease s/p
+CABG.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 101.0 BP 139/94 HR 117 RR 17 O2 sat 96% on 2L NC
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.3 BP 117/74 HR 84 RR 16 O2 sat 97% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2133-12-9**] 06:10AM BLOOD WBC-17.4* RBC-4.05 Hgb-12.2 Hct-36.7 MCV-93 MCH-28.0 MCHC-34.6 RDW-12.7 Plt Ct-214
+[**2133-12-9**] 06:28AM BLOOD Glucose-97 UreaN-29* Creat-2.1* Na-137 K-4.6 Cl-103 HCO3-27 AnGap-7
+[**2133-12-9**] 06:30AM BLOOD Lactate-3.1*
+[**2133-12-16**] 06:15AM BLOOD WBC-12.2 Hgb-12.2 Plt Ct-214 Creat-1.6 K-4.6
+
+IMAGING:
+Renal Ultrasound: Mild bilateral hydronephrosis, no obstructing calculus.
+CXR: Clear lung fields.
+
+MICROBIOLOGY:
+Blood cultures x2: Escherichia coli, pan-sensitive.
+Urine culture: >100,000 CFU/mL Escherichia coli.
+
+Brief Hospital Course:
+45 yo female admitted to the MEDICINE service with severe sepsis secondary
+to urinary tract infection.
+
+# Septic Shock / Bacteremia:
+Patient presented with clinical and laboratory evidence of severe sepsis
+secondary to urinary tract infection. Hemodynamics and volume status were
+monitored serially throughout the admission. During hospitalization, the
+patient experienced nephrotoxicity attributed to Vancomycin, prompting discontinuation.
+Therapy was initiated with Ceftriaxone 1 g IV for 14 days for pyelonephritis.
+Concurrent administration of Senna and docusate sodium for constipation.
+During the hospitalization, Heparin was temporarily held. Serum levels and
+clinical response to Lipitor were monitored closely. After stabilization,
+statin was restarted. The patient received Metformin and insulin glargine
+for type 2 diabetes mellitus. Tolerated inpatient adjustments well and
+cleared for home transition.
+
+# Acute Kidney Injury:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. During hospitalization, the patient experienced
+C. difficile diarrhea induced by levofloxacin, which was promptly discontinued.
+Regimen included Solu-Cortef 20 mg for 3 days for stress-dose steroids. The
+patient tolerated Glucophage well throughout the stay. Concurrent
+administration of Vancomycin and piperacillin-tazobactam for sepsis. The
+patient subsequently developed hyperkalemia precipitated by ACE inhibitor
+and Aldactone, both of which were held. On clinical evaluation, the patient
+manifested gastrointestinal bleeding secondary to Aspirin and clopidogrel, both of which were held.
+Symptoms gradually improved prior to discharge with outpatient follow-up
+arranged.
+
+# Stress-Dose Steroids:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. Regimen included Vancocin 125 mg IV for 5 days for cellulitis.
+Administered Heparin 1 mL q8h for pulmonary embolism. Prior to discharge,
+metformin was resumed at baseline. Patient remained hemodynamically stable
+on this regimen at the time of discharge.
+
+# Home Medication Reconciliation:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+Therapy was initiated with Cefepime 1 g IV for febrile neutropenia. Serum
+levels and clinical response to acetaminophen were monitored closely. Home
+Multivitamin was continued without complication. Prior to discharge, Flomax
+was resumed at baseline. The patient tolerated Multivitamin well throughout
+the stay. Concurrent administration of Vancocin and Cefepime for
+healthcare-associated pneumonia. Patient was maintained on senna and Colace
+BID. Laboratory parameters trended favorably and outpatient monitoring was
+scheduled.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+1. Gabapentin 300 mg PO TID
+2. Zoloft 100 mg DAILY
+3. ASA 325 mg Tablet, Delayed Release oral DAILY
+4. Metformin 500 mg oral
+5. Tamsulosin 0.4 mg DAILY
+6. Colace
+7. Multivitamin 1 tablet PO DAILY
+8. Lisinopril 20 mg PO QD
+9. Statin 20 mg oral DAILY
+
+Discharge Medications:
+1. Folic Acid 1 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*3*
+2. Pantoprazole 40 mg Tablet, Delayed Release Sig: 40 mg Tablet, Delayed Release PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*2*
+3. Norvasc 10 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*60 Tablet(s)* Refills:*0*
+4. Docusate 100 mg Capsule Sig: 1 Capsule PO BID (2 times a day).
+Disp:*60 Capsule(s)* Refills:*0*
+5. Atorvastatin 20 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*2*
+6. Neurontin 300 mg Capsule Sig: One (1) Capsule PO TID (3 times a day).
+Disp:*90 Capsule(s)* Refills:*2*
+7. Flomax 0.4 mg Capsule, Extended Release Sig: 1 PO QHS (at bedtime).
+Disp:*90 Capsule(s)* Refills:*0*
+8. Levofloxacin 500 mg Tablet Sig: 1 PO DAILY (Daily).
+Disp:*60 Tablet(s)* Refills:*3*
+9. Multivitamin 1 tablet Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*0*
+10. ASA 325 mg Tablet, Delayed Release Sig: One (1) Tablet, Delayed Release PO DAILY (Daily).
+Disp:*60 Tablet(s)* Refills:*0*
+
+Discharge Disposition:
+Extended Care
+Facility:[**Hospital6 184**]
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Septic shock secondary to complicated urinary tract infection
+
+Secondary Diagnoses:
+Acute kidney injury
+E. coli bacteremia
+Hypertension
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 6257**], you were admitted to [**Hospital1
+18**] for severe sepsis secondary to urinary tract infection. Your condition
+improved with medical management and you are now ready for discharge. Your
+dose of Rocephin was adjusted during this admission. Please continue taking
+Docusate Sodium as directed. Please seek immediate medical attention if you
+experience worsening shortness of breath, chest pain, dizziness, fever, new
+rash, or unusual bleeding. Bring an updated list of all medications to every
+outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 9441**], MD Phone:[**Telephone/Fax (1) 1278**] Date/Time:[**2133-12-23**] 15:00
+
+
+                             [**First Name8 (NamePattern2) 605**] [**Last Name (NamePattern1) 6590**] MD [**MD Number(2) 7620**]
+
+Completed by:[**2133-12-16**]

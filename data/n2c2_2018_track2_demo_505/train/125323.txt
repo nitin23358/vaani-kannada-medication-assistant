@@ -1,0 +1,177 @@
+Admission Date:  [**2182-2-4**]              Discharge Date:   [**2182-2-11**]
+
+Date of Birth:   [**2107-3-3**]             Sex:   F
+
+Service: MEDICINE
+
+Allergies:
+Patient recorded as having No Known Allergies to Drugs
+
+Attending:[**First Name3 (LF) 9104**]
+Chief Complaint:
+Rapid palpitations and dizziness
+
+Major Surgical or Invasive Procedure:
+Upper GI endoscopy (EGD)
+
+History of Present Illness:
+75 yo female with PMH significant for Hyperlipidemia, Prior ischemic stroke,
+and Heart failure who presented to the [**Hospital1 48**] ED with
+coffee-ground emesis and inr > 9 consistent with supratherapeutic INR with
+active bleeding. Symptoms began 1 days prior to admission and progressively
+worsened. In the ED, initial vital signs were notable for T 98.0, BP 136/55,
+HR 112, RR 23, O2 sat 90% on 2L NC. On presentation, the patient was noted
+to have supratherapeutic INR induced by Warfarin; offending agent was stopped.
+Prior to presentation, the patient had taken vitamin K1 earlier that
+morning. Regimen included diltiazem 30 mg for supraventricular tachycardia.
+On review of systems, the patient denied chest trauma, hemoptysis, or focal
+visual changes. Patient was admitted to the medical floor for further
+evaluation and management.
+
+Past Medical History:
+1. Prior ischemic stroke
+2. Heart failure
+3. Hypothyroidism
+4. Hyperlipidemia
+
+Social History:
+Independent at baseline; lives in single-family home. Remote tobacco
+history, no current EtOH or drug use.
+
+Family History:
+Mother with breast cancer; brother with hypertension and hyperlipidemia.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 100.4 BP 106/72 HR 118 RR 20 O2 sat 90% on 2L NC
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.3 BP 111/67 HR 72 RR 15 O2 sat 97% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2182-2-4**] 06:53AM BLOOD WBC-8.4 RBC-3.42 Hgb-10.3* Hct-31.0* MCV-86 MCH-28.8 MCHC-34.7 RDW-13.3 Plt Ct-346
+[**2182-2-4**] 06:51AM BLOOD Glucose-197* UreaN-25* Creat-1.5* Na-141 K-4.5 Cl-105 HCO3-21 AnGap-15
+[**2182-2-4**] 06:30AM BLOOD PT-88.0* PTT-31.6 INR(PT)-7.9*
+[**2182-2-11**] 06:15AM BLOOD WBC-5.9 Hgb-10.3 Plt Ct-346 Creat-1.1 K-4.5
+
+IMAGING:
+CT Head without contrast: No acute intracranial hemorrhage.
+Renal/Bladder US: Mild bladder wall thickening, no mass.
+
+MICROBIOLOGY:
+Urinalysis: Gross blood, negative leukocyte esterase and nitrites.
+
+Brief Hospital Course:
+75 yo female admitted to the MEDICINE service with supratherapeutic INR with
+active bleeding.
+
+# Warfarin Toxicity / Coagulopathy:
+Patient presented with clinical and laboratory evidence of supratherapeutic
+INR with active bleeding. Hemodynamics and volume status were monitored
+serially throughout the admission. Administered Apixaban 5 mg orally
+twice daily. Empiric therapy with Zestril and Coreg for heart failure. The
+patient tolerated Lasix well throughout the stay. During the
+hospitalization, docusate was temporarily held. Home acetaminophen was
+continued without complication. The patient completed Senokot and docusate
+for 14 days. Patient remained hemodynamically stable on this regimen at the
+time of discharge.
+
+# Atrial Fibrillation Rate Control:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+Clinical course was complicated by epistaxis induced by Warfarin Sodium, prompting discontinuation.
+After stabilization, statin was restarted. The patient tolerated warfarin
+well throughout the stay. Laboratory parameters trended favorably and
+outpatient monitoring was scheduled.
+
+# Anticoagulation Transition:
+Followed closely by the primary medical team with specialist input as
+needed. The patient subsequently developed bradycardia secondary to
+Diltiazem; offending agent was stopped. Patient received Metoprolol Tartrate
+50 mg. The patient tolerated 0.9% Sodium Chloride well throughout the stay.
+After stabilization, Furosemide was restarted. Tolerated inpatient
+adjustments well and cleared for home transition.
+
+# Acute Anemia:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. Therapy was initiated with Pantoprazole 40 mg IV q12h.
+Patient received Cardizem 180 mg. Symptoms gradually improved prior to
+discharge with outpatient follow-up arranged.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Warfarin Sodium 2.5 mg QPM
+2. Diltiazem Hydrochloride 240 mg Q6H
+3. Lipitor 40 mg Tablet QHS
+4. Metoprolol Succinate 25 mg PO DAILY
+5. Lisinopril 10 mg 1 QD
+6. Levothyroxine
+
+Discharge Medications:
+1. Docusate Sodium 100 mg Capsule Sig: One (1) Capsule PO BID (2 times a day) for constipation.
+Disp:*30 Capsule(s)* Refills:*2*
+2. Pantoprazole 40 mg Tablet, Delayed Release Sig: One (1) Tablet, Delayed Release PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*1*
+3. Levothyroxine 75 mcg Tablet Sig: 1 Tablet PO DAILY (Daily) for thyroid hormone replacement.
+Disp:*60 Tablet(s)* Refills:*2*
+4. Metoprolol Succinate 200 mg Tablet Extended Release 24 hr Sig: Half (0.5) PO DAILY (Daily).
+Disp:*60 Tablet(s)* Refills:*1*
+5. Lisinopril 20 mg tablet Sig: One (1) tablet PO DAILY (Daily) for hypertension.
+Disp:*30 Tablet(s)* Refills:*1*
+6. Furosemide 80 mg Tablet Sig: Two (2) Tablet PO DAILY (Daily) for pulmonary edema.
+Disp:*90 Tablet(s)* Refills:*2*
+7. Apixaban 5 mg Tablet Sig: One (1) Tablet PO BID (2 times a day) for deep vein thrombosis.
+Disp:*60 Tablet(s)* Refills:*2*
+8. Lipitor 20 mg Tablet Sig: 1 Tablet PO QPM (once a day (in the evening)) for hyperlipidemia.
+Disp:*30 Tablet(s)* Refills:*3*
+
+Discharge Disposition:
+Home
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Warfarin-associated coagulopathy with epistaxis and hematuria
+
+Secondary Diagnoses:
+Atrial fibrillation
+Acute blood loss anemia
+Hypertension
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Out of Bed with assistance to chair or wheelchair.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 8496**], you were admitted to [**Hospital1
+18**] for supratherapeutic INR with active bleeding. Your condition improved
+with medical management and you are now ready for discharge. Take
+levothyroxine 25 mcg. Please seek immediate medical attention if you
+experience worsening shortness of breath, chest pain, dizziness, fever, new
+rash, or unusual bleeding. Bring an updated list of all medications to every
+outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 3089**], MD Phone:[**Telephone/Fax (1) 8942**] Date/Time:[**2182-2-18**] 12:00
+
+
+                             [**First Name8 (NamePattern2) 781**] [**Last Name (NamePattern1) 5529**] MD [**MD Number(2) 6496**]
+
+Completed by:[**2182-2-11**]

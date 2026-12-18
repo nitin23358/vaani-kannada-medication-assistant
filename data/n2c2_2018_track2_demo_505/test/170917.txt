@@ -1,0 +1,174 @@
+Admission Date:  [**2138-12-7**]              Discharge Date:   [**2138-12-9**]
+
+Date of Birth:   [**2078-11-22**]             Sex:   F
+
+Service: GASTROENTEROLOGY
+
+Allergies:
+Penicillins (Hives / Rash)
+
+Attending:[**First Name3 (LF) 6358**]
+Chief Complaint:
+Hematemesis and orthostasis
+
+Major Surgical or Invasive Procedure:
+Esophagogastroduodenoscopy (EGD) with epinephrine injection and hemoclip
+
+History of Present Illness:
+60 yo female with PMH significant for Coronary artery disease, GERD, and
+Osteoarthritis who presented to the [**Hospital1 44**] ED with melena and
+lightheadedness consistent with acute upper gastrointestinal hemorrhage.
+Symptoms began 4 days prior to admission and progressively worsened. In the
+ED, initial vital signs were notable for T 101.1, BP 99/67, HR 66, RR 26, O2
+sat 99% on 2L NC. Patient was treated with Pantoprazole for
+gastrointestinal bleeding. Regimen included 0.9% Sodium Chloride for
+acute kidney injury. Prior to arrival, the patient developed hypotension
+attributed to lisinopril, prompting discontinuation. Outpatient records
+noted recent adherence to clopidogrel. Home 0.9% Sodium Chloride was last
+taken the evening before admission. On review of systems, the patient denied
+chest trauma, hemoptysis, or focal visual changes. Patient was admitted to
+the medical floor for further evaluation and management.
+
+Past Medical History:
+1. Hyperlipidemia
+2. Coronary artery disease
+3. History of peptic ulcer
+4. Hypertension
+5. Osteoarthritis
+
+Social History:
+Lives with spouse; retired schoolteacher. Never smoked. Occasional glass of
+wine on weekends. Denies IVDU.
+
+Family History:
+Family history significant for stroke in father at age 72 and atrial
+fibrillation in sister.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 98.2 BP 152/87 HR 74 RR 22 O2 sat 99% on RA
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Distended with shifting dullness, mildly tender in RUQ, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.7 BP 124/66 HR 64 RR 15 O2 sat 99% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2138-12-7**] 06:46AM BLOOD WBC-13.2* RBC-2.29 Hgb-6.9* Hct-20.8* MCV-89 MCH-31.5 MCHC-33.3 RDW-14.4 Plt Ct-318
+[**2138-12-7**] 06:16AM BLOOD Glucose-185* UreaN-24* Creat-1.4* Na-142 K-3.8 Cl-102 HCO3-19 AnGap-21
+[**2138-12-9**] 06:15AM BLOOD WBC-9.2 Hgb-8.5 Plt Ct-318 Creat-1.1 K-3.8
+
+IMAGING:
+EGD: Clean-based 1.2 cm antral ulcer with stigmata of recent bleeding; two hemoclips placed.
+
+MICROBIOLOGY:
+H. pylori stool antigen: Negative.
+
+Brief Hospital Course:
+60 yo female admitted to the GASTROENTEROLOGY service with acute upper
+gastrointestinal hemorrhage.
+
+# Upper Gastrointestinal Bleeding:
+Patient presented with clinical and laboratory evidence of acute upper
+gastrointestinal hemorrhage. Hemodynamics and volume status were monitored
+serially throughout the admission. Administered Omeprazole 40 mg daily.
+Concurrent administration of Norvasc and Zestril for hypertension. Empiric
+therapy with Lisinopril and Carvedilol for heart failure. Tolerated
+inpatient adjustments well and cleared for home transition.
+
+# Acute Blood Loss Anemia:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. Administered Pantoprazole 40 mg IV twice daily. Home
+ondansetron was continued without complication. Concurrent administration of
+ACE inhibitor and carvedilol for heart failure. Patient was maintained on
+Lisinopril and loop diuretic daily. Symptoms gradually improved prior to
+discharge with outpatient follow-up arranged.
+
+# Antithrombotic / NSAID Cessation:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. Patient was treated with Zofran One (1) PO for nausea. The
+patient received aspirin and Clopidogrel for coronary artery disease.
+Patient remained hemodynamically stable on this regimen at the time of
+discharge.
+
+# Ulcer Healing:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+Therapy was initiated with Tylenol for 7 days for headache. The patient
+tolerated Aspirin well throughout the stay. Prior to discharge,
+Metoprolol Succinate was resumed at baseline. Laboratory parameters trended
+favorably and outpatient monitoring was scheduled.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Atorvastatin 10 mg
+2. Ibuprofen 400 mg
+3. Lisinopril 20 mg DAILY
+4. Aspirin 81 mg oral DAILY
+5. Prilosec 40 mg PO DAILY
+
+Discharge Medications:
+1. Acetaminophen 1000 mg Tablet Sig: Two (2) Tablet PO Q6H:PRN.
+Disp:*90 Tablet(s)* Refills:*2*
+2. Metoprolol Succinate 25 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*3*
+3. Pantoprazole 40 mg Tablet, Delayed Release Sig: 40 mg Tablet, Delayed Release PO DAILY (Daily) for peptic ulcer disease.
+Disp:*14 Tablet(s)* Refills:*1*
+4. MVI 1 tablet Tablet Sig: 1 Tablet PO DAILY (Daily) for vitamin deficiency for 30 days.
+Disp:*60 Tablet(s)* Refills:*0*
+5. Atorvastatin 10 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*2*
+6. Lisinopril 20 mg Tablet Sig: Half (0.5) Tablet PO DAILY (Daily) for diabetic nephropathy.
+Disp:*30 Tablet(s)* Refills:*3*
+7. Docusate Sodium 100 mg Capsule Sig: One (1) Capsule PO BID (2 times a day) for bowel regimen.
+Disp:*14 Capsule(s)* Refills:*3*
+
+Discharge Disposition:
+Home With Service
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Upper gastrointestinal bleed secondary to NSAID-induced gastric ulcer
+
+Secondary Diagnoses:
+Acute blood loss anemia
+NSAID-associated gastritis
+Hypertension
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 3252**], you were admitted to [**Hospital1
+18**] for acute upper gastrointestinal hemorrhage. Your condition improved
+with medical management and you are now ready for discharge. Do not resume
+aspirin until cleared by your primary care physician. Do not resume
+Ondansetron until cleared by your primary care physician. Please seek
+immediate medical attention if you experience worsening shortness of breath,
+chest pain, dizziness, fever, new rash, or unusual bleeding. Bring an
+updated list of all medications to every outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 1300**], MD Phone:[**Telephone/Fax (1) 2563**] Date/Time:[**2138-12-16**] 14:00
+
+
+                             [**First Name8 (NamePattern2) 830**] [**Last Name (NamePattern1) 3436**] MD [**MD Number(2) 7450**]
+
+Completed by:[**2138-12-9**]

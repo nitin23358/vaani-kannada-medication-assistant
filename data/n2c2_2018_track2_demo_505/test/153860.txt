@@ -1,0 +1,188 @@
+Admission Date:  [**2140-10-12**]              Discharge Date:   [**2140-10-15**]
+
+Date of Birth:   [**2054-2-19**]             Sex:   F
+
+Service: MEDICINE
+
+Allergies:
+Latex
+
+Attending:[**First Name3 (LF) 8446**]
+Chief Complaint:
+Severe joint pain and swelling
+
+Major Surgical or Invasive Procedure:
+None
+
+History of Present Illness:
+86 yo female with PMH significant for Hypertension, Osteopenia, and GERD who
+presented to the [**Hospital1 75**] ED with painful mouth ulcers and
+pancytopenia consistent with methotrexate toxicity with stomatitis and
+transaminitis. Symptoms began 2 days prior to admission and progressively
+worsened. In the ED, initial vital signs were notable for T 98.7, BP 160/58,
+HR 66, RR 23, O2 sat 95% on RA. Therapy was initiated with Leucovorin for
+methotrexate rescue. Administered Folic Acid for folate supplementation.
+Outpatient records noted recent adherence to leucovorin calcium. Prior to
+presentation, the patient had taken Protonix earlier that morning. Home
+Plaquenil was last taken the evening before admission. On review of systems,
+the patient denied chest trauma, hemoptysis, or focal visual changes.
+Patient was admitted to the medical floor for further evaluation and
+management.
+
+Past Medical History:
+1. Seropositive rheumatoid arthritis
+2. Hyperlipidemia
+3. Hypertension
+4. GERD
+5. Osteopenia
+6. Gout
+
+Social History:
+Lives with spouse; retired schoolteacher. Never smoked. Occasional glass of
+wine on weekends. Denies IVDU.
+
+Family History:
+No known family history of sudden cardiac death, clotting disorders, or
+autoimmune disease.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 98.4 BP 154/56 HR 85 RR 20 O2 sat 94% on 2L NC
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.0 BP 135/77 HR 70 RR 17 O2 sat 95% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2140-10-12**] 06:22AM BLOOD WBC-3.2* RBC-3.37 Hgb-10.1* Hct-30.5* MCV-87 MCH-28.1 MCHC-33.6 RDW-14.3 Plt Ct-183
+[**2140-10-12**] 06:31AM BLOOD Glucose-99 UreaN-11 Creat-1.0 Na-140 K-4.2 Cl-98 HCO3-22 AnGap-20
+[**2140-10-15**] 06:15AM BLOOD WBC-4.5 Hgb-10.1 Plt Ct-183 Creat-0.8 K-4.2
+
+IMAGING:
+CXR: No pulmonary nodules or interstitial infiltrate.
+
+MICROBIOLOGY:
+Blood cultures: No growth.
+
+Brief Hospital Course:
+86 yo female admitted to the MEDICINE service with methotrexate toxicity
+with stomatitis and transaminitis.
+
+# Methotrexate Toxicity / Leucovorin Rescue:
+Patient presented with clinical and laboratory evidence of methotrexate
+toxicity with stomatitis and transaminitis. Hemodynamics and volume status
+were monitored serially throughout the admission. Clinical course was
+complicated by transaminitis secondary to methotrexate, prompting discontinuation.
+Therapy was initiated with normal saline for volume resuscitation.
+Combination therapy with Oxycodone HCl and Tylenol for post-operative pain.
+Serum levels and clinical response to corticosteroid were monitored closely.
+Prior to discharge, colchicine was resumed at baseline. Patient remained
+hemodynamically stable on this regimen at the time of discharge.
+
+# Rheumatoid Arthritis Flare:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+Clinical course was complicated by gastritis attributed to prednisone, prompting discontinuation.
+Patient was treated with Acetaminophen for post-operative pain. Prior to
+discharge, folate was resumed at baseline. Home folic acid was continued
+without complication. Home methotrexate was continued without complication.
+Regimen was transitioned to inhalation Albuterol Sulfate and ipratropium.
+Laboratory parameters trended favorably and outpatient monitoring was
+scheduled.
+
+# Gout Prophylaxis:
+Followed closely by the primary medical team with specialist input as
+needed. Regimen included prednisone 40 mg for asthma flare. Patient received
+Colchicine 0.6 mg twice daily. Home corticosteroid was continued without
+complication. After stabilization, acetaminophen was restarted. The patient
+completed corticosteroid and Azithromycin for 5 days. Patient was maintained
+on Eliquis and Metoprolol Tartrate twice daily. Tolerated inpatient
+adjustments well and cleared for home transition.
+
+# GI Prophylaxis:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. Patient received pantoprazole 40 mg IV q12h for gastritis.
+During the hospitalization, Prilosec was temporarily held. Home
+acetaminophen was continued without complication. The patient received
+prednisone and azithromycin for COPD exacerbation. The patient received
+Oxycodone HCl and Acetaminophen for post-operative pain. Symptoms gradually
+improved prior to discharge with outpatient follow-up arranged.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+1. Allopurinol 300 mg Tablet PO DAILY
+2. Folate 1 mg DAILY
+3. Methotrexate 2.5 mg
+4. Hydroxychloroquine 200 mg PO
+5. Corticosteroid Tablet One (1) PO QAM
+6. NSAID 600 mg TID
+
+Discharge Medications:
+1. Statin 80 mg Tablet Sig: One (1) Tablet PO QHS (once a day (at bedtime)).
+Disp:*60 Tablet(s)* Refills:*3*
+2. Colcrys 0.6 mg Tablet Sig: One (1) Tablet PO BID (2 times a day).
+Disp:*20 Tablet(s)* Refills:*0*
+3. Allopurinol 100 mg Tablet Sig: One (1) Tablet PO DAILY (Daily) for 30 days.
+Disp:*20 Tablet(s)* Refills:*0*
+4. Folate 1 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*0*
+5. Pantoprazole 40 mg Tablet, Delayed Release Sig: 40 mg Tablet, Delayed Release PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*3*
+6. Prednisone 40 mg Tablet Sig: Two (2) Tablet PO QAM (every morning) for 7 days.
+Disp:*30 Tablet(s)* Refills:*0*
+7. Acetaminophen 1000 mg Tablet Sig: One (1) Tablet PO Q6H:PRN.
+Disp:*60 Tablet(s)* Refills:*2*
+8. Hydroxychloroquine 200 mg Tablet Sig: Two (2) Tablet PO BID (2 times a day) for rheumatoid arthritis.
+Disp:*90 Tablet(s)* Refills:*1*
+9. Zestril 10 mg Tablet Sig: Two (2) PO DAILY (Daily).
+Disp:*60 Tablet(s)* Refills:*1*
+
+Discharge Disposition:
+Home With Service
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Methotrexate toxicity secondary to inadvertent daily dosing
+
+Secondary Diagnoses:
+Rheumatoid arthritis flare
+Drug-induced hepatotoxicity
+Oral mucositis
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - requires assistance or aid (walker or cane).
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 2105**], you were admitted to [**Hospital1
+18**] for methotrexate toxicity with stomatitis and transaminitis. Your
+condition improved with medical management and you are now ready for
+discharge. Do not resume Normal Saline until cleared by your primary care
+physician. Continue Acetaminophen without interruption. Please seek
+immediate medical attention if you experience worsening shortness of breath,
+chest pain, dizziness, fever, new rash, or unusual bleeding. Bring an
+updated list of all medications to every outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 2313**], MD Phone:[**Telephone/Fax (1) 2392**] Date/Time:[**2140-10-22**] 9:00
+
+
+                             [**First Name8 (NamePattern2) 879**] [**Last Name (NamePattern1) 6466**] MD [**MD Number(2) 4291**]
+
+Completed by:[**2140-10-15**]

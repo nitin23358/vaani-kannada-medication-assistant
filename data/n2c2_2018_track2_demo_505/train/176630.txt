@@ -1,0 +1,189 @@
+Admission Date:  [**2116-2-16**]              Discharge Date:   [**2116-2-25**]
+
+Date of Birth:   [**2055-11-21**]             Sex:   M
+
+Service: MEDICINE
+
+Allergies:
+Erythromycin Base (GI Upset)
+
+Attending:[**First Name3 (LF) 8152**]
+Chief Complaint:
+Tremulousness, diaphoresis, and visual hallucinations
+
+Major Surgical or Invasive Procedure:
+None
+
+History of Present Illness:
+61 yo male with PMH significant for Depression, Alcohol withdrawal seizures,
+and Alcohol use disorder who presented to the [**Hospital1 19**] ED with
+tremulousness, diaphoresis, and visual hallucinations consistent with severe
+alcohol withdrawal syndrome. Symptoms began 2 days prior to admission and
+progressively worsened. In the ED, initial vital signs were notable for T
+100.4, BP 132/70, HR 89, RR 26, O2 sat 97% on 4L NC. Patient received Ativan
+0.5 mg PO for 3 days for acute seizure. Therapy was initiated with
+Vitamin B1 100 mg for alcohol withdrawal. Home omeprazole was last taken the
+evening before admission. Outpatient records noted recent adherence to
+thiamine. On review of systems, the patient denied chest trauma, hemoptysis,
+or focal visual changes. Patient was admitted to the medical floor for
+further evaluation and management.
+
+Past Medical History:
+1. Alcohol use disorder
+2. Depression
+3. Vitamin deficiency
+4. Hypertension
+
+Social History:
+Independent at baseline; lives in single-family home. Remote tobacco
+history, no current EtOH or drug use.
+
+Family History:
+Non-contributory for premature coronary disease or malignancy.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 98.4 BP 98/86 HR 102 RR 21 O2 sat 97% on 2L NC
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.2 BP 120/74 HR 65 RR 18 O2 sat 97% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2116-2-16**] 06:38AM BLOOD WBC-9.9 RBC-4.06 Hgb-12.2 Hct-36.8 MCV-84 MCH-27.7 MCHC-33.8 RDW-15.5 Plt Ct-296
+[**2116-2-16**] 06:37AM BLOOD Glucose-92 UreaN-11 Creat-0.8 Na-137 K-3.8 Cl-99 HCO3-27 AnGap-11
+[**2116-2-25**] 06:15AM BLOOD WBC-7.0 Hgb-12.2 Plt Ct-296 Creat-0.8 K-3.8
+
+IMAGING:
+CT Head: Mild generalized cerebral atrophy; no acute intracranial hemorrhage.
+
+MICROBIOLOGY:
+Blood alcohol level: <10 mg/dL on hospital day 2.
+
+Brief Hospital Course:
+61 yo male admitted to the MEDICINE service with severe alcohol withdrawal
+syndrome.
+
+# Alcohol Withdrawal / CIWA Protocol:
+Patient presented with clinical and laboratory evidence of severe alcohol
+withdrawal syndrome. Hemodynamics and volume status were monitored serially
+throughout the admission. During hospitalization, the patient experienced
+oversedation induced by Lorazepam, prompting discontinuation. Regimen
+included Magnesium Sulfate for hypomagnesemia. Combination therapy with
+Senna and docusate for constipation. Serum levels and clinical response to
+magnesium sulfate were monitored closely. Prior to discharge, Sertraline was
+resumed at baseline. Tolerated inpatient adjustments well and cleared for
+home transition.
+
+# Electrolyte & Vitamin Supplementation:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. Clinical course was complicated by somnolence attributed to
+Lorazepam, prompting discontinuation. Regimen included KCl 40 mEq IV for
+3 days for potassium repletion. The patient tolerated pantoprazole well
+throughout the stay. Serum levels and clinical response to
+Potassium Chloride were monitored closely. Prior to discharge, sertraline
+was resumed at baseline. Serum levels and clinical response to MgSO4 were
+monitored closely. Symptoms gradually improved prior to discharge with
+outpatient follow-up arranged.
+
+# Depression / Relapse Prevention:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. Patient received Folic Acid 1 mg for macrocytic anemia. Therapy
+was initiated with 0.9% Sodium Chloride 1000 mL x1. During the
+hospitalization, K-Dur was temporarily held. The patient received KCl and
+MgSO4 for electrolyte repletion. Patient remained hemodynamically stable on
+this regimen at the time of discharge.
+
+# GI Prophylaxis:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+Administered Multivitamin 1 tablet PO daily. Administered pantoprazole 40 mg
+twice daily for stress ulcer prophylaxis. Serum levels and clinical response
+to magnesium sulfate were monitored closely. Prior to discharge, docusate
+was resumed at baseline. After stabilization, Magnesium Sulfate was
+restarted. Hospital course was complicated by hyperkalemia secondary to
+Lisinopril and Aldactone, both of which were held. Laboratory parameters
+trended favorably and outpatient monitoring was scheduled.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Omeprazole 20 mg Capsule, Delayed Release PO DAILY
+2. Thiamine
+3. Zestril 20 mg oral
+4. Zoloft
+5. MVI 1 tablet PO DAILY
+6. Folic Acid 1 mg PO DAILY
+
+Discharge Medications:
+1. Senokot 8.6 mg Tablet Sig: Two (2) Tablet PO BID (2 times a day).
+Disp:*14 Tablet(s)* Refills:*3*
+2. Vitamin B1 100 mg Tablet Sig: 100 mg Tablet PO DAILY (Daily) for 14 days.
+Disp:*60 Tablet(s)* Refills:*3*
+3. Lisinopril 40 mg tablet Sig: Two (2) tablet PO DAILY (Daily) for 7 days.
+Disp:*90 Tablet(s)* Refills:*0*
+4. Multivitamin 1 tablet Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*3*
+5. Acetylsalicylic Acid 81 mg Tablet, Delayed Release Sig: 1 Tablet, Delayed Release PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*0*
+6. Prilosec 20 mg Capsule, Delayed Release Sig: One (1) PO DAILY (Daily).
+Disp:*20 Capsule(s)* Refills:*3*
+7. Folic Acid 1 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*1*
+8. Gabapentin 600 mg Capsule Sig: One (1) Capsule PO TID (3 times a day).
+Disp:*30 Capsule(s)* Refills:*3*
+9. Metoprolol Succinate 25 mg Tablet Sig: Half (0.5) Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*2*
+10. Docusate Sodium 100 mg Capsule Sig: One (1) Capsule PO DAILY (Daily).
+Disp:*30 Capsule(s)* Refills:*2*
+11. Sertraline 50 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*2*
+
+Discharge Disposition:
+Rehab
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Severe alcohol withdrawal syndrome
+
+Secondary Diagnoses:
+Benzodiazepine-induced oversedation
+Hypomagnesemia
+Gastritis
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Out of Bed with assistance to chair or wheelchair.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 1970**], you were admitted to [**Hospital1
+18**] for severe alcohol withdrawal syndrome. Your condition improved with
+medical management and you are now ready for discharge. Your dose of
+pantoprazole was adjusted during this admission. Please seek immediate
+medical attention if you experience worsening shortness of breath, chest
+pain, dizziness, fever, new rash, or unusual bleeding. Bring an updated list
+of all medications to every outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 2177**], MD Phone:[**Telephone/Fax (1) 1746**] Date/Time:[**2116-2-28**] 16:00
+
+
+                             [**First Name8 (NamePattern2) 408**] [**Last Name (NamePattern1) 3894**] MD [**MD Number(2) 4968**]
+
+Completed by:[**2116-2-25**]

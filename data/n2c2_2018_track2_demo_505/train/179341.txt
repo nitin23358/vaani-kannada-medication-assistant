@@ -1,0 +1,191 @@
+Admission Date:  [**2132-7-14**]              Discharge Date:   [**2132-7-20**]
+
+Date of Birth:   [**2058-8-9**]             Sex:   M
+
+Service: NEPHROLOGY
+
+Allergies:
+No Known Drug Allergies
+
+Attending:[**First Name3 (LF) 5291**]
+Chief Complaint:
+Elevated creatinine and hyperkalemia
+
+Major Surgical or Invasive Procedure:
+Temporary hemodialysis catheter placement
+
+History of Present Illness:
+74 yo male with PMH significant for Type 2 diabetes mellitus, Heart failure,
+and Benign prostatic hyperplasia who presented to the [**Hospital1 75**] ED
+with weakness and peaked t waves on ecg consistent with acute kidney injury
+with severe hyperkalemia. Symptoms began 3 days prior to admission and
+progressively worsened. In the ED, initial vital signs were notable for T
+98.9, BP 164/82, HR 92, RR 22, O2 sat 99% on RA. Regimen included
+Calcium Gluconate for cardiac membrane stabilization. Home regular insulin
+was last taken the evening before admission. Home 0.9% Sodium Chloride was
+last taken the evening before admission. Outpatient records noted recent
+adherence to Insulin Glargine. Home Insulin Glargine was last taken the
+evening before admission. On review of systems, the patient denied chest
+trauma, hemoptysis, or focal visual changes. Patient was admitted to the
+medical floor for further evaluation and management.
+
+Past Medical History:
+1. Benign prostatic hyperplasia
+2. Chronic kidney disease stage IV
+3. Hypertension
+4. Type 2 diabetes mellitus
+
+Social History:
+Lives with daughter who assists with medications. Active 1/2 pack per day
+smoker (30 pack-years). Denies alcohol or recreational drugs.
+
+Family History:
+No known family history of sudden cardiac death, clotting disorders, or
+autoimmune disease.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 101.3 BP 165/72 HR 94 RR 19 O2 sat 97% on 2L NC
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: 2+ pitting edema to mid-shins bilaterally, warm.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.5 BP 114/75 HR 62 RR 17 O2 sat 99% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2132-7-14**] 06:36AM BLOOD WBC-8.7 RBC-3.88 Hgb-11.6* Hct-35.2* MCV-93 MCH-29.1 MCHC-34.1 RDW-15.6 Plt Ct-320
+[**2132-7-14**] 06:32AM BLOOD Glucose-145* UreaN-41* Creat-3.0* Na-134 K-6.3* Cl-101 HCO3-23 AnGap-10
+[**2132-7-20**] 06:15AM BLOOD WBC-6.1 Hgb-11.6 Plt Ct-320 Creat-2.2 K-4.7
+
+IMAGING:
+Renal Ultrasound: Bilateral echogenic kidneys consistent with chronic medical renal disease; no hydronephrosis.
+
+MICROBIOLOGY:
+Urine culture: Negative.
+
+Brief Hospital Course:
+74 yo male admitted to the NEPHROLOGY service with acute kidney injury with
+severe hyperkalemia.
+
+# Severe Hyperkalemia:
+Patient presented with clinical and laboratory evidence of acute kidney
+injury with severe hyperkalemia. Hemodynamics and volume status were
+monitored serially throughout the admission. The patient subsequently
+developed lactic acidosis secondary to Glucophage; offending agent was stopped.
+Patient received furosemide Two (2) intravenously. The patient received
+Lisinopril and carvedilol for heart failure. The patient tolerated
+loop diuretic well throughout the stay. During the hospitalization, Bactrim
+was temporarily held. Prior to discharge, Lisinopril was resumed at
+baseline. Patient remained hemodynamically stable on this regimen at the
+time of discharge.
+
+# Acute on Chronic Kidney Injury:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+The patient subsequently developed hyperkalemia induced by spironolactone, which was promptly discontinued.
+Administered NS 0.9 % IV for 24 hours for volume resuscitation. During the
+hospitalization, hydralazine was temporarily held. Serum levels and clinical
+response to lisinopril were monitored closely. During the hospitalization,
+Insulin Glargine was temporarily held. The patient received Glucophage and
+insulin glargine for type 2 diabetes mellitus. Laboratory parameters trended
+favorably and outpatient monitoring was scheduled.
+
+# Hypertension Management:
+Followed closely by the primary medical team with specialist input as
+needed. Therapy was initiated with Dextrose 50% 1 ampule IV push for
+hyperkalemia protocol. Administered amlodipine 1 daily for angina. During
+the hospitalization, Hydralazine was temporarily held. Concurrent
+administration of lisinopril and Coreg for heart failure. Tolerated
+inpatient adjustments well and cleared for home transition.
+
+# Medication Reconciliation:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. Administered patiromer for hyperkalemia. Administered
+hydralazine 50 mg TID for afterload reduction. Prior to discharge,
+Acetaminophen was resumed at baseline. During hospitalization, the patient
+experienced pulmonary edema induced by NS; offending agent was stopped. Home
+furosemide was continued without complication. Serum levels and clinical
+response to NS were monitored closely. The patient received Glucophage and
+Insulin Glargine for type 2 diabetes mellitus. Symptoms gradually improved
+prior to discharge with outpatient follow-up arranged.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+1. Loop Diuretic 40 mg PO DAILY
+2. Aldactone 50 mg PO DAILY
+3. Norvasc 10 mg PO DAILY
+4. TMP-SMX 160-800 mg Tablet BID
+5. Metformin Tablet Extended Release One (1) oral DAILY
+6. Lisinopril tablet One (1) DAILY
+7. Zyloprim 300 mg PO DAILY
+8. Docusate Sodium 100 mg Capsule
+
+Discharge Medications:
+1. Metoprolol Succinate 25 mg Tablet Extended Release 24 hr Sig: 1 PO DAILY (Daily) for coronary artery disease.
+Disp:*90 Tablet(s)* Refills:*2*
+2. Amlodipine 5 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*1*
+3. Tamsulosin 0.4 mg Capsule, Extended Release Sig: 1 PO QHS (at bedtime) for urinary retention.
+Disp:*60 Capsule(s)* Refills:*0*
+4. Lasix 20 mg Tablet Sig: 2 Tablet PO DAILY (Daily) for diuresis for 5 days.
+Disp:*14 Tablet(s)* Refills:*1*
+5. Insulin Glargine 100 unit/mL Solution Sig: 10 units Subcutaneous QHS (at bedtime).
+Disp:*90 mL* Refills:*3*
+6. Zoloft 50 mg Tablet Sig: 1 PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*0*
+7. Hydralazine 10 mg Tablet Sig: One (1) Tablet PO TID (3 times a day).
+Disp:*60 Tablet(s)* Refills:*2*
+8. Acetaminophen 1000 mg Tablet Sig: Two (2) Tablet PO Q6H:PRN.
+Disp:*20 Tablet(s)* Refills:*1*
+9. Potassium Chloride 20 mEq Tablet Extended Release Sig: One (1) Tablet Extended Release PO DAILY (Daily) for hypokalemia.
+Disp:*30 Tablet(s)* Refills:*2*
+10. Allopurinol 300 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*2*
+
+Discharge Disposition:
+Home
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Acute on chronic kidney injury with severe hyperkalemia
+
+Secondary Diagnoses:
+Drug-induced hyperkalemia
+Hypertension
+Heart failure
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - requires assistance or aid (walker or cane).
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 8668**], you were admitted to [**Hospital1
+18**] for acute kidney injury with severe hyperkalemia. Your condition
+improved with medical management and you are now ready for discharge. Please
+continue taking Dextrose 50% as directed. Please seek immediate medical
+attention if you experience worsening shortness of breath, chest pain,
+dizziness, fever, new rash, or unusual bleeding. Bring an updated list of
+all medications to every outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 4337**], MD Phone:[**Telephone/Fax (1) 4511**] Date/Time:[**2132-7-27**] 15:00
+
+
+                             [**First Name8 (NamePattern2) 276**] [**Last Name (NamePattern1) 2057**] MD [**MD Number(2) 5887**]
+
+Completed by:[**2132-7-20**]

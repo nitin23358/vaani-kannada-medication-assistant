@@ -1,0 +1,195 @@
+Admission Date:  [**2139-10-3**]              Discharge Date:   [**2139-10-8**]
+
+Date of Birth:   [**2077-8-4**]             Sex:   M
+
+Service: MEDICINE
+
+Allergies:
+Penicillins / Sulfa (Sulfonamides)
+
+Attending:[**First Name3 (LF) 1229**]
+Chief Complaint:
+Tremulousness, diaphoresis, and visual hallucinations
+
+Major Surgical or Invasive Procedure:
+None
+
+History of Present Illness:
+62 yo male with PMH significant for Alcohol withdrawal seizures, Alcohol use
+disorder, and Depression who presented to the [**Hospital1 71**] ED with
+withdrawal seizure consistent with severe alcohol withdrawal syndrome.
+Symptoms began 1 days prior to admission and progressively worsened. In the
+ED, initial vital signs were notable for T 100.4, BP 163/67, HR 64, RR 18,
+O2 sat 90% on 4L NC. Patient received Ativan 1 mg PO as needed. Regimen
+included Thiamine for Wernicke prophylaxis. Outpatient records noted recent
+adherence to docusate sodium. Outpatient records noted recent adherence to
+0.9% Sodium Chloride. Outpatient records noted recent adherence to Ativan.
+On review of systems, the patient denied chest trauma, hemoptysis, or focal
+visual changes. Patient was admitted to the medical floor for further
+evaluation and management.
+
+Past Medical History:
+1. Vitamin deficiency
+2. Depression
+3. Alcohol withdrawal seizures
+4. Hypertension
+5. Gastritis
+
+Social History:
+Lives alone in an apartment, independent with ADLs. Former smoker (25
+pack-years, quit 8 years ago). Denies alcohol or illicit drug use.
+
+Family History:
+Non-contributory for premature coronary disease or malignancy.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 101.3 BP 104/67 HR 114 RR 16 O2 sat 96% on RA
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.3 BP 120/81 HR 63 RR 15 O2 sat 96% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2139-10-3**] 06:51AM BLOOD WBC-8.5 RBC-4.56 Hgb-13.7 Hct-41.3 MCV-89 MCH-28.3 MCHC-32.8 RDW-13.5 Plt Ct-355
+[**2139-10-3**] 06:22AM BLOOD Glucose-92 UreaN-10 Creat-1.0 Na-140 K-3.5 Cl-105 HCO3-19 AnGap-16
+[**2139-10-8**] 06:15AM BLOOD WBC-5.9 Hgb-13.7 Plt Ct-355 Creat-0.8 K-3.7
+
+IMAGING:
+CT Head: Mild generalized cerebral atrophy; no acute intracranial hemorrhage.
+
+MICROBIOLOGY:
+Blood alcohol level: <10 mg/dL on hospital day 2.
+
+Brief Hospital Course:
+62 yo male admitted to the MEDICINE service with severe alcohol withdrawal
+syndrome.
+
+# Alcohol Withdrawal / CIWA Protocol:
+Patient presented with clinical and laboratory evidence of severe alcohol
+withdrawal syndrome. Hemodynamics and volume status were monitored serially
+throughout the admission. The patient subsequently developed somnolence
+attributed to Lorazepam; offending agent was stopped. Patient was treated
+with magnesium sulfate 2 g IV. Empiric therapy with Amlodipine and
+lisinopril for hypertension. Serum levels and clinical response to docusate
+were monitored closely. Combination therapy with Potassium Chloride and
+Magnesium Sulfate for electrolyte repletion. Administered 40 mg doses of
+Prilosec or Protonix. Tolerated inpatient adjustments well and cleared for
+home transition.
+
+# Electrolyte & Vitamin Supplementation:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. Clinical course was complicated by flushing attributed to
+Magnesium Sulfate; offending agent was stopped. Patient received
+Potassium Chloride 40 mEq IV for 30 days for hypokalemia. Home Pantoprazole
+was continued without complication. The patient received Vitamin B1 and
+folate for nutritional deficiency. Symptoms gradually improved prior to
+discharge with outpatient follow-up arranged.
+
+# Depression / Relapse Prevention:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. Clinical course was complicated by oversedation secondary to
+Ativan; offending agent was stopped. Administered Folic Acid 1 mg daily for
+folate supplementation. Clinical course was complicated by
+injection site discomfort attributed to Thiamine, which was promptly discontinued.
+Patient remained hemodynamically stable on this regimen at the time of
+discharge.
+
+# GI Prophylaxis:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+During hospitalization, the patient experienced hyponatremia induced by
+sertraline, prompting discontinuation. Patient received multivitamin for
+nutritional supplementation. During the hospitalization, Lisinopril was
+temporarily held. The patient tolerated Prilosec well throughout the stay.
+After stabilization, folate was restarted. The patient received amlodipine
+and Lisinopril for hypertension. Laboratory parameters trended favorably and
+outpatient monitoring was scheduled.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Multivitamin 1 tablet PO DAILY
+2. Thiamine 100 mg
+3. Protonix
+4. Polyethylene Glycol 3350 17 g DAILY
+5. Folic Acid 1 mg Tablet DAILY
+6. Omeprazole 20 mg Capsule, Delayed Release PO BID
+7. Lisinopril 20 mg oral DAILY
+8. Sertraline Tablet 1 PO DAILY
+
+Discharge Medications:
+1. MVI 1 tablet Tablet Sig: One (1) Tablet PO DAILY (Daily) for vitamin deficiency.
+Disp:*20 Tablet(s)* Refills:*3*
+2. Lisinopril 5 mg Tablet Sig: Half (0.5) Tablet PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*2*
+3. Acetaminophen 325 mg Tablet Sig: 650 mg Tablet PO Q6H:PRN.
+Disp:*20 Tablet(s)* Refills:*2*
+4. Lipitor 10 mg Tablet Sig: 1 Tablet PO DAILY (Daily) for NSTEMI.
+Disp:*14 Tablet(s)* Refills:*1*
+5. Docusate Sodium 100 mg Capsule Sig: 1 Capsule PO DAILY (Daily).
+Disp:*30 Capsule(s)* Refills:*0*
+6. Folate 1 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*1*
+7. Thiamine 100 mg Tablet Sig: 100 mg Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*0*
+8. Neurontin 600 mg Tablet Sig: 1 Tablet PO QHS for diabetic neuropathy.
+Disp:*90 Tablet(s)* Refills:*1*
+9. Senna 8.6 mg Tablet Sig: One (1) PO BID (2 times a day) for bowel regimen for 14 days.
+Disp:*90 Tablet(s)* Refills:*2*
+10. Omeprazole 20 mg Capsule, Delayed Release Sig: 1 PO BID (2 times a day) for 14 days.
+Disp:*20 Capsule(s)* Refills:*3*
+11. Sertraline 100 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*3*
+12. Synthroid 125 mcg Tablet Sig: 1 Tablet PO DAILY (Daily) for thyroid hormone replacement.
+Disp:*20 Tablet(s)* Refills:*2*
+
+Discharge Disposition:
+Home
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Severe alcohol withdrawal syndrome
+
+Secondary Diagnoses:
+Benzodiazepine-induced oversedation
+Hypomagnesemia
+Gastritis
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - requires assistance or aid (walker or cane).
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 4140**], you were admitted to [**Hospital1
+18**] for severe alcohol withdrawal syndrome. Your condition improved with
+medical management and you are now ready for discharge. Continue
+normal saline without interruption. Continue NS without interruption. Do not
+resume KCl until cleared by your primary care physician. Please seek
+immediate medical attention if you experience worsening shortness of breath,
+chest pain, dizziness, fever, new rash, or unusual bleeding. Bring an
+updated list of all medications to every outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 3956**], MD Phone:[**Telephone/Fax (1) 1363**] Date/Time:[**2139-10-15**] 13:00
+
+
+                             [**First Name8 (NamePattern2) 429**] [**Last Name (NamePattern1) 3697**] MD [**MD Number(2) 8989**]
+
+Completed by:[**2139-10-8**]

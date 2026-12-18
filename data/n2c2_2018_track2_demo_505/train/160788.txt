@@ -1,0 +1,188 @@
+Admission Date:  [**2174-2-5**]              Discharge Date:   [**2174-2-14**]
+
+Date of Birth:   [**2123-10-15**]             Sex:   M
+
+Service: MEDICINE
+
+Allergies:
+Sulfa (Sulfonamides) (Rash)
+
+Attending:[**First Name3 (LF) 2040**]
+Chief Complaint:
+Acute pleuritic chest pain and dyspnea
+
+Major Surgical or Invasive Procedure:
+CT pulmonary angiography
+
+History of Present Illness:
+51 yo male with PMH significant for Deep vein thrombosis, Obesity, and
+Varicose veins who presented to the [**Hospital1 30**] ED with left calf
+swelling and shortness of breath consistent with acute bilateral pulmonary
+embolism. Symptoms began 1 days prior to admission and progressively
+worsened. In the ED, initial vital signs were notable for T 99.7, BP 164/55,
+HR 105, RR 23, O2 sat 92% on 2L NC. Admission was complicated by
+rectal bleeding attributed to Xarelto; offending agent was stopped. Regimen
+included UFH for anticoagulation. Home LMWH was last taken the evening
+before admission. On review of systems, the patient denied chest trauma,
+hemoptysis, or focal visual changes. Patient was admitted to the medical
+floor for further evaluation and management.
+
+Past Medical History:
+1. Recent long-haul travel
+2. Varicose veins
+3. Hyperlipidemia
+4. Deep vein thrombosis
+5. Obesity
+
+Social History:
+Lives with daughter who assists with medications. Active 1/2 pack per day
+smoker (30 pack-years). Denies alcohol or recreational drugs.
+
+Family History:
+No known family history of sudden cardiac death, clotting disorders, or
+autoimmune disease.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 101.4 BP 126/70 HR 84 RR 23 O2 sat 98% on 2L NC
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Bibasilar crackles halfway up, mild expiratory wheezes.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.1 BP 129/70 HR 72 RR 14 O2 sat 97% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2174-2-5**] 06:23AM BLOOD WBC-12.1* RBC-4.10 Hgb-12.3 Hct-37.1 MCV-91 MCH-29.4 MCHC-33.8 RDW-15.5 Plt Ct-254
+[**2174-2-5**] 06:52AM BLOOD Glucose-123 UreaN-15 Creat-0.9 Na-140 K-4.4 Cl-105 HCO3-23 AnGap-12
+[**2174-2-14**] 06:15AM BLOOD WBC-8.5 Hgb-12.3 Plt Ct-254 Creat-0.8 K-4.4
+
+IMAGING:
+CTA Chest: Bilateral segmental pulmonary emboli without right ventricular strain.
+LE Duplex: Occlusive DVT in left popliteal vein.
+
+MICROBIOLOGY:
+No cultures ordered.
+
+Brief Hospital Course:
+51 yo male admitted to the MEDICINE service with acute bilateral pulmonary
+embolism.
+
+# Acute Pulmonary Embolism / DVT:
+Patient presented with clinical and laboratory evidence of acute bilateral
+pulmonary embolism. Hemodynamics and volume status were monitored serially
+throughout the admission. Patient was treated with acetaminophen 325 mg TID
+for pain. Empiric therapy with aspirin and clopidogrel for
+coronary artery disease. Prior to discharge, enoxaparin was resumed at
+baseline. The patient tolerated ACE inhibitor well throughout the stay. The
+patient tolerated Enoxaparin well throughout the stay. Administered
+acetaminophen 650 mg. Combination therapy with acetylsalicylic acid and
+Brilinta for acute coronary syndrome. Tolerated inpatient adjustments well
+and cleared for home transition.
+
+# Anticoagulation Therapy:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. During hospitalization, the patient experienced
+thrombocytopenia secondary to UFH, which was promptly discontinued. Patient
+received normal saline 1000 mL IV x1. Home Tylenol was continued without
+complication. During the hospitalization, Rivaroxaban was temporarily held.
+The patient received Senna and Colace for constipation. The patient received
+aspirin and Ticagrelor for acute coronary syndrome. Symptoms gradually
+improved prior to discharge with outpatient follow-up arranged.
+
+# Bleeding Monitoring:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. Therapy was initiated with Apixaban 2.5 mg orally for
+pulmonary embolism. Patient received Heparin Sodium 1000 unit/mL
+intravenously for 5 days for pulmonary embolism. After stabilization,
+Zestril was restarted. After stabilization, 0.9% Sodium Chloride was
+restarted. Patient remained hemodynamically stable on this regimen at the
+time of discharge.
+
+# Hypertension:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+Administered rivaroxaban 15 mg daily for pulmonary embolism. During the
+hospitalization, Rivaroxaban was temporarily held. During the
+hospitalization, Lovenox was temporarily held. After stabilization, LMWH was
+restarted. Laboratory parameters trended favorably and outpatient monitoring
+was scheduled.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+1. Levothyroxine 25 mcg PO QAM
+2. Aspirin 81 mg DAILY
+3. Statin 80 mg DAILY
+4. MVI 1 tablet PO DAILY
+5. Loop Diuretic 80 mg
+6. Lisinopril 5 mg PO
+7. Omeprazole Capsule, Delayed Release One (1) PO DAILY
+
+Discharge Medications:
+1. Norvasc 5 mg Tablet Sig: One (1) Tablet PO DAILY (Daily) for blood pressure control.
+Disp:*20 Tablet(s)* Refills:*3*
+2. Apixaban 2.5 mg Tablet Sig: 1 Tablet PO BID (2 times a day).
+Disp:*20 Tablet(s)* Refills:*0*
+3. MVI 1 tablet Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*2*
+4. Acetaminophen 1000 mg Tablet Sig: 650 mg Tablet PO Q6H:PRN.
+Disp:*14 Tablet(s)* Refills:*3*
+5. Lisinopril 5 mg tablet Sig: Half (0.5) tablet PO DAILY (Daily).
+Disp:*60 Tablet(s)* Refills:*3*
+6. Atorvastatin 40 mg Tablet Sig: One (1) Tablet PO QHS (once a day (at bedtime)).
+Disp:*20 Tablet(s)* Refills:*0*
+7. Prilosec 40 mg Capsule, Delayed Release Sig: One (1) PO BID (2 times a day).
+Disp:*60 Capsule(s)* Refills:*1*
+8. Rivaroxaban 20 mg Tablet Sig: One (1) Tablet PO BID (2 times a day) for pulmonary embolism.
+Disp:*60 Tablet(s)* Refills:*1*
+9. Colace 100 mg Capsule Sig: 1 Capsule PO BID (2 times a day).
+Disp:*60 Capsule(s)* Refills:*0*
+10. Aspirin 81 mg Tablet, Delayed Release Sig: 1 Tablet, Delayed Release PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*0*
+
+Discharge Disposition:
+Rehab
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Acute bilateral pulmonary embolism
+
+Secondary Diagnoses:
+Left lower extremity DVT
+Anticoagulant-related epistaxis
+Hypertension
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 6932**], you were admitted to [**Hospital1
+18**] for acute bilateral pulmonary embolism. Your condition improved with
+medical management and you are now ready for discharge. Do not resume
+Zestril until cleared by your primary care physician. Please seek immediate
+medical attention if you experience worsening shortness of breath, chest
+pain, dizziness, fever, new rash, or unusual bleeding. Bring an updated list
+of all medications to every outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 1878**], MD Phone:[**Telephone/Fax (1) 4249**] Date/Time:[**2174-2-21**] 14:00
+
+
+                             [**First Name8 (NamePattern2) 279**] [**Last Name (NamePattern1) 3256**] MD [**MD Number(2) 9189**]
+
+Completed by:[**2174-2-14**]

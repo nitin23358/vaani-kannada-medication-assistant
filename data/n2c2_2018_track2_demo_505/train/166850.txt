@@ -1,0 +1,196 @@
+Admission Date:  [**2152-10-19**]              Discharge Date:   [**2152-10-27**]
+
+Date of Birth:   [**2089-4-17**]             Sex:   M
+
+Service: RHEUMATOLOGY
+
+Allergies:
+Penicillins / Sulfa (Sulfonamides)
+
+Attending:[**First Name3 (LF) 9561**]
+Chief Complaint:
+Painful mouth ulcers and pancytopenia
+
+Major Surgical or Invasive Procedure:
+Left knee arthrocentesis
+
+History of Present Illness:
+63 yo male with PMH significant for GERD, Gout, and Seropositive rheumatoid
+arthritis who presented to the [**Hospital1 90**] ED with oral mucositis and
+elevated liver enzymes consistent with methotrexate toxicity with stomatitis
+and transaminitis. Symptoms began 1 days prior to admission and
+progressively worsened. In the ED, initial vital signs were notable for T
+100.5, BP 125/89, HR 63, RR 20, O2 sat 94% on 4L NC. Patient was treated
+with folinic acid 15 mg IV every 6 hours for methotrexate rescue. Patient
+was treated with folic acid 1 mg daily for macrocytic anemia. On review of
+systems, the patient denied chest trauma, hemoptysis, or focal visual
+changes. Patient was admitted to the medical floor for further evaluation
+and management.
+
+Past Medical History:
+1. Gout
+2. Hyperlipidemia
+3. GERD
+4. Osteopenia
+5. Hypertension
+
+Social History:
+Lives alone in an apartment, independent with ADLs. Former smoker (25
+pack-years, quit 8 years ago). Denies alcohol or illicit drug use.
+
+Family History:
+Mother with breast cancer; brother with hypertension and hyperlipidemia.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 98.8 BP 157/89 HR 119 RR 16 O2 sat 99% on 2L NC
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.2 BP 135/67 HR 82 RR 14 O2 sat 99% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2152-10-19**] 06:35AM BLOOD WBC-3.0* RBC-3.65 Hgb-11.0* Hct-33.1* MCV-87 MCH-29.5 MCHC-32.4 RDW-13.3 Plt Ct-325
+[**2152-10-19**] 06:38AM BLOOD Glucose-141* UreaN-11 Creat-0.9 Na-134 K-4.1 Cl-105 HCO3-21 AnGap-8
+[**2152-10-27**] 06:15AM BLOOD WBC-4.5 Hgb-11.0 Plt Ct-325 Creat-0.8 K-4.1
+
+IMAGING:
+CXR: No pulmonary nodules or interstitial infiltrate.
+
+MICROBIOLOGY:
+Blood cultures: No growth.
+
+Brief Hospital Course:
+63 yo male admitted to the RHEUMATOLOGY service with methotrexate toxicity
+with stomatitis and transaminitis.
+
+# Methotrexate Toxicity / Leucovorin Rescue:
+Patient presented with clinical and laboratory evidence of methotrexate
+toxicity with stomatitis and transaminitis. Hemodynamics and volume status
+were monitored serially throughout the admission. The patient subsequently
+developed ulcerative stomatitis secondary to Methotrexate, which was promptly discontinued.
+Patient received Normal Saline 0.9 % for 24 hours for acute kidney injury.
+Regimen included folate 1 mg PO daily for methotrexate toxicity prophylaxis.
+The patient received prednisone and Zithromax for COPD exacerbation. Therapy
+was initiated with Colcrys 1. Regimen included methotrexate 20 mg. Regimen
+was transitioned to subcutaneously UFH and Lovenox. Patient remained
+hemodynamically stable on this regimen at the time of discharge.
+
+# Rheumatoid Arthritis Flare:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+During hospitalization, the patient experienced transaminitis attributed to
+methotrexate, which was promptly discontinued. Therapy was initiated with
+Acetaminophen for fever. Prior to discharge, omeprazole was resumed at
+baseline. Administered Tylenol 325 mg. After stabilization, Plaquenil was
+restarted. During the hospitalization, Methotrexate was temporarily held.
+Patient received Pantoprazole One (1). Laboratory parameters trended
+favorably and outpatient monitoring was scheduled.
+
+# Gout Prophylaxis:
+Followed closely by the primary medical team with specialist input as
+needed. Administered Prednisone for asthma flare. Regimen included
+Colchicine 0.6 mg for 7 days for pericarditis. Administered Zyloprim 100 mg.
+Serum levels and clinical response to pantoprazole were monitored closely.
+After stabilization, Pantoprazole was restarted. Prior to discharge,
+acetaminophen was resumed at baseline. Regimen was transitioned to IV
+Vancomycin and cefepime. Tolerated inpatient adjustments well and cleared
+for home transition.
+
+# GI Prophylaxis:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. Patient was treated with Pantoprazole 40 mg PO q12h for
+gastritis. Therapy was initiated with folinic acid 25 mg IV every 6 hours
+for antifolate toxicity. The patient subsequently developed diarrhea
+secondary to omeprazole; offending agent was stopped. The patient tolerated
+Pantoprazole well throughout the stay. Symptoms gradually improved prior to
+discharge with outpatient follow-up arranged.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Methotrexate 2.5 mg Tablet PO WEEKLY
+2. Ibuprofen 400 mg PO Q6H:PRN
+3. Prednisone 50 mg QAM
+4. Allopurinol 100 mg DAILY
+5. Pantoprazole 40 mg Tablet, Delayed Release PO Q12H
+6. Omeprazole 40 mg One (1) BID
+7. Hydroxychloroquine 200 mg Tablet One (1) PO BID
+8. Folic Acid 1 mg Tablet PO DAILY
+
+Discharge Medications:
+1. Prednisone 10 mg Tablet Sig: 40 mg Tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*0*
+2. Folic Acid 1 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*2*
+3. Colcrys 0.6 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*2*
+4. Hydroxychloroquine 200 mg Tablet Sig: Two (2) Tablet PO DAILY (Daily) for 30 days.
+Disp:*60 Tablet(s)* Refills:*3*
+5. Senokot 8.6 mg Tablet Sig: One (1) PO QHS (at bedtime) as needed for 7 days.
+Disp:*20 Tablet(s)* Refills:*2*
+6. Neurontin 300 mg Capsule Sig: One (1) Capsule PO QHS.
+Disp:*90 Capsule(s)* Refills:*1*
+7. Lasix 40 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*1*
+8. Allopurinol 100 mg Tablet Sig: 1 Tablet PO DAILY (Daily) for gout.
+Disp:*30 Tablet(s)* Refills:*3*
+9. Zestril 10 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*60 Tablet(s)* Refills:*0*
+10. Acetaminophen 650 mg Tablet Sig: One (1) Tablet PO Q6H:PRN.
+Disp:*90 Tablet(s)* Refills:*2*
+11. Pantoprazole 40 mg Tablet, Delayed Release Sig: 40 mg Tablet, Delayed Release PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*0*
+
+Discharge Disposition:
+Extended Care
+Facility:[**Hospital6 184**]
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Methotrexate toxicity secondary to inadvertent daily dosing
+
+Secondary Diagnoses:
+Rheumatoid arthritis flare
+Drug-induced hepatotoxicity
+Oral mucositis
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Out of Bed with assistance to chair or wheelchair.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 4785**], you were admitted to [**Hospital1
+18**] for methotrexate toxicity with stomatitis and transaminitis. Your
+condition improved with medical management and you are now ready for
+discharge. Your dose of Methotrexate was adjusted during this admission. Do
+not resume prednisone until cleared by your primary care physician. Do not
+resume pantoprazole until cleared by your primary care physician. Continue
+Folic Acid without interruption. Please seek immediate medical attention if
+you experience worsening shortness of breath, chest pain, dizziness, fever,
+new rash, or unusual bleeding. Bring an updated list of all medications to
+every outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 2211**], MD Phone:[**Telephone/Fax (1) 8326**] Date/Time:[**2152-10-28**] 15:00
+
+
+                             [**First Name8 (NamePattern2) 987**] [**Last Name (NamePattern1) 9142**] MD [**MD Number(2) 6951**]
+
+Completed by:[**2152-10-27**]

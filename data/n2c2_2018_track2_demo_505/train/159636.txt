@@ -1,0 +1,193 @@
+Admission Date:  [**2161-9-17**]              Discharge Date:   [**2161-9-28**]
+
+Date of Birth:   [**2090-6-8**]             Sex:   F
+
+Service: MEDICINE
+
+Allergies:
+Latex
+
+Attending:[**First Name3 (LF) 1580**]
+Chief Complaint:
+Painful mouth ulcers and pancytopenia
+
+Major Surgical or Invasive Procedure:
+Left knee arthrocentesis
+
+History of Present Illness:
+71 yo female with PMH significant for Hypertension, Osteopenia, and Gout who
+presented to the [**Hospital1 21**] ED with painful mouth ulcers and
+pancytopenia consistent with methotrexate toxicity with stomatitis and
+transaminitis. Symptoms began 4 days prior to admission and progressively
+worsened. In the ED, initial vital signs were notable for T 99.1, BP 158/72,
+HR 91, RR 25, O2 sat 94% on 4L NC. On presentation, the patient was noted to
+have pancytopenia secondary to Methotrexate; offending agent was stopped.
+Patient was treated with folinic acid 25 mg IV every 6 hours for
+methotrexate rescue. Patient was treated with folic acid 1 mg. Prior to
+presentation, the patient had taken methotrexate earlier that morning. Prior
+to presentation, the patient had taken prednisone earlier that morning.
+Prior to arrival, the patient developed allergic rash induced by leucovorin; offending agent was stopped.
+Home Methotrexate was last taken the evening before admission. On review of
+systems, the patient denied chest trauma, hemoptysis, or focal visual
+changes. Patient was admitted to the medical floor for further evaluation
+and management.
+
+Past Medical History:
+1. Seropositive rheumatoid arthritis
+2. Hyperlipidemia
+3. GERD
+4. Osteopenia
+
+Social History:
+Lives alone in an apartment, independent with ADLs. Former smoker (25
+pack-years, quit 8 years ago). Denies alcohol or illicit drug use.
+
+Family History:
+Family history significant for stroke in father at age 72 and atrial
+fibrillation in sister.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 100.1 BP 136/86 HR 60 RR 22 O2 sat 94% on RA
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.7 BP 124/74 HR 62 RR 16 O2 sat 98% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2161-9-17**] 06:54AM BLOOD WBC-3.6* RBC-3.61 Hgb-10.8* Hct-32.7* MCV-89 MCH-28.8 MCHC-33.9 RDW-13.5 Plt Ct-276
+[**2161-9-17**] 06:11AM BLOOD Glucose-120 UreaN-11 Creat-1.1 Na-133 K-4.1 Cl-98 HCO3-24 AnGap-11
+[**2161-9-28**] 06:15AM BLOOD WBC-4.5 Hgb-10.8 Plt Ct-276 Creat-0.8 K-4.1
+
+IMAGING:
+CXR: No pulmonary nodules or interstitial infiltrate.
+
+MICROBIOLOGY:
+Blood cultures: No growth.
+
+Brief Hospital Course:
+71 yo female admitted to the MEDICINE service with methotrexate toxicity
+with stomatitis and transaminitis.
+
+# Methotrexate Toxicity / Leucovorin Rescue:
+Patient presented with clinical and laboratory evidence of methotrexate
+toxicity with stomatitis and transaminitis. Hemodynamics and volume status
+were monitored serially throughout the admission. Patient was treated with
+NS 0.9 % IV at 100 mL/hr for sepsis. Combination therapy with Thiamine and
+folate for nutritional deficiency. Clinical course was complicated by
+elevated transaminases induced by acetaminophen, prompting discontinuation.
+Prior to discharge, Hydroxychloroquine was resumed at baseline. Serum levels
+and clinical response to Acetaminophen were monitored closely. During the
+hospitalization, Acetaminophen was temporarily held. Patient remained
+hemodynamically stable on this regimen at the time of discharge.
+
+# Rheumatoid Arthritis Flare:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+Patient was treated with Acetaminophen 650 mg PO for 7 days for
+post-operative pain. Prior to discharge, pantoprazole was resumed at
+baseline. Laboratory parameters trended favorably and outpatient monitoring
+was scheduled.
+
+# Gout Prophylaxis:
+Followed closely by the primary medical team with specialist input as
+needed. Regimen included prednisone 50 mg orally daily. Patient received
+Colchicine for acute gout. Serum levels and clinical response to
+Acetaminophen were monitored closely. Tolerated inpatient adjustments well
+and cleared for home transition.
+
+# GI Prophylaxis:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. Patient was treated with pantoprazole 40 mg IV daily for
+GERD. Regimen included normal saline 1000 mL. Serum levels and clinical
+response to Colchicine were monitored closely. Symptoms gradually improved
+prior to discharge with outpatient follow-up arranged.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+1. Allopurinol 100 mg DAILY
+2. Methotrexate 2.5 mg Tablet PO WEEKLY
+3. Corticosteroid 50 mg oral DAILY
+4. KCl 10 mEq ONCE
+5. Plaquenil 200 mg PO DAILY
+6. Ibuprofen 400 mg PO TID
+7. Folate 1 mg PO DAILY
+8. Prilosec 40 mg PO
+
+Discharge Medications:
+1. Toprol XL 100 mg Tablet Sig: Half (0.5) Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*2*
+2. Plaquenil 200 mg Tablet Sig: Two (2) Tablet PO BID (2 times a day).
+Disp:*20 Tablet(s)* Refills:*1*
+3. Allopurinol 300 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*0*
+4. Protonix 40 mg Tablet, Delayed Release Sig: One (1) Tablet, Delayed Release PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*0*
+5. Colchicine 0.6 mg Tablet Sig: 1 Tablet PO DAILY (Daily) for 3 days.
+Disp:*14 Tablet(s)* Refills:*3*
+6. MVI 1 tablet Tablet Sig: One (1) Tablet PO DAILY (Daily) for vitamin deficiency.
+Disp:*30 Tablet(s)* Refills:*1*
+7. Folic Acid 1 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*1*
+8. Corticosteroid 10 mg Tablet Sig: Two (2) Tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*3*
+9. Acetaminophen 500 mg Tablet Sig: One (1) Tablet PO Q6H:PRN.
+Disp:*14 Tablet(s)* Refills:*0*
+10. ACE inhibitor 10 mg Tablet Sig: Two (2) Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*3*
+11. Docusate Sodium 100 mg Capsule Sig: One (1) Capsule PO DAILY (Daily).
+Disp:*90 Capsule(s)* Refills:*3*
+12. KCl 20 mEq Tablet Extended Release Sig: Two (2) Tablet Extended Release PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*1*
+
+Discharge Disposition:
+Home With Service
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Methotrexate toxicity secondary to inadvertent daily dosing
+
+Secondary Diagnoses:
+Rheumatoid arthritis flare
+Drug-induced hepatotoxicity
+Oral mucositis
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 4290**], you were admitted to [**Hospital1
+18**] for methotrexate toxicity with stomatitis and transaminitis. Your
+condition improved with medical management and you are now ready for
+discharge. Do not resume Pantoprazole until cleared by your primary care
+physician. Do not resume corticosteroid until cleared by your primary care
+physician. Your dose of Folic Acid was adjusted during this admission. Take
+Plaquenil 200 mg. Please seek immediate medical attention if you experience
+worsening shortness of breath, chest pain, dizziness, fever, new rash, or
+unusual bleeding. Bring an updated list of all medications to every
+outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 4458**], MD Phone:[**Telephone/Fax (1) 4970**] Date/Time:[**2161-9-28**] 10:00
+
+
+                             [**First Name8 (NamePattern2) 628**] [**Last Name (NamePattern1) 5541**] MD [**MD Number(2) 5996**]
+
+Completed by:[**2161-9-28**]

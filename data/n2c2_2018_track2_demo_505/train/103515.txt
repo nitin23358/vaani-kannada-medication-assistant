@@ -1,0 +1,179 @@
+Admission Date:  [**2132-11-15**]              Discharge Date:   [**2132-11-23**]
+
+Date of Birth:   [**2099-11-15**]             Sex:   F
+
+Service: HEPATOLOGY
+
+Allergies:
+Sulfa (Sulfonamides) (Rash)
+
+Attending:[**First Name3 (LF) 4200**]
+Chief Complaint:
+Altered mental status in setting of cirrhosis
+
+Major Surgical or Invasive Procedure:
+Large-volume diagnostic and therapeutic paracentesis
+
+History of Present Illness:
+33 yo female with PMH significant for Portal hypertension, Alcoholic
+cirrhosis, and Esophageal varices who presented to the [**Hospital1 42**] ED
+with confusion, asterixis, and abdominal distension consistent with
+decompensated cirrhosis with hepatic encephalopathy. Symptoms began 5 days
+prior to admission and progressively worsened. In the ED, initial vital
+signs were notable for T 101.6, BP 175/68, HR 73, RR 16, O2 sat 92% on 2L
+NC. Administered lactulose 20 g/30 mL TID for hyperammonemia. Patient
+received Xifaxan 1 for hepatic encephalopathy. Home Furosemide was last
+taken the evening before admission. Home Spironolactone was last taken the
+evening before admission. Prior to presentation, the patient had taken
+Xifaxan earlier that morning. On review of systems, the patient denied chest
+trauma, hemoptysis, or focal visual changes. Patient was admitted to the
+medical floor for further evaluation and management.
+
+Past Medical History:
+1. Hyponatremia
+2. Alcoholic cirrhosis
+3. Ascites
+4. Portal hypertension
+5. Esophageal varices
+6. Chronic hepatitis C
+
+Social History:
+Lives with partner. Reports daily alcohol intake (4-6 drinks/day); smokes 1
+ppd x 20 years. Denies IV drug use.
+
+Family History:
+Family history significant for stroke in father at age 72 and atrial
+fibrillation in sister.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 98.0 BP 172/70 HR 63 RR 24 O2 sat 98% on 2L NC
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Distended with shifting dullness, mildly tender in RUQ, normoactive bowel sounds.
+Ext: 2+ pitting edema to mid-shins bilaterally, warm.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.3 BP 113/79 HR 80 RR 14 O2 sat 97% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2132-11-15**] 06:42AM BLOOD WBC-7.2 RBC-3.82 Hgb-11.5* Hct-34.6* MCV-91 MCH-28.6 MCHC-32.5 RDW-14.2 Plt Ct-236
+[**2132-11-15**] 06:28AM BLOOD Glucose-118 UreaN-15 Creat-1.2* Na-141 K-5.0 Cl-103 HCO3-26 AnGap-12
+[**2132-11-23**] 06:15AM BLOOD WBC-5.1 Hgb-11.5 Plt Ct-236 Creat-0.9 K-4.7
+
+IMAGING:
+RUQ Ultrasound: Cirrhotic liver morphology, moderate-to-large ascites, patent portal vein.
+
+MICROBIOLOGY:
+Ascitic fluid cell count: 95 PMNs/mm3 (negative for SBP); fluid culture negative.
+
+Brief Hospital Course:
+33 yo female admitted to the HEPATOLOGY service with decompensated cirrhosis
+with hepatic encephalopathy.
+
+# Hepatic Encephalopathy:
+Patient presented with clinical and laboratory evidence of decompensated
+cirrhosis with hepatic encephalopathy. Hemodynamics and volume status were
+monitored serially throughout the admission. Regimen included Spironolactone
+1 orally daily for cirrhotic edema. Concurrent administration of lactulose
+and Rifaximin for hepatic encephalopathy. Therapy was initiated with
+ceftriaxone 1 g. Tolerated inpatient adjustments well and cleared for home
+transition.
+
+# Ascites / Diuretic Management:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. Patient was treated with furosemide 80 mg PO for 2 days for
+volume overload. Serum levels and clinical response to Folic Acid were
+monitored closely. Symptoms gradually improved prior to discharge with
+outpatient follow-up arranged.
+
+# Variceal Prophylaxis:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. Patient received Rocephin 1 g intravenously for 5 days for
+pyelonephritis. Therapy was initiated with Ceftriaxone 2 g. Patient remained
+hemodynamically stable on this regimen at the time of discharge.
+
+# Nutrition & Thiamine:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+Patient was treated with propranolol 10 mg IV for 14 days. During the
+hospitalization, Folic Acid was temporarily held. Prior to discharge,
+Rocephin was resumed at baseline. The patient received thiamine and
+folic acid for nutritional deficiency. Laboratory parameters trended
+favorably and outpatient monitoring was scheduled.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+1. Omeprazole 20 mg PO BID
+2. Spironolactone 100 mg oral DAILY
+3. Rifaximin 550 mg PO BID
+4. Vitamin B1 100 mg PO DAILY
+5. Lasix 80 mg
+6. Lactulose 20 g/30 mL Solution Q6H
+
+Discharge Medications:
+1. Lasix 20 mg Tablet Sig: 2 Tablet PO DAILY (Daily).
+Disp:*60 Tablet(s)* Refills:*3*
+2. Atorvastatin 20 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*1*
+3. Rifaximin 550 mg Tablet Sig: 1 Tablet PO BID (2 times a day).
+Disp:*30 Tablet(s)* Refills:*3*
+4. Multivitamin 1 tablet Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*3*
+5. Lactulose 10 g/15 mL Syrup Sig: 30 mL PO Q6H (every 6 hours).
+Disp:*60 mL* Refills:*3*
+6. Folic Acid 1 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*3*
+7. Vitamin B1 100 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*60 Tablet(s)* Refills:*0*
+8. Aldactone 50 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*0*
+9. Inderal 20 mg Tablet Sig: 20 mg Tablet IV BID (2 times a day).
+Disp:*60 Tablet(s)* Refills:*2*
+
+Discharge Disposition:
+Rehab
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Hepatic encephalopathy and decompensated cirrhosis
+
+Secondary Diagnoses:
+Diuretic-induced hyponatremia
+Ascites
+Esophageal varices
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 9671**], you were admitted to [**Hospital1
+18**] for decompensated cirrhosis with hepatic encephalopathy. Your
+condition improved with medical management and you are now ready for
+discharge. Do not resume Potassium Chloride until cleared by your primary
+care physician. Please seek immediate medical attention if you experience
+worsening shortness of breath, chest pain, dizziness, fever, new rash, or
+unusual bleeding. Bring an updated list of all medications to every
+outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 9353**], MD Phone:[**Telephone/Fax (1) 5214**] Date/Time:[**2132-11-28**] 13:00
+
+
+                             [**First Name8 (NamePattern2) 135**] [**Last Name (NamePattern1) 2981**] MD [**MD Number(2) 6710**]
+
+Completed by:[**2132-11-23**]

@@ -1,0 +1,189 @@
+Admission Date:  [**2127-5-6**]              Discharge Date:   [**2127-5-9**]
+
+Date of Birth:   [**2039-1-13**]             Sex:   F
+
+Service: MEDICINE
+
+Allergies:
+Penicillins / Sulfa (Sulfonamides)
+
+Attending:[**First Name3 (LF) 5036**]
+Chief Complaint:
+Acute pleuritic chest pain and dyspnea
+
+Major Surgical or Invasive Procedure:
+CT pulmonary angiography
+
+History of Present Illness:
+88 yo female with PMH significant for Varicose veins, Hyperlipidemia, and
+Hypertension who presented to the [**Hospital1 83**] ED with hypoxemia and
+tachycardia consistent with acute bilateral pulmonary embolism. Symptoms
+began 3 days prior to admission and progressively worsened. In the ED,
+initial vital signs were notable for T 100.6, BP 156/67, HR 82, RR 25, O2
+sat 93% on 2L NC. Admission was complicated by thrombocytopenia induced by
+UFH; offending agent was stopped. Therapy was initiated with UFH
+5000 unit/mL intravenously for 3 days for acute coronary syndrome. Home
+Enoxaparin was last taken the evening before admission. Outpatient records
+noted recent adherence to acetylsalicylic acid. Outpatient records noted
+recent adherence to Enoxaparin. Home Normal Saline was last taken the
+evening before admission. Prior to presentation, the patient had taken
+Docusate Sodium earlier that morning. Home Lovenox was last taken the
+evening before admission. Outpatient records noted recent adherence to
+aspirin. On review of systems, the patient denied chest trauma, hemoptysis,
+or focal visual changes. Patient was admitted to the medical floor for
+further evaluation and management.
+
+Past Medical History:
+1. Recent long-haul travel
+2. Hypertension
+3. Obesity
+4. Deep vein thrombosis
+
+Social History:
+Lives with family; works in construction. Drinks 2-3 beers on weekends; 15
+pack-year smoking history, quit 2 years ago.
+
+Family History:
+Non-contributory for premature coronary disease or malignancy.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 100.2 BP 133/79 HR 63 RR 24 O2 sat 94% on RA
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Bibasilar crackles halfway up, mild expiratory wheezes.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.2 BP 134/81 HR 84 RR 14 O2 sat 96% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2127-5-6**] 06:16AM BLOOD WBC-10.4 RBC-4.05 Hgb-12.1 Hct-36.7 MCV-89 MCH-30.8 MCHC-32.2 RDW-14.5 Plt Ct-215
+[**2127-5-6**] 06:30AM BLOOD Glucose-193* UreaN-14 Creat-0.9 Na-138 K-3.9 Cl-100 HCO3-26 AnGap-12
+[**2127-5-9**] 06:15AM BLOOD WBC-7.2 Hgb-12.1 Plt Ct-215 Creat-0.8 K-3.9
+
+IMAGING:
+CTA Chest: Bilateral segmental pulmonary emboli without right ventricular strain.
+LE Duplex: Occlusive DVT in left popliteal vein.
+
+MICROBIOLOGY:
+No cultures ordered.
+
+Brief Hospital Course:
+88 yo female admitted to the MEDICINE service with acute bilateral pulmonary
+embolism.
+
+# Acute Pulmonary Embolism / DVT:
+Patient presented with clinical and laboratory evidence of acute bilateral
+pulmonary embolism. Hemodynamics and volume status were monitored serially
+throughout the admission. Therapy was initiated with Tylenol for
+musculoskeletal pain. Combination therapy with acetylsalicylic acid and
+Brilinta for acute coronary syndrome. The patient tolerated Rivaroxaban well
+throughout the stay. Tolerated inpatient adjustments well and cleared for
+home transition.
+
+# Anticoagulation Therapy:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. During hospitalization, the patient experienced
+rectal bleeding induced by Rivaroxaban, which was promptly discontinued.
+Patient received NS for hypotension. Patient was treated with atorvastatin
+80 mg. Prior to discharge, Prilosec was resumed at baseline. Prior to
+discharge, Enoxaparin was resumed at baseline. Combination therapy with
+aspirin and ticagrelor for acute coronary syndrome. Symptoms gradually
+improved prior to discharge with outpatient follow-up arranged.
+
+# Bleeding Monitoring:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. The patient subsequently developed epistaxis induced by apixaban; offending agent was stopped.
+Therapy was initiated with apixaban 2.5 mg twice daily for
+pulmonary embolism. During the hospitalization, UFH was temporarily held.
+During the hospitalization, statin was temporarily held. Patient remained
+hemodynamically stable on this regimen at the time of discharge.
+
+# Hypertension:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+Patient received rivaroxaban for atrial fibrillation. Concurrent
+administration of Oxycodone and Acetaminophen for post-operative pain. The
+patient received senna and Docusate Sodium for constipation. Laboratory
+parameters trended favorably and outpatient monitoring was scheduled.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Prilosec 40 mg DAILY
+2. Toprol XL 25 mg Tablet DAILY
+3. Acetylsalicylic Acid Tablet, Chewable One (1)
+4. Levothyroxine 100 mcg PO QAM
+5. Lisinopril 5 mg tablet oral QD
+6. MVI 1 tablet PO DAILY
+7. Atorvastatin Tablet 1 PO QHS
+
+Discharge Medications:
+1. Zoloft 100 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*60 Tablet(s)* Refills:*2*
+2. Acetaminophen 325 mg Tablet Sig: Two (2) Tablet PO Q6H:PRN.
+Disp:*20 Tablet(s)* Refills:*1*
+3. Rivaroxaban 20 mg Tablet Sig: One (1) Tablet PO DAILY (Daily) for atrial fibrillation.
+Disp:*20 Tablet(s)* Refills:*2*
+4. Furosemide 40 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*1*
+5. Omeprazole 20 mg Capsule, Delayed Release Sig: 1 PO BID (2 times a day).
+Disp:*20 Capsule(s)* Refills:*0*
+6. ASA 325 mg Tablet, Delayed Release Sig: One (1) Tablet, Delayed Release PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*2*
+7. Colace 100 mg Capsule Sig: One (1) Capsule PO DAILY (Daily).
+Disp:*14 Capsule(s)* Refills:*3*
+8. Atorvastatin 80 mg Tablet Sig: 1 Tablet PO QPM (once a day (in the evening)).
+Disp:*30 Tablet(s)* Refills:*0*
+9. Senokot 8.6 mg Tablet Sig: One (1) Tablet PO BID (2 times a day).
+Disp:*30 Tablet(s)* Refills:*2*
+10. Lisinopril 20 mg tablet Sig: 1 tablet PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*0*
+11. Eliquis 5 mg Tablet Sig: 1 Tablet PO BID (2 times a day).
+Disp:*20 Tablet(s)* Refills:*3*
+
+Discharge Disposition:
+Home
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Acute bilateral pulmonary embolism
+
+Secondary Diagnoses:
+Left lower extremity DVT
+Anticoagulant-related epistaxis
+Hypertension
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 1198**], you were admitted to [**Hospital1
+18**] for acute bilateral pulmonary embolism. Your condition improved with
+medical management and you are now ready for discharge. Please seek
+immediate medical attention if you experience worsening shortness of breath,
+chest pain, dizziness, fever, new rash, or unusual bleeding. Bring an
+updated list of all medications to every outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 6448**], MD Phone:[**Telephone/Fax (1) 9240**] Date/Time:[**2127-5-16**] 16:00
+
+
+                             [**First Name8 (NamePattern2) 381**] [**Last Name (NamePattern1) 8862**] MD [**MD Number(2) 4346**]
+
+Completed by:[**2127-5-9**]

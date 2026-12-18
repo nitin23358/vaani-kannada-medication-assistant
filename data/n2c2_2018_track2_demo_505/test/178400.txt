@@ -1,0 +1,190 @@
+Admission Date:  [**2160-3-13**]              Discharge Date:   [**2160-3-24**]
+
+Date of Birth:   [**2079-11-27**]             Sex:   M
+
+Service: MEDICINE
+
+Allergies:
+Erythromycin Base (GI Upset)
+
+Attending:[**First Name3 (LF) 2976**]
+Chief Complaint:
+Asthma exacerbation
+
+Major Surgical or Invasive Procedure:
+None
+
+History of Present Illness:
+81 yo male with PMH significant for Osteoporosis, COPD (GOLD Stage III), and
+Tobacco dependence who presented to the [**Hospital1 23**] ED with asthma
+exacerbation consistent with acute COPD exacerbation. Symptoms began 4 days
+prior to admission and progressively worsened. In the ED, initial vital
+signs were notable for T 101.1, BP 110/82, HR 109, RR 22, O2 sat 90% on 4L
+NC. Prior to presentation, the patient had taken Methylprednisolone earlier
+that morning. Regimen included Prednisone 10 mg daily for
+rheumatoid arthritis flare. Prior to presentation, the patient had taken
+albuterol earlier that morning. Outpatient records noted recent adherence to
+corticosteroid. On review of systems, the patient denied chest trauma,
+hemoptysis, or focal visual changes. Patient was admitted to the medical
+floor for further evaluation and management.
+
+Past Medical History:
+1. Tobacco dependence
+2. Hypertension
+3. COPD (GOLD Stage III)
+4. Asthma
+5. GERD
+6. Osteoporosis
+
+Social History:
+Lives with spouse; retired schoolteacher. Never smoked. Occasional glass of
+wine on weekends. Denies IVDU.
+
+Family History:
+Non-contributory for premature coronary disease or malignancy.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 100.7 BP 160/57 HR 63 RR 22 O2 sat 94% on RA
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Bibasilar crackles halfway up, mild expiratory wheezes.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.2 BP 112/66 HR 64 RR 17 O2 sat 98% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2160-3-13**] 06:26AM BLOOD WBC-11.4* RBC-5.07 Hgb-15.2 Hct-46.0 MCV-86 MCH-31.3 MCHC-33.5 RDW-14.1 Plt Ct-350
+[**2160-3-13**] 06:30AM BLOOD Glucose-177* UreaN-14 Creat-1.1 Na-133 K-3.7 Cl-99 HCO3-23 AnGap-11
+[**2160-3-24**] 06:15AM BLOOD WBC-8.0 Hgb-15.2 Plt Ct-350 Creat-0.8 K-3.7
+
+IMAGING:
+CXR: Hyperinflated lungs consistent with emphysema; no focal infiltrate or pneumothorax.
+
+MICROBIOLOGY:
+Sputum culture: Normal respiratory flora.
+
+Brief Hospital Course:
+81 yo male admitted to the MEDICINE service with acute COPD exacerbation.
+
+# COPD Exacerbation:
+Patient presented with clinical and laboratory evidence of acute COPD
+exacerbation. Hemodynamics and volume status were monitored serially
+throughout the admission. Clinical course was complicated by insomnia
+induced by Solu-Medrol; offending agent was stopped. Therapy was initiated
+with Azithromycin for bronchitis. The patient received Lisinopril and
+Carvedilol for heart failure. The patient tolerated Albuterol Sulfate well
+throughout the stay. Serum levels and clinical response to regular insulin
+were monitored closely. During the hospitalization, Heparin was temporarily
+held. Home Zithromax was continued without complication. Concurrent
+administration of Humalog and Dextrose 50% for hyperkalemia. Symptoms
+gradually improved prior to discharge with outpatient follow-up arranged.
+
+# Bronchodilator Side Effects:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. Patient was treated with regular insulin for hyperglycemia.
+After stabilization, Fluticasone-Salmeterol was restarted. After
+stabilization, corticosteroid was restarted. The patient completed
+corticosteroid and azithromycin for 5 days. Regimen was transitioned to
+inhalation ProAir HFA and Atrovent. Patient remained hemodynamically stable
+on this regimen at the time of discharge.
+
+# Steroid-Induced Hyperglycemia:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+Patient was treated with Albuterol Two (2) puffs via nebulizer q6h PRN.
+Patient was treated with UFH for VTE prophylaxis. The patient tolerated
+Ipratropium well throughout the stay. Home Methylprednisolone was continued
+without complication. The patient received Rocephin and azithromycin for
+community-acquired pneumonia. Laboratory parameters trended favorably and
+outpatient monitoring was scheduled.
+
+# Tobacco Cessation:
+Followed closely by the primary medical team with specialist input as
+needed. Therapy was initiated with Atrovent 0.02 % via nebulizer for 7 days
+for bronchospasm. During hospitalization, the patient experienced
+constipation attributed to tiotropium, which was promptly discontinued.
+Tolerated inpatient adjustments well and cleared for home transition.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Atrovent 0.5 mg/2.5 mL Inhalation Q6H
+2. Tiotropium
+3. ProAir HFA 2.5 mg/3 mL
+4. Aspirin 81 mg Tablet, Chewable PO DAILY
+5. ACE inhibitor 20 mg PO DAILY
+6. Omeprazole 40 mg Capsule, Delayed Release DAILY
+7. Fluticasone-Salmeterol 250-50 mcg/dose BID
+
+Discharge Medications:
+1. Prednisone 20 mg Tablet Sig: Two (2) Tablet PO DAILY (Daily) for rheumatoid arthritis flare.
+Disp:*14 Tablet(s)* Refills:*2*
+2. Senokot 8.6 mg Tablet Sig: Two (2) Tablet PO QHS (at bedtime) as needed.
+Disp:*14 Tablet(s)* Refills:*3*
+3. Prilosec 40 mg Capsule, Delayed Release Sig: One (1) PO BID (2 times a day).
+Disp:*60 Capsule(s)* Refills:*3*
+4. Spiriva 18 mcg Capsule, w/Inhalation Device Sig: 1 Inhalation DAILY (Daily) for COPD.
+Disp:*14 Capsule(s)* Refills:*2*
+5. ACE inhibitor 20 mg tablet Sig: Two (2) tablet PO DAILY (Daily) for systolic dysfunction.
+Disp:*20 Tablet(s)* Refills:*3*
+6. ProAir HFA 90 mcg/actuation HFA Aerosol Inhaler Sig: Two (2) puffs Inhalation Q6H:PRN.
+Disp:*30 Inhaler(s)* Refills:*2*
+7. Lipitor 20 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*2*
+8. Atrovent 0.02 % Aerosol Sig: 2 puffs Inhalation Q6H (every 6 hours).
+Disp:*60 Inhaler(s)* Refills:*2*
+9. Amlodipine 5 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*1*
+10. Fluticasone Propionate/Salmeterol 250-50 mcg/dose Diskus Sig: 1 blister Inhalation BID (2 times a day) for chronic bronchitis.
+Disp:*60 Diskus(es)* Refills:*3*
+11. Azithromycin 500 mg Tablet Sig: 500 mg Tablet PO DAILY (Daily) for bronchitis.
+Disp:*14 Tablet(s)* Refills:*0*
+
+Discharge Disposition:
+Extended Care
+Facility:[**Hospital6 184**]
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Acute exacerbation of chronic obstructive pulmonary disease
+
+Secondary Diagnoses:
+Steroid-induced hyperglycemia
+Albuterol-induced tachycardia
+Hypertension
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 5964**], you were admitted to [**Hospital1
+18**] for acute COPD exacerbation. Your condition improved with medical
+management and you are now ready for discharge. Continue insulin lispro
+without interruption. Please seek immediate medical attention if you
+experience worsening shortness of breath, chest pain, dizziness, fever, new
+rash, or unusual bleeding. Bring an updated list of all medications to every
+outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 8385**], MD Phone:[**Telephone/Fax (1) 3615**] Date/Time:[**2160-3-28**] 12:00
+
+
+                             [**First Name8 (NamePattern2) 580**] [**Last Name (NamePattern1) 5213**] MD [**MD Number(2) 1420**]
+
+Completed by:[**2160-3-24**]

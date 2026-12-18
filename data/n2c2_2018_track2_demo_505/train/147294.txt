@@ -1,0 +1,181 @@
+Admission Date:  [**2137-4-3**]              Discharge Date:   [**2137-4-5**]
+
+Date of Birth:   [**2058-1-23**]             Sex:   F
+
+Service: MEDICINE
+
+Allergies:
+Codeine (Nausea/Vomiting)
+
+Attending:[**First Name3 (LF) 3383**]
+Chief Complaint:
+Left calf swelling and shortness of breath
+
+Major Surgical or Invasive Procedure:
+Lower extremity venous duplex ultrasound
+
+History of Present Illness:
+79 yo female with PMH significant for Hyperlipidemia, Obesity, and
+Hypertension who presented to the [**Hospital1 74**] ED with acute pleuritic
+chest pain and dyspnea consistent with acute bilateral pulmonary embolism.
+Symptoms began 1 days prior to admission and progressively worsened. In the
+ED, initial vital signs were notable for T 101.5, BP 136/59, HR 72, RR 22,
+O2 sat 94% on 2L NC. Prior to arrival, the patient developed
+thrombocytopenia attributed to Heparin Sodium, which was promptly discontinued.
+Regimen included Heparin 1000 unit/mL intravenously for 7 days. Prior to
+presentation, the patient had taken enoxaparin earlier that morning. Home
+LMWH was last taken the evening before admission. On review of systems, the
+patient denied chest trauma, hemoptysis, or focal visual changes. Patient
+was admitted to the medical floor for further evaluation and management.
+
+Past Medical History:
+1. Recent long-haul travel
+2. Hypertension
+3. Obesity
+4. Hyperlipidemia
+5. Varicose veins
+6. Deep vein thrombosis
+
+Social History:
+Retired mechanic; lives with wife. Former smoker, quit 15 years ago. Rare
+social alcohol.
+
+Family History:
+Mother with breast cancer; brother with hypertension and hyperlipidemia.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 97.8 BP 140/79 HR 97 RR 23 O2 sat 99% on RA
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Bibasilar crackles halfway up, mild expiratory wheezes.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.3 BP 124/73 HR 85 RR 18 O2 sat 98% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2137-4-3**] 06:51AM BLOOD WBC-12.3* RBC-4.59 Hgb-13.8 Hct-41.6 MCV-87 MCH-29.5 MCHC-33.8 RDW-13.3 Plt Ct-320
+[**2137-4-3**] 06:19AM BLOOD Glucose-180* UreaN-13 Creat-0.8 Na-133 K-4.2 Cl-104 HCO3-19 AnGap-10
+[**2137-4-5**] 06:15AM BLOOD WBC-8.6 Hgb-13.8 Plt Ct-320 Creat-0.8 K-4.2
+
+IMAGING:
+CTA Chest: Bilateral segmental pulmonary emboli without right ventricular strain.
+LE Duplex: Occlusive DVT in left popliteal vein.
+
+MICROBIOLOGY:
+No cultures ordered.
+
+Brief Hospital Course:
+79 yo female admitted to the MEDICINE service with acute bilateral pulmonary
+embolism.
+
+# Acute Pulmonary Embolism / DVT:
+Patient presented with clinical and laboratory evidence of acute bilateral
+pulmonary embolism. Hemodynamics and volume status were monitored serially
+throughout the admission. Combination therapy with Oxycodone and Tylenol for
+post-operative pain. Regimen included statin 40 mg. Home Zestril was
+continued without complication. Tolerated inpatient adjustments well and
+cleared for home transition.
+
+# Anticoagulation Therapy:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. Clinical course was complicated by injection site hematoma
+induced by enoxaparin; offending agent was stopped. Home heparin was
+continued without complication. The patient received acetylsalicylic acid
+and Ticagrelor for acute coronary syndrome. Combination therapy with Senna
+and Docusate Sodium for constipation. Symptoms gradually improved prior to
+discharge with outpatient follow-up arranged.
+
+# Bleeding Monitoring:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. Therapy was initiated with apixaban for anticoagulation. Prior
+to discharge, Heparin Sodium was resumed at baseline. After stabilization,
+Multivitamin was restarted. Combination therapy with senna and
+Docusate Sodium for constipation. Patient remained hemodynamically stable on
+this regimen at the time of discharge.
+
+# Hypertension:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+Therapy was initiated with Xarelto 20 mg PO for DVT. Home
+0.9% Sodium Chloride was continued without complication. Prior to discharge,
+acetaminophen was resumed at baseline. Concurrent administration of ASA and
+clopidogrel for coronary artery disease. Laboratory parameters trended
+favorably and outpatient monitoring was scheduled.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+1. Statin 20 mg Tablet DAILY
+2. Neurontin 300 mg TID
+3. ASA 81 mg oral DAILY
+4. MVI 1 tablet PO DAILY
+5. Omeprazole 40 mg Capsule, Delayed Release DAILY
+6. Zestril 40 mg PO DAILY
+
+Discharge Medications:
+1. Tylenol 1000 mg Tablet Sig: One (1) Tablet PO Q6H:PRN.
+Disp:*20 Tablet(s)* Refills:*2*
+2. Eliquis 5 mg Tablet Sig: One (1) Tablet PO BID (2 times a day) for deep vein thrombosis.
+Disp:*30 Tablet(s)* Refills:*0*
+3. Gabapentin 100 mg Tablet Sig: 1 Tablet PO TID (3 times a day) for diabetic neuropathy.
+Disp:*20 Tablet(s)* Refills:*2*
+4. ACE inhibitor 10 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*60 Tablet(s)* Refills:*0*
+5. Colace 100 mg Capsule Sig: One (1) Capsule PO BID (2 times a day) for opioid prophylaxis.
+Disp:*30 Capsule(s)* Refills:*3*
+6. Atorvastatin 10 mg Tablet Sig: One (1) Tablet PO DAILY (Daily) for ischemic stroke.
+Disp:*20 Tablet(s)* Refills:*0*
+7. Xarelto 15 mg Tablet Sig: One (1) Tablet PO BID (2 times a day).
+Disp:*30 Tablet(s)* Refills:*1*
+8. Senokot 8.6 mg Tablet Sig: Two (2) Tablet PO QHS (at bedtime) as needed.
+Disp:*14 Tablet(s)* Refills:*0*
+9. Prilosec 20 mg Capsule, Delayed Release Sig: One (1) PO DAILY (Daily) for dyspepsia.
+Disp:*30 Capsule(s)* Refills:*1*
+
+Discharge Disposition:
+Rehab
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Acute bilateral pulmonary embolism
+
+Secondary Diagnoses:
+Left lower extremity DVT
+Anticoagulant-related epistaxis
+Hypertension
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Out of Bed with assistance to chair or wheelchair.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 8986**], you were admitted to [**Hospital1
+18**] for acute bilateral pulmonary embolism. Your condition improved with
+medical management and you are now ready for discharge. Your dose of ASA was
+adjusted during this admission. Continue acetaminophen without interruption.
+Take Colace 1. Please seek immediate medical attention if you experience
+worsening shortness of breath, chest pain, dizziness, fever, new rash, or
+unusual bleeding. Bring an updated list of all medications to every
+outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 4835**], MD Phone:[**Telephone/Fax (1) 1931**] Date/Time:[**2137-4-12**] 9:00
+
+
+                             [**First Name8 (NamePattern2) 145**] [**Last Name (NamePattern1) 5850**] MD [**MD Number(2) 1480**]
+
+Completed by:[**2137-4-5**]

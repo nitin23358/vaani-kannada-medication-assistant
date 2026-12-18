@@ -1,0 +1,187 @@
+Admission Date:  [**2164-10-17**]              Discharge Date:   [**2164-10-26**]
+
+Date of Birth:   [**2109-5-6**]             Sex:   M
+
+Service: MICU
+
+Allergies:
+Patient recorded as having No Known Allergies to Drugs
+
+Attending:[**First Name3 (LF) 7062**]
+Chief Complaint:
+Fever, hypotension, and altered mental status
+
+Major Surgical or Invasive Procedure:
+Foley catheter insertion
+
+History of Present Illness:
+55 yo male with PMH significant for Chronic kidney disease, Hypertension,
+and Type 2 diabetes mellitus who presented to the [**Hospital1 88**] ED with
+confusion and dysuria consistent with severe sepsis secondary to urinary
+tract infection. Symptoms began 5 days prior to admission and progressively
+worsened. In the ED, initial vital signs were notable for T 100.2, BP
+147/67, HR 101, RR 25, O2 sat 91% on 4L NC. Administered norepinephrine
+5 mcg/min continuously for hypotension. Regimen included normal saline 0.9 %
+for 2 days for hypotension. Home Cefepime was last taken the evening before
+admission. Prior to presentation, the patient had taken ACE inhibitor
+earlier that morning. Home ASA was last taken the evening before admission.
+On review of systems, the patient denied chest trauma, hemoptysis, or focal
+visual changes. Patient was admitted to the medical floor for further
+evaluation and management.
+
+Past Medical History:
+1. Stroke
+2. Chronic kidney disease
+3. Atrial fibrillation
+4. Benign prostatic hyperplasia
+5. Type 2 diabetes mellitus
+
+Social History:
+Lives with spouse; retired schoolteacher. Never smoked. Occasional glass of
+wine on weekends. Denies IVDU.
+
+Family History:
+Father passed from myocardial infarction at age 68; mother with hypertension
+and type 2 diabetes.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 97.9 BP 160/63 HR 116 RR 18 O2 sat 99% on RA
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.3 BP 118/79 HR 76 RR 16 O2 sat 96% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2164-10-17**] 06:24AM BLOOD WBC-23.5* RBC-4.06 Hgb-12.2 Hct-36.7 MCV-83 MCH-30.4 MCHC-32.5 RDW-13.2 Plt Ct-243
+[**2164-10-17**] 06:14AM BLOOD Glucose-108 UreaN-32* Creat-2.5* Na-143 K-4.6 Cl-105 HCO3-25 AnGap-13
+[**2164-10-17**] 06:30AM BLOOD Lactate-3.7*
+[**2164-10-26**] 06:15AM BLOOD WBC-16.4 Hgb-12.2 Plt Ct-243 Creat-1.9 K-4.6
+
+IMAGING:
+Renal Ultrasound: Mild bilateral hydronephrosis, no obstructing calculus.
+CXR: Clear lung fields.
+
+MICROBIOLOGY:
+Blood cultures x2: Escherichia coli, pan-sensitive.
+Urine culture: >100,000 CFU/mL Escherichia coli.
+
+Brief Hospital Course:
+55 yo male admitted to the MICU service with severe sepsis secondary to
+urinary tract infection.
+
+# Septic Shock / Bacteremia:
+Patient presented with clinical and laboratory evidence of severe sepsis
+secondary to urinary tract infection. Hemodynamics and volume status were
+monitored serially throughout the admission. The patient subsequently
+developed C. difficile diarrhea induced by Levaquin, prompting discontinuation.
+The patient received amlodipine and Lisinopril for hypertension. The patient
+tolerated Cefepime well throughout the stay. The patient tolerated NS well
+throughout the stay. Empiric therapy with Lisinopril and carvedilol for
+heart failure. Dispensed as capsule preparations of omeprazole and
+Docusate Sodium. Tolerated inpatient adjustments well and cleared for home
+transition.
+
+# Acute Kidney Injury:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. Patient was treated with vancomycin One (1). Empiric
+therapy with Oxycodone HCl and Tylenol for post-operative pain. The patient
+received aspirin and Ticagrelor for acute coronary syndrome. The patient
+subsequently developed epistaxis precipitated by Warfarin Sodium and aspirin, both of which were held.
+Symptoms gradually improved prior to discharge with outpatient follow-up
+arranged.
+
+# Stress-Dose Steroids:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. Therapy was initiated with Vancomycin 15 mg/kg every 12 hours
+for osteomyelitis. Empiric therapy with aspirin and ticagrelor for
+acute coronary syndrome. Empiric therapy with Vancocin and
+piperacillin-tazobactam for sepsis. Patient remained hemodynamically stable
+on this regimen at the time of discharge.
+
+# Home Medication Reconciliation:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+Administered Cefepime 2 g IV every 8 hours for sepsis. Home tamsulosin was
+continued without complication. After stabilization, Tylenol was restarted.
+The patient received ceftriaxone and azithromycin for
+community-acquired pneumonia. Laboratory parameters trended favorably and
+outpatient monitoring was scheduled.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Glucophage 500 mg One (1) PO
+2. Lisinopril 10 mg PO DAILY
+3. Statin Tablet 1 oral
+4. Gabapentin 100 mg PO QHS
+5. Flomax Capsule, Extended Release 1 QHS
+6. Aspirin 81 mg oral DAILY
+
+Discharge Medications:
+1. Tamsulosin 0.4 mg Capsule, Extended Release Sig: One (1) PO QHS (at bedtime) for benign prostatic hyperplasia.
+Disp:*30 Capsule(s)* Refills:*1*
+2. Multivitamin 1 tablet Tablet Sig: One (1) Tablet PO DAILY (Daily) for 30 days.
+Disp:*14 Tablet(s)* Refills:*3*
+3. Docusate Sodium 100 mg Capsule Sig: One (1) Capsule PO DAILY (Daily).
+Disp:*90 Capsule(s)* Refills:*0*
+4. Gabapentin 300 mg Tablet Sig: 1 Tablet PO TID (3 times a day).
+Disp:*90 Tablet(s)* Refills:*3*
+5. Aspirin 325 mg Tablet, Delayed Release Sig: One (1) Tablet, Delayed Release PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*2*
+6. Statin 80 mg Tablet Sig: 1 Tablet PO QPM (once a day (in the evening)) for hyperlipidemia.
+Disp:*30 Tablet(s)* Refills:*3*
+7. Levaquin 500 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*3*
+8. Pantoprazole 40 mg Tablet, Delayed Release Sig: One (1) Tablet, Delayed Release PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*1*
+
+Discharge Disposition:
+Home With Service
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Septic shock secondary to complicated urinary tract infection
+
+Secondary Diagnoses:
+Acute kidney injury
+E. coli bacteremia
+Hypertension
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - requires assistance or aid (walker or cane).
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 3972**], you were admitted to [**Hospital1
+18**] for severe sepsis secondary to urinary tract infection. Your condition
+improved with medical management and you are now ready for discharge. Please
+continue taking hydrocortisone as directed. Continue atorvastatin without
+interruption. Please seek immediate medical attention if you experience
+worsening shortness of breath, chest pain, dizziness, fever, new rash, or
+unusual bleeding. Bring an updated list of all medications to every
+outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 4694**], MD Phone:[**Telephone/Fax (1) 7049**] Date/Time:[**2164-10-28**] 10:00
+
+
+                             [**First Name8 (NamePattern2) 222**] [**Last Name (NamePattern1) 1200**] MD [**MD Number(2) 9120**]
+
+Completed by:[**2164-10-26**]

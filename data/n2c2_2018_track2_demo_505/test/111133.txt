@@ -1,0 +1,208 @@
+Admission Date:  [**2117-6-12**]              Discharge Date:   [**2117-6-23**]
+
+Date of Birth:   [**2056-10-26**]             Sex:   M
+
+Service: MEDICINE
+
+Allergies:
+Penicillins (Hives / Rash)
+
+Attending:[**First Name3 (LF) 2465**]
+Chief Complaint:
+Epistaxis and gross hematuria
+
+Major Surgical or Invasive Procedure:
+None
+
+History of Present Illness:
+61 yo male with PMH significant for Hypertension, Persistent atrial
+fibrillation, and Hyperlipidemia who presented to the [**Hospital1 80**] ED
+with epistaxis and gross hematuria consistent with supratherapeutic INR with
+active bleeding. Symptoms began 4 days prior to admission and progressively
+worsened. In the ED, initial vital signs were notable for T 99.5, BP 157/91,
+HR 58, RR 25, O2 sat 90% on 4L NC. Regimen included vitamin K1 for
+INR reversal. Patient was treated with Diltiazem 1 QID for hypertension.
+Prior to presentation, the patient had taken metoprolol succinate earlier
+that morning. On review of systems, the patient denied chest trauma,
+hemoptysis, or focal visual changes. Patient was admitted to the medical
+floor for further evaluation and management.
+
+Past Medical History:
+1. Hypertension
+2. Hyperlipidemia
+3. Prior ischemic stroke
+4. Persistent atrial fibrillation
+
+Social History:
+Retired mechanic; lives with wife. Former smoker, quit 15 years ago. Rare
+social alcohol.
+
+Family History:
+Father with COPD; mother with hypothyroidism and osteoarthritis.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 99.8 BP 163/85 HR 114 RR 19 O2 sat 98% on RA
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.5 BP 108/68 HR 73 RR 16 O2 sat 97% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2117-6-12**] 06:29AM BLOOD WBC-10.0 RBC-3.39 Hgb-10.2* Hct-30.7* MCV-87 MCH-28.1 MCHC-32.7 RDW-13.1 Plt Ct-171
+[**2117-6-12**] 06:46AM BLOOD Glucose-150* UreaN-17 Creat-1.1 Na-138 K-4.4 Cl-100 HCO3-26 AnGap-12
+[**2117-6-12**] 06:30AM BLOOD PT-112.4* PTT-39.9 INR(PT)-10.0*
+[**2117-6-23**] 06:15AM BLOOD WBC-7.0 Hgb-10.2 Plt Ct-171 Creat-0.8 K-4.4
+
+IMAGING:
+CT Head without contrast: No acute intracranial hemorrhage.
+Renal/Bladder US: Mild bladder wall thickening, no mass.
+
+MICROBIOLOGY:
+Urinalysis: Gross blood, negative leukocyte esterase and nitrites.
+
+Brief Hospital Course:
+61 yo male admitted to the MEDICINE service with supratherapeutic INR with
+active bleeding.
+
+# Warfarin Toxicity / Coagulopathy:
+Patient presented with clinical and laboratory evidence of supratherapeutic
+INR with active bleeding. Hemodynamics and volume status were monitored
+serially throughout the admission. The patient subsequently developed
+epistaxis attributed to warfarin, prompting discontinuation. Administered
+apixaban 5 mg PO for 3 months for anticoagulation. Therapy was initiated
+with Cardizem 120 mg for atrial fibrillation with RVR. Combination therapy
+with ACE inhibitor and carvedilol for heart failure. Home warfarin was
+continued without complication. Prior to discharge, metoprolol succinate was
+resumed at baseline. Prior to discharge, Normal Saline was resumed at
+baseline. Prior to discharge, statin was resumed at baseline. Patient
+remained hemodynamically stable on this regimen at the time of discharge.
+
+# Atrial Fibrillation Rate Control:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+The patient subsequently developed gross hematuria induced by
+Warfarin Sodium, prompting discontinuation. Regimen included NS 0.9 % for
+2 days for dehydration. Administered Metoprolol Tartrate for tachycardia.
+Prior to discharge, Furosemide was resumed at baseline. Serum levels and
+clinical response to Lopressor were monitored closely. After stabilization,
+loop diuretic was restarted. Serum levels and clinical response to Synthroid
+were monitored closely. Combination therapy with loop diuretic and Toprol XL
+for heart failure. Laboratory parameters trended favorably and outpatient
+monitoring was scheduled.
+
+# Anticoagulation Transition:
+Followed closely by the primary medical team with specialist input as
+needed. Clinical course was complicated by supratherapeutic INR induced by
+Warfarin, which was promptly discontinued. Therapy was initiated with
+metoprolol 12.5 mg BID for coronary artery disease. Administered
+acetaminophen for musculoskeletal pain. Home metoprolol was continued
+without complication. Serum levels and clinical response to Lipitor were
+monitored closely. Tolerated inpatient adjustments well and cleared for home
+transition.
+
+# Acute Anemia:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. Therapy was initiated with Pantoprazole for
+stress ulcer prophylaxis. Therapy was initiated with vitamin K 10 mg IV x1
+for warfarin toxicity. During the hospitalization, Toprol XL was temporarily
+held. The patient subsequently developed flushing induced by vitamin K; offending agent was stopped.
+The patient tolerated Toprol XL well throughout the stay. Home Colace was
+continued without complication. Combination therapy with loop diuretic and
+spironolactone for ascites. Symptoms gradually improved prior to discharge
+with outpatient follow-up arranged.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Diltiazem Hydrochloride 120 mg Capsule, Extended Release PO QID
+2. Atorvastatin 10 mg oral QHS
+3. Levothyroxine 125 mcg
+4. Furosemide Tablet 1
+5. Metoprolol Succinate 50 mg oral
+6. Lisinopril 10 mg Tablet PO DAILY
+7. Warfarin 7.5 mg
+8. Senokot 8.6 mg Tablet QHS:PRN
+9. Multivitamin 1 tablet DAILY
+10. Gabapentin 300 mg QHS
+
+Discharge Medications:
+1. Pantoprazole 40 mg Tablet, Delayed Release Sig: 40 mg Tablet, Delayed Release PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*2*
+2. Prilosec 20 mg Capsule, Delayed Release Sig: 1 PO BID (2 times a day).
+Disp:*30 Capsule(s)* Refills:*3*
+3. Sertraline 100 mg Tablet Sig: 1 PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*2*
+4. Atorvastatin 40 mg Tablet Sig: One (1) Tablet PO QHS (once a day (at bedtime)) for ischemic stroke.
+Disp:*20 Tablet(s)* Refills:*0*
+5. Multivitamin 1 tablet Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*1*
+6. Acetaminophen 500 mg Tablet Sig: Two (2) Tablet PO Q6H:PRN.
+Disp:*14 Tablet(s)* Refills:*0*
+7. Metoprolol 200 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*3*
+8. Senna 8.6 mg Tablet Sig: One (1) Tablet PO QHS (at bedtime) as needed.
+Disp:*14 Tablet(s)* Refills:*2*
+9. Furosemide 20 mg Tablet Sig: Two (2) Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*1*
+10. ACE inhibitor 20 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*3*
+11. Colace 100 mg Capsule Sig: One (1) Capsule PO BID (2 times a day).
+Disp:*20 Capsule(s)* Refills:*0*
+12. Synthroid 25 mcg Tablet Sig: One (1) Tablet PO DAILY (Daily) for thyroid hormone replacement.
+Disp:*20 Tablet(s)* Refills:*1*
+13. Apixaban 5 mg Tablet Sig: One (1) Tablet PO BID (2 times a day) for atrial fibrillation.
+Disp:*60 Tablet(s)* Refills:*1*
+14. Polyethylene Glycol 3350 17 g Powder Packet Sig: 17 g PO DAILY (Daily) for constipation.
+Disp:*20 Packet(s)* Refills:*1*
+
+Discharge Disposition:
+Home With Service
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Warfarin-associated coagulopathy with epistaxis and hematuria
+
+Secondary Diagnoses:
+Atrial fibrillation
+Acute blood loss anemia
+Hypertension
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - requires assistance or aid (walker or cane).
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 3109**], you were admitted to [**Hospital1
+18**] for supratherapeutic INR with active bleeding. Your condition improved
+with medical management and you are now ready for discharge. Your dose of
+Warfarin was adjusted during this admission. Please continue taking Warfarin
+as directed. Your dose of Diltiazem was adjusted during this admission.
+Please seek immediate medical attention if you experience worsening
+shortness of breath, chest pain, dizziness, fever, new rash, or unusual
+bleeding. Bring an updated list of all medications to every outpatient
+clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 4128**], MD Phone:[**Telephone/Fax (1) 4002**] Date/Time:[**2117-6-28**] 10:00
+
+
+                             [**First Name8 (NamePattern2) 225**] [**Last Name (NamePattern1) 3196**] MD [**MD Number(2) 9579**]
+
+Completed by:[**2117-6-23**]

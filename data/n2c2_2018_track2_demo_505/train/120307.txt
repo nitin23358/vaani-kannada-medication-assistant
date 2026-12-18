@@ -1,0 +1,195 @@
+Admission Date:  [**2174-11-12**]              Discharge Date:   [**2174-11-21**]
+
+Date of Birth:   [**2129-12-18**]             Sex:   F
+
+Service: NEUROLOGY
+
+Allergies:
+Codeine (Nausea/Vomiting)
+
+Attending:[**First Name3 (LF) 3020**]
+Chief Complaint:
+Proximal muscle weakness and dark urine
+
+Major Surgical or Invasive Procedure:
+None
+
+History of Present Illness:
+45 yo female with PMH significant for Hypercholesterolemia, Focal epilepsy,
+and Prior CVA who presented to the [**Hospital1 81**] ED with right-sided
+weakness and slurred speech consistent with focal seizure and statin-induced
+rhabdomyolysis. Symptoms began 4 days prior to admission and progressively
+worsened. In the ED, initial vital signs were notable for T 98.1, BP 165/92,
+HR 73, RR 18, O2 sat 98% on RA. Administered Lorazepam 2 mg IV q6h PRN for
+alcohol withdrawal. Patient was treated with Levetiracetam for
+focal epilepsy. Home Heparin was last taken the evening before admission.
+Patient was treated with statin 40 mg. Home aspirin was last taken the
+evening before admission. Home Zestril was last taken the evening before
+admission. On review of systems, the patient denied chest trauma,
+hemoptysis, or focal visual changes. Patient was admitted to the medical
+floor for further evaluation and management.
+
+Past Medical History:
+1. Hypercholesterolemia
+2. Coronary artery disease
+3. Prior CVA
+4. Focal epilepsy
+
+Social History:
+Lives with spouse; retired schoolteacher. Never smoked. Occasional glass of
+wine on weekends. Denies IVDU.
+
+Family History:
+Father with COPD; mother with hypothyroidism and osteoarthritis.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 100.0 BP 136/58 HR 115 RR 20 O2 sat 94% on 2L NC
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.0 BP 138/74 HR 70 RR 17 O2 sat 99% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2174-11-12**] 06:21AM BLOOD WBC-11.1* RBC-4.41 Hgb-13.2 Hct-39.9 MCV-90 MCH-28.9 MCHC-33.0 RDW-14.4 Plt Ct-342
+[**2174-11-12**] 06:43AM BLOOD Glucose-161* UreaN-23* Creat-1.5* Na-141 K-4.8 Cl-99 HCO3-20 AnGap-22
+[**2174-11-21**] 06:15AM BLOOD WBC-7.8 Hgb-13.2 Plt Ct-342 Creat-1.2 K-4.7
+
+IMAGING:
+MRI Brain: Chronic lacunar infarct in left corona radiata; no acute restricted diffusion.
+EEG: Left temporal slowing, no electrographic seizures.
+
+MICROBIOLOGY:
+Urinalysis: Large blood on dipstick with 0-2 RBC/hpf (consistent with myoglobinuria).
+
+Brief Hospital Course:
+45 yo female admitted to the NEUROLOGY service with focal seizure and
+statin-induced rhabdomyolysis.
+
+# Rhabdomyolysis / Statin Myopathy:
+Patient presented with clinical and laboratory evidence of focal seizure and
+statin-induced rhabdomyolysis. Hemodynamics and volume status were monitored
+serially throughout the admission. Clinical course was complicated by
+myalgias attributed to Atorvastatin, prompting discontinuation. Patient was
+treated with Pravachol 1 PO at bedtime for hyperlipidemia. Empiric therapy
+with ASA and ticagrelor for acute coronary syndrome. Home Tylenol was
+continued without complication. Patient was treated with fosphenytoin 100 mg.
+Home acetylsalicylic acid was continued without complication. Symptoms
+gradually improved prior to discharge with outpatient follow-up arranged.
+
+# Seizure Disorder:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. Clinical course was complicated by somnolence attributed to
+Keppra, which was promptly discontinued. Patient received Heparin Sodium for
+VTE prophylaxis. Prior to discharge, lisinopril was resumed at baseline.
+Serum levels and clinical response to Folic Acid were monitored closely.
+During the hospitalization, Pravachol was temporarily held. Home
+Levetiracetam was continued without complication. The patient completed
+acetylsalicylic acid and Plavix for 12 months. Patient remained
+hemodynamically stable on this regimen at the time of discharge.
+
+# Acute Kidney Injury:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+During hospitalization, the patient experienced ataxia induced by phenytoin, prompting discontinuation.
+Patient received 0.9% Sodium Chloride 0.9 % at 100 mL/hr. The patient
+tolerated folate well throughout the stay. Concurrent administration of
+lisinopril and carvedilol for heart failure. Laboratory parameters trended
+favorably and outpatient monitoring was scheduled.
+
+# Secondary Stroke Prevention:
+Followed closely by the primary medical team with specialist input as
+needed. Patient was treated with Aspirin 325 mg by mouth for 30 days for
+ischemic stroke. Home Normal Saline was continued without complication.
+Combination therapy with amlodipine and Zestril for hypertension. Tolerated
+inpatient adjustments well and cleared for home transition.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. ASA 81 mg PO DAILY
+2. Fosphenytoin 300 mg Capsule PO TID
+3. Statin 20 mg QPM
+4. Folic Acid 1 mg Tablet PO
+5. Metoprolol 25 mg Tablet oral DAILY
+6. Prilosec 20 mg PO DAILY
+7. Lisinopril 5 mg Tablet PO DAILY
+8. Senokot 8.6 mg PO
+
+Discharge Medications:
+1. Metoprolol 200 mg Tablet Extended Release 24 hr Sig: Half (0.5) PO DAILY (Daily) for 30 days.
+Disp:*30 Tablet(s)* Refills:*0*
+2. ASA 81 mg Tablet, Chewable Sig: One (1) Tablet, Chewable PO DAILY (Daily).
+Disp:*30 Tablet, Chewable(s)* Refills:*1*
+3. Omeprazole 20 mg Capsule, Delayed Release Sig: One (1) PO BID (2 times a day).
+Disp:*60 Capsule(s)* Refills:*2*
+4. Folic Acid 1 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*3*
+5. Levetiracetam 750 mg Tablet Sig: One (1) PO BID (2 times a day).
+Disp:*90 Tablet(s)* Refills:*0*
+6. Statin 10 mg Tablet Sig: One (1) Tablet PO QPM (once a day (in the evening)).
+Disp:*14 Tablet(s)* Refills:*1*
+7. Lisinopril 5 mg Tablet Sig: Two (2) Tablet PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*3*
+8. Protonix 40 mg Tablet, Delayed Release Sig: One (1) Tablet, Delayed Release PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*3*
+9. Pravastatin 20 mg Tablet Sig: 1 Tablet PO QHS (at bedtime).
+Disp:*60 Tablet(s)* Refills:*2*
+10. Furosemide 80 mg Tablet Sig: Two (2) Tablet PO DAILY (Daily) for ascites.
+Disp:*20 Tablet(s)* Refills:*2*
+11. Zoloft 50 mg Tablet Sig: 1 PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*0*
+12. Neurontin 300 mg Tablet Sig: 1 Tablet PO TID (3 times a day).
+Disp:*60 Tablet(s)* Refills:*1*
+
+Discharge Disposition:
+Extended Care
+Facility:[**Hospital6 184**]
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Statin-induced rhabdomyolysis and breakthrough seizure
+
+Secondary Diagnoses:
+Acute kidney injury
+Hypercholesterolemia
+Hypertension
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Out of Bed with assistance to chair or wheelchair.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 8169**], you were admitted to [**Hospital1
+18**] for focal seizure and statin-induced rhabdomyolysis. Your condition
+improved with medical management and you are now ready for discharge. Do not
+resume Levetiracetam until cleared by your primary care physician. Please
+continue taking atorvastatin as directed. Your dose of heparin was adjusted
+during this admission. Please seek immediate medical attention if you
+experience worsening shortness of breath, chest pain, dizziness, fever, new
+rash, or unusual bleeding. Bring an updated list of all medications to every
+outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 2738**], MD Phone:[**Telephone/Fax (1) 4442**] Date/Time:[**2174-11-28**] 12:00
+
+
+                             [**First Name8 (NamePattern2) 405**] [**Last Name (NamePattern1) 3255**] MD [**MD Number(2) 9560**]
+
+Completed by:[**2174-11-21**]

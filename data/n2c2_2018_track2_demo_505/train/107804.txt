@@ -1,0 +1,184 @@
+Admission Date:  [**2142-9-14**]              Discharge Date:   [**2142-9-25**]
+
+Date of Birth:   [**2099-7-22**]             Sex:   M
+
+Service: CCU
+
+Allergies:
+Erythromycin Base (GI Upset)
+
+Attending:[**First Name3 (LF) 1699**]
+Chief Complaint:
+Acute chest pain and diaphoresis
+
+Major Surgical or Invasive Procedure:
+Coronary angiography with drug-eluting stent placement to LAD
+
+History of Present Illness:
+43 yo male with PMH significant for Coronary artery disease, Type 2 diabetes
+mellitus, and Peripheral arterial disease who presented to the [**Hospital1
+32**] ED with substernal chest pain consistent with non-ST-elevation
+myocardial infarction (NSTEMI). Symptoms began 2 days prior to admission and
+progressively worsened. In the ED, initial vital signs were notable for T
+100.4, BP 136/82, HR 83, RR 21, O2 sat 98% on 2L NC. Patient received
+heparin 5000 unit/mL q12h for pulmonary embolism. Patient received aspirin
+One (1) by mouth for secondary prevention. Prior to presentation, the
+patient had taken acetylsalicylic acid earlier that morning. Home ticagrelor
+was last taken the evening before admission. On review of systems, the
+patient denied chest trauma, hemoptysis, or focal visual changes. Patient
+was admitted to the medical floor for further evaluation and management.
+
+Past Medical History:
+1. Hyperlipidemia
+2. Former tobacco use
+3. Coronary artery disease
+4. Type 2 diabetes mellitus
+5. Hypertension
+6. Peripheral arterial disease
+
+Social History:
+Lives alone in an apartment, independent with ADLs. Former smoker (25
+pack-years, quit 8 years ago). Denies alcohol or illicit drug use.
+
+Family History:
+Family history significant for stroke in father at age 72 and atrial
+fibrillation in sister.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 100.4 BP 141/64 HR 65 RR 20 O2 sat 98% on RA
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.3 BP 126/81 HR 76 RR 18 O2 sat 99% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2142-9-14**] 06:21AM BLOOD WBC-12.6* RBC-3.87 Hgb-11.6* Hct-35.0* MCV-88 MCH-29.6 MCHC-34.4 RDW-13.5 Plt Ct-176
+[**2142-9-14**] 06:15AM BLOOD Glucose-156* UreaN-15 Creat-0.9 Na-139 K-4.4 Cl-98 HCO3-27 AnGap-14
+[**2142-9-14**] 06:30AM BLOOD cTropnT-1.32*
+[**2142-9-25**] 06:15AM BLOOD WBC-8.8 Hgb-11.6 Plt Ct-176 Creat-0.8 K-4.4
+
+IMAGING:
+CXR: No acute cardiopulmonary process.
+Coronary Angiogram: 90% proximal LAD stenosis successfully stented with 1 DES, TIMI 3 flow.
+
+MICROBIOLOGY:
+Urine culture: Negative.
+
+Brief Hospital Course:
+43 yo male admitted to the CCU service with non-ST-elevation myocardial
+infarction (NSTEMI).
+
+# Acute Coronary Syndrome / NSTEMI:
+Patient presented with clinical and laboratory evidence of non-ST-elevation
+myocardial infarction (NSTEMI). Hemodynamics and volume status were
+monitored serially throughout the admission. Clinical course was complicated
+by hematoma secondary to Heparin; offending agent was stopped. The patient
+received Lisinopril and Coreg for heart failure. The patient tolerated
+Glucophage well throughout the stay. The patient tolerated Zestril well
+throughout the stay. Empiric therapy with apixaban and Metoprolol Succinate
+for atrial fibrillation. Patient remained hemodynamically stable on this
+regimen at the time of discharge.
+
+# Dual Antiplatelet Therapy:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+Serum levels and clinical response to Metoprolol Tartrate were monitored
+closely. After stabilization, Glucophage was restarted. Empiric therapy with
+Aspirin and clopidogrel for coronary artery disease. Combination therapy
+with Zestril and carvedilol for heart failure. Regimen was transitioned to
+PO aspirin and Lipitor. Laboratory parameters trended favorably and
+outpatient monitoring was scheduled.
+
+# Hypertension / Lipid Management:
+Followed closely by the primary medical team with specialist input as
+needed. Regimen included clopidogrel 1 orally. Empiric therapy with senna
+and Docusate Sodium for constipation. Tolerated inpatient adjustments well
+and cleared for home transition.
+
+# Bowel Regimen:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. Patient received Ticagrelor One (1) twice daily for NSTEMI.
+Prior to discharge, Lopressor was resumed at baseline. After stabilization,
+metformin was restarted. Concurrent administration of Senna and Colace for
+constipation. Symptoms gradually improved prior to discharge with outpatient
+follow-up arranged.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. ACE inhibitor 5 mg PO QD
+2. Amlodipine 10 mg oral DAILY
+3. Atorvastatin 40 mg PO DAILY
+4. Metformin HCl
+5. Omeprazole 20 mg DAILY
+6. Acetylsalicylic Acid 325 mg Tablet, Chewable DAILY
+
+Discharge Medications:
+1. Acetylsalicylic Acid 81 mg Tablet, Chewable Sig: One (1) Tablet, Chewable PO DAILY (Daily).
+Disp:*20 Tablet, Chewable(s)* Refills:*3*
+2. Zestril 40 mg Tablet Sig: Two (2) Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*2*
+3. Pantoprazole 40 mg Tablet, Delayed Release Sig: 40 mg Tablet, Delayed Release PO DAILY (Daily).
+Disp:*60 Tablet(s)* Refills:*1*
+4. Toprol XL 25 mg Tablet Extended Release 24 hr Sig: Half (0.5) PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*0*
+5. Nitro 0.2 mg/hr Tablet, Sublingual Sig: 1 SL Q5MIN:PRN for acute coronary syndrome.
+Disp:*14 Tablet(s)* Refills:*0*
+6. Atorvastatin 20 mg Tablet Sig: 1 Tablet PO DAILY (Daily) for hypercholesterolemia for 30 days.
+Disp:*20 Tablet(s)* Refills:*1*
+7. Docusate Sodium 100 mg Capsule Sig: 1 PO DAILY (Daily).
+Disp:*90 Capsule(s)* Refills:*3*
+8. Plavix 600 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*0*
+
+Discharge Disposition:
+Home
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Non-ST elevation myocardial infarction (NSTEMI)
+
+Secondary Diagnoses:
+Coronary artery disease s/p PCI
+Hypertension
+Hyperlipidemia
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Out of Bed with assistance to chair or wheelchair.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 8606**], you were admitted to [**Hospital1
+18**] for non-ST-elevation myocardial infarction (NSTEMI). Your condition
+improved with medical management and you are now ready for discharge.
+Continue Omeprazole without interruption. Please continue taking Lopressor
+as directed. Your dose of Brilinta was adjusted during this admission.
+Please seek immediate medical attention if you experience worsening
+shortness of breath, chest pain, dizziness, fever, new rash, or unusual
+bleeding. Bring an updated list of all medications to every outpatient
+clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 9122**], MD Phone:[**Telephone/Fax (1) 5197**] Date/Time:[**2142-9-28**] 11:00
+
+
+                             [**First Name8 (NamePattern2) 923**] [**Last Name (NamePattern1) 2206**] MD [**MD Number(2) 1511**]
+
+Completed by:[**2142-9-25**]

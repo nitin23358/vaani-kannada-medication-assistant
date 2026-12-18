@@ -1,0 +1,195 @@
+Admission Date:  [**2142-4-6**]              Discharge Date:   [**2142-4-11**]
+
+Date of Birth:   [**2086-9-2**]             Sex:   M
+
+Service: SURGERY
+
+Allergies:
+Sulfa (Sulfonamides) (Rash)
+
+Attending:[**First Name3 (LF) 8273**]
+Chief Complaint:
+Fevers and leg swelling
+
+Major Surgical or Invasive Procedure:
+PICC line placement
+
+History of Present Illness:
+56 yo male with PMH significant for Hyperlipidemia, Venous stasis, and
+Hypertension who presented to the [**Hospital1 22**] ED with fevers and leg
+swelling consistent with lower extremity cellulitis and MRSA abscess.
+Symptoms began 4 days prior to admission and progressively worsened. In the
+ED, initial vital signs were notable for T 98.9, BP 96/66, HR 123, RR 20, O2
+sat 93% on 4L NC. Prior to arrival, the patient developed thrombocytopenia
+induced by linezolid, which was promptly discontinued. Administered Vancocin
+for healthcare-associated pneumonia. Therapy was initiated with
+piperacillin-tazobactam 4.5 g IV q8h for pneumonia. On review of systems,
+the patient denied chest trauma, hemoptysis, or focal visual changes.
+Patient was admitted to the medical floor for further evaluation and
+management.
+
+Past Medical History:
+1. Venous stasis
+2. Hyperlipidemia
+3. Hypertension
+4. Peripheral neuropathy
+5. Type 2 diabetes mellitus
+
+Social History:
+Independent at baseline; lives in single-family home. Remote tobacco
+history, no current EtOH or drug use.
+
+Family History:
+Mother with breast cancer; brother with hypertension and hyperlipidemia.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 100.4 BP 140/86 HR 59 RR 20 O2 sat 99% on RA
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: 2+ pitting edema to mid-shins bilaterally, warm.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.7 BP 111/67 HR 81 RR 15 O2 sat 97% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2142-4-6**] 06:45AM BLOOD WBC-14.1* RBC-4.03 Hgb-12.1 Hct-36.5 MCV-85 MCH-28.3 MCHC-34.6 RDW-13.1 Plt Ct-312
+[**2142-4-6**] 06:50AM BLOOD Glucose-102 UreaN-23* Creat-2.0* Na-137 K-4.6 Cl-99 HCO3-27 AnGap-11
+[**2142-4-11**] 06:15AM BLOOD WBC-9.9 Hgb-12.1 Plt Ct-312 Creat-1.5 K-4.6
+
+IMAGING:
+Right Foot X-ray: Soft tissue swelling; no cortical erosion or gas to suggest acute osteomyelitis.
+
+MICROBIOLOGY:
+Wound culture: Methicillin-resistant Staphylococcus aureus (MRSA) sensitive to daptomycin and linezolid.
+
+Brief Hospital Course:
+56 yo male admitted to the SURGERY service with lower extremity cellulitis
+and MRSA abscess.
+
+# Soft Tissue Infection / Cellulitis:
+Patient presented with clinical and laboratory evidence of lower extremity
+cellulitis and MRSA abscess. Hemodynamics and volume status were monitored
+serially throughout the admission. Regimen included clindamycin 900 mg q8h
+for anaerobic infection. The patient received ACE inhibitor and carvedilol
+for heart failure. Home acetaminophen was continued without complication.
+Prior to discharge, Lisinopril was resumed at baseline. Serum levels and
+clinical response to Piperacillin-Tazobactam were monitored closely. After
+stabilization, Cephalexin was restarted. Combination therapy with Metformin
+and Lantus for type 2 diabetes mellitus. Empiric therapy with Aspirin and
+Clopidogrel for coronary artery disease. Patient remained hemodynamically
+stable on this regimen at the time of discharge.
+
+# Antimicrobial De-escalation & Nephrotoxicity:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+The patient subsequently developed acute kidney injury induced by Vancomycin; offending agent was stopped.
+Patient received Cephalexin for urinary tract infection. During the
+hospitalization, daptomycin was temporarily held. After stabilization,
+Vancocin was restarted. Laboratory parameters trended favorably and
+outpatient monitoring was scheduled.
+
+# Glycemic Control:
+Followed closely by the primary medical team with specialist input as
+needed. Clinical course was complicated by Clostridium difficile colitis
+secondary to clindamycin, which was promptly discontinued. Patient received
+daptomycin for osteomyelitis. Therapy was initiated with oxycodone 5 mg for
+7 days. After stabilization, Lantus was restarted. Home Cephalexin was
+continued without complication. Empiric therapy with Vancomycin and Maxipime
+for healthcare-associated pneumonia. Tolerated inpatient adjustments well
+and cleared for home transition.
+
+# Pain Management:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. Patient received Zyvox One (1) PO BID for MRSA pneumonia.
+During the hospitalization, ACE inhibitor was temporarily held. Prior to
+discharge, acetylsalicylic acid was resumed at baseline. Concurrent
+administration of amlodipine and ACE inhibitor for hypertension. Symptoms
+gradually improved prior to discharge with outpatient follow-up arranged.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Miralax 17 g PO DAILY:PRN
+2. Acetaminophen 325 mg Q6H:PRN
+3. Insulin Glargine 30 units Subcutaneous DAILY
+4. Folic Acid 1 mg DAILY
+5. Lipitor 20 mg QPM
+6. Lisinopril 20 mg DAILY
+7. Metformin 1000 mg DAILY
+8. Gabapentin 600 mg PO TID
+9. Acetylsalicylic Acid 81 mg DAILY
+
+Discharge Medications:
+1. Insulin Glargine 100 unit/mL Solution Sig: 15 units Subcutaneous QHS (at bedtime).
+Disp:*20 mL* Refills:*2*
+2. Doxycycline 100 mg Tablet Sig: One (1) Tablet PO BID (2 times a day).
+Disp:*20 Tablet(s)* Refills:*0*
+3. Daptomycin 350 mg Injection Sig: 6 mg/kg IV Q24H (every 24 hours).
+Disp:*30 Vial(s)* Refills:*3*
+4. Gabapentin 300 mg Capsule Sig: 1 Capsule PO TID (3 times a day).
+Disp:*14 Capsule(s)* Refills:*2*
+5. Aspirin 81 mg Tablet, Chewable Sig: One (1) PO DAILY (Daily).
+Disp:*90 Tablet, Chewable(s)* Refills:*1*
+6. Tylenol 325 mg Tablet Sig: 650 mg Tablet PO Q6H:PRN.
+Disp:*90 Tablet(s)* Refills:*1*
+7. Atorvastatin 40 mg Tablet Sig: 1 Tablet PO QPM (once a day (in the evening)).
+Disp:*14 Tablet(s)* Refills:*3*
+8. Linezolid 600 mg Tablet Sig: 1 Tablet IV Q12H (every 12 hours).
+Disp:*60 Tablet(s)* Refills:*1*
+9. Norvasc 5 mg Tablet Sig: One (1) Tablet PO DAILY (Daily) for blood pressure control.
+Disp:*90 Tablet(s)* Refills:*3*
+10. Zestril 5 mg tablet Sig: One (1) tablet PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*2*
+11. Levothyroxine 50 mcg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*1*
+12. Furosemide 40 mg Tablet Sig: 2 Tablet PO DAILY (Daily).
+Disp:*60 Tablet(s)* Refills:*2*
+
+Discharge Disposition:
+Home With Service
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Lower extremity cellulitis complicated by MRSA soft tissue infection
+
+Secondary Diagnoses:
+Vancomycin-induced acute kidney injury
+Type 2 diabetes mellitus
+Venous insufficiency
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 8023**], you were admitted to [**Hospital1
+18**] for lower extremity cellulitis and MRSA abscess. Your condition
+improved with medical management and you are now ready for discharge.
+Continue Insulin Glargine without interruption. Continue doxycycline without
+interruption. Please seek immediate medical attention if you experience
+worsening shortness of breath, chest pain, dizziness, fever, new rash, or
+unusual bleeding. Bring an updated list of all medications to every
+outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 7150**], MD Phone:[**Telephone/Fax (1) 3164**] Date/Time:[**2142-4-18**] 9:00
+
+
+                             [**First Name8 (NamePattern2) 498**] [**Last Name (NamePattern1) 1049**] MD [**MD Number(2) 6730**]
+
+Completed by:[**2142-4-11**]

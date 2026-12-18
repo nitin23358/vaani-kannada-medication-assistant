@@ -1,0 +1,188 @@
+Admission Date:  [**2156-8-3**]              Discharge Date:   [**2156-8-13**]
+
+Date of Birth:   [**2102-3-3**]             Sex:   M
+
+Service: HEPATOLOGY
+
+Allergies:
+Penicillins (Hives / Rash)
+
+Attending:[**First Name3 (LF) 6367**]
+Chief Complaint:
+Worsening ascites and jaundice
+
+Major Surgical or Invasive Procedure:
+Large-volume diagnostic and therapeutic paracentesis
+
+History of Present Illness:
+54 yo male with PMH significant for Esophageal varices, Chronic hepatitis C,
+and Alcoholic cirrhosis who presented to the [**Hospital1 85**] ED with
+confusion, asterixis, and abdominal distension consistent with decompensated
+cirrhosis with hepatic encephalopathy. Symptoms began 2 days prior to
+admission and progressively worsened. In the ED, initial vital signs were
+notable for T 99.7, BP 130/78, HR 75, RR 23, O2 sat 89% on 2L NC. On
+presentation, the patient was noted to have hyponatremia attributed to
+loop diuretic, which was promptly discontinued. Patient received lactulose
+for hepatic encephalopathy. Regimen included Rifaximin 550 mg PO twice daily
+for encephalopathy prophylaxis. Prior to presentation, the patient had taken
+Lactulose earlier that morning. On review of systems, the patient denied
+chest trauma, hemoptysis, or focal visual changes. Patient was admitted to
+the medical floor for further evaluation and management.
+
+Past Medical History:
+1. Alcoholic cirrhosis
+2. Hyponatremia
+3. Esophageal varices
+4. Portal hypertension
+5. Ascites
+
+Social History:
+Resides in assisted living facility. Denies tobacco, alcohol, or illicit
+substance use.
+
+Family History:
+Mother with breast cancer; brother with hypertension and hyperlipidemia.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 97.8 BP 170/80 HR 102 RR 19 O2 sat 99% on RA
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Distended with shifting dullness, mildly tender in RUQ, normoactive bowel sounds.
+Ext: 2+ pitting edema to mid-shins bilaterally, warm.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.3 BP 138/79 HR 86 RR 16 O2 sat 97% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2156-8-3**] 06:17AM BLOOD WBC-8.8 RBC-3.53 Hgb-10.6* Hct-31.9* MCV-92 MCH-27.8 MCHC-32.4 RDW-14.6 Plt Ct-276
+[**2156-8-3**] 06:10AM BLOOD Glucose-185* UreaN-19 Creat-1.3* Na-140 K-4.7 Cl-102 HCO3-20 AnGap-18
+[**2156-8-13**] 06:15AM BLOOD WBC-6.2 Hgb-10.6 Plt Ct-276 Creat-1.0 K-4.7
+
+IMAGING:
+RUQ Ultrasound: Cirrhotic liver morphology, moderate-to-large ascites, patent portal vein.
+
+MICROBIOLOGY:
+Ascitic fluid cell count: 95 PMNs/mm3 (negative for SBP); fluid culture negative.
+
+Brief Hospital Course:
+54 yo male admitted to the HEPATOLOGY service with decompensated cirrhosis
+with hepatic encephalopathy.
+
+# Hepatic Encephalopathy:
+Patient presented with clinical and laboratory evidence of decompensated
+cirrhosis with hepatic encephalopathy. Hemodynamics and volume status were
+monitored serially throughout the admission. Regimen included spironolactone
+1 PO daily for HFrEF. Empiric therapy with Furosemide and metoprolol for
+heart failure. Home rifaximin was continued without complication. During the
+hospitalization, Lactulose was temporarily held. Serum levels and clinical
+response to lactulose were monitored closely. Tolerated inpatient
+adjustments well and cleared for home transition.
+
+# Ascites / Diuretic Management:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. Clinical course was complicated by bradycardia induced by
+propranolol; offending agent was stopped. Regimen included loop diuretic
+80 mg IV daily. During hospitalization, the patient experienced
+injection site discomfort secondary to Thiamine; offending agent was stopped.
+The patient tolerated Aldactone well throughout the stay. Prior to
+discharge, Furosemide was resumed at baseline. Symptoms gradually improved
+prior to discharge with outpatient follow-up arranged.
+
+# Variceal Prophylaxis:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. During hospitalization, the patient experienced
+excessive diarrhea secondary to lactulose, which was promptly discontinued.
+Patient was treated with Rocephin 1 g for spontaneous bacterial peritonitis.
+Home Rifaximin was continued without complication. After stabilization,
+Propranolol was restarted. Patient remained hemodynamically stable on this
+regimen at the time of discharge.
+
+# Nutrition & Thiamine:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+Patient was treated with Inderal for thyroid storm. Home furosemide was
+continued without complication. Prior to discharge, Xifaxan was resumed at
+baseline. Laboratory parameters trended favorably and outpatient monitoring
+was scheduled.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+1. Vitamin B1 100 mg DAILY
+2. Furosemide 40 mg Tablet PO DAILY
+3. Lactulose 10 g/15 mL PO Q6H
+4. Omeprazole 20 mg Capsule, Delayed Release PO DAILY
+5. Folic Acid 1 mg PO DAILY
+6. Propranolol 40 mg 20 mg IV Q6H
+7. Xifaxan 550 mg PO BID
+8. Spironolactone Tablet 1 DAILY
+
+Discharge Medications:
+1. Docusate Sodium 100 mg Capsule Sig: 1 Capsule PO BID (2 times a day).
+Disp:*20 Capsule(s)* Refills:*3*
+2. Metoprolol 200 mg Tablet Sig: Half (0.5) Tablet PO DAILY (Daily) for hypertension.
+Disp:*60 Tablet(s)* Refills:*2*
+3. Aldactone 25 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*3*
+4. Vitamin B1 100 mg Tablet Sig: One (1) Tablet PO DAILY (Daily) for alcohol withdrawal.
+Disp:*30 Tablet(s)* Refills:*0*
+5. Furosemide 40 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*2*
+6. Folic Acid 1 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*1*
+7. Xifaxan 550 mg Tablet Sig: 1 Tablet PO BID (2 times a day).
+Disp:*14 Tablet(s)* Refills:*2*
+8. Propranolol 40 mg Tablet Sig: One (1) Tablet PO Q6H (every 6 hours).
+Disp:*60 Tablet(s)* Refills:*2*
+9. Multivitamin 1 tablet Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*3*
+10. Lactulose 10 g/15 mL Syrup Sig: 30 mL PO TID (3 times a day) for constipation.
+Disp:*20 mL* Refills:*3*
+
+Discharge Disposition:
+Extended Care
+Facility:[**Hospital6 184**]
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Hepatic encephalopathy and decompensated cirrhosis
+
+Secondary Diagnoses:
+Diuretic-induced hyponatremia
+Ascites
+Esophageal varices
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - requires assistance or aid (walker or cane).
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 4529**], you were admitted to [**Hospital1
+18**] for decompensated cirrhosis with hepatic encephalopathy. Your
+condition improved with medical management and you are now ready for
+discharge. Please continue taking Thiamine as directed. Continue Lasix
+without interruption. Please seek immediate medical attention if you
+experience worsening shortness of breath, chest pain, dizziness, fever, new
+rash, or unusual bleeding. Bring an updated list of all medications to every
+outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 9523**], MD Phone:[**Telephone/Fax (1) 1634**] Date/Time:[**2156-8-20**] 14:00
+
+
+                             [**First Name8 (NamePattern2) 756**] [**Last Name (NamePattern1) 1840**] MD [**MD Number(2) 3966**]
+
+Completed by:[**2156-8-13**]

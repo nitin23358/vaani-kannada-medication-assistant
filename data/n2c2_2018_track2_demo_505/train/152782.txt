@@ -1,0 +1,188 @@
+Admission Date:  [**2145-2-7**]              Discharge Date:   [**2145-2-16**]
+
+Date of Birth:   [**2094-6-1**]             Sex:   F
+
+Service: MEDICINE
+
+Allergies:
+No Known Drug Allergies
+
+Attending:[**First Name3 (LF) 1456**]
+Chief Complaint:
+Intractable nausea, vomiting, and fever
+
+Major Surgical or Invasive Procedure:
+Port-a-cath access
+
+History of Present Illness:
+51 yo female with PMH significant for Hypertension, Deep vein thrombosis,
+and Chemotherapy-induced nausea who presented to the [**Hospital1 27**] ED
+with malaise and rigors consistent with febrile neutropenia. Symptoms began
+2 days prior to admission and progressively worsened. In the ED, initial
+vital signs were notable for T 101.8, BP 157/59, HR 72, RR 19, O2 sat 94% on
+2L NC. Admission was complicated by hyperglycemia attributed to
+Dexamethasone; offending agent was stopped. Patient received cefepime 1 g
+every 8 hours for febrile neutropenia. Regimen included vancomycin 1 g
+every 12 hours for sepsis. Prior to presentation, the patient had taken
+Vancocin earlier that morning. On review of systems, the patient denied
+chest trauma, hemoptysis, or focal visual changes. Patient was admitted to
+the medical floor for further evaluation and management.
+
+Past Medical History:
+1. Diffuse large B-cell lymphoma
+2. Hypertension
+3. Chemotherapy-induced nausea
+4. Deep vein thrombosis
+5. Breast adenocarcinoma
+
+Social History:
+Lives with partner. Reports daily alcohol intake (4-6 drinks/day); smokes 1
+ppd x 20 years. Denies IV drug use.
+
+Family History:
+Mother with breast cancer; brother with hypertension and hyperlipidemia.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 98.1 BP 158/77 HR 70 RR 22 O2 sat 98% on RA
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.5 BP 116/64 HR 80 RR 15 O2 sat 95% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2145-2-7**] 06:50AM BLOOD WBC-0.5* RBC-2.96 Hgb-8.9* Hct-26.8* MCV-83 MCH-30.2 MCHC-33.6 RDW-14.9 Plt Ct-172
+[**2145-2-7**] 06:23AM BLOOD Glucose-184* UreaN-15 Creat-1.0 Na-138 K-3.8 Cl-101 HCO3-22 AnGap-15
+[**2145-2-16**] 06:15AM BLOOD WBC-4.5 Hgb-8.9 Plt Ct-172 Creat-0.8 K-3.8
+
+IMAGING:
+CT Chest/Abdomen/Pelvis: No focal abscess or pneumonia; stable lymphadenopathy.
+
+MICROBIOLOGY:
+Blood cultures x2 (peripheral and port): No growth at 48 hours.
+
+Brief Hospital Course:
+51 yo female admitted to the MEDICINE service with febrile neutropenia.
+
+# Febrile Neutropenia:
+Patient presented with clinical and laboratory evidence of febrile
+neutropenia. Hemodynamics and volume status were monitored serially
+throughout the admission. Patient received Decadron 8 mg for airway edema.
+The patient received Lisinopril and Carvedilol for heart failure. Serum
+levels and clinical response to Fluconazole were monitored closely. After
+stabilization, Eliquis was restarted. Home Fluconazole was continued without
+complication. The patient tolerated docusate sodium well throughout the
+stay. Empiric therapy with lisinopril and Coreg for heart failure.
+Concurrent administration of Amlodipine and lisinopril for hypertension.
+Laboratory parameters trended favorably and outpatient monitoring was
+scheduled.
+
+# Antimicrobial Prophylaxis:
+Followed closely by the primary medical team with specialist input as
+needed. The patient subsequently developed rash secondary to Cefepime, prompting discontinuation.
+Patient received Fluconazole for fungal prophylaxis. After stabilization,
+Colace was restarted. Home Apixaban was continued without complication.
+Tolerated inpatient adjustments well and cleared for home transition.
+
+# Chemotherapy-Induced Nausea:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. Clinical course was complicated by transaminitis secondary
+to fluconazole, prompting discontinuation. Regimen included Filgrastim
+300 mcg daily for febrile neutropenia. Patient received Zovirax 800 mg. The
+patient tolerated docusate well throughout the stay. Home Acyclovir was
+continued without complication. Serum levels and clinical response to
+Lisinopril were monitored closely. Symptoms gradually improved prior to
+discharge with outpatient follow-up arranged.
+
+# Anticoagulation:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. Regimen included Ondansetron 4 mg PO q6h PRN for nausea.
+Administered 0.9% Sodium Chloride for hypotension. During the
+hospitalization, Filgrastim was temporarily held. The patient tolerated
+lisinopril well throughout the stay. Patient remained hemodynamically stable
+on this regimen at the time of discharge.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Ondansetron 4 mg Q8H:PRN
+2. Diflucan 400 mg Tablet PO DAILY
+3. Prilosec 20 mg
+4. Norvasc 5 mg DAILY
+5. Acyclovir 400 mg PO
+6. Dexamethasone 8 mg IV
+7. Eliquis 5 mg oral BID
+8. Lisinopril 5 mg PO QD
+
+Discharge Medications:
+1. Apixaban 5 mg Tablet Sig: 1 Tablet PO BID (2 times a day) for pulmonary embolism.
+Disp:*30 Tablet(s)* Refills:*0*
+2. Omeprazole 40 mg Capsule, Delayed Release Sig: 1 PO BID (2 times a day).
+Disp:*14 Capsule(s)* Refills:*3*
+3. Miralax 17 g Powder Packet Sig: 17 g PO DAILY (Daily) for 14 days.
+Disp:*14 Packet(s)* Refills:*2*
+4. Acyclovir 800 mg Tablet Sig: One (1) Tablet PO BID (2 times a day).
+Disp:*90 Tablet(s)* Refills:*1*
+5. Zofran 4 mg Tablet Sig: 4 mg Tablet PO Q8H:PRN for nausea.
+Disp:*14 Tablet(s)* Refills:*0*
+6. Levothyroxine 75 mcg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*0*
+7. Decadron 6 mg Tablet Sig: 4 mg Tablet IV Q6H (every 6 hours).
+Disp:*20 Tablet(s)* Refills:*1*
+8. Lisinopril 20 mg tablet Sig: 1 tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*3*
+9. Levaquin 500 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*3*
+10. Colace 100 mg Capsule Sig: One (1) Capsule PO DAILY (Daily).
+Disp:*20 Capsule(s)* Refills:*2*
+11. Fluconazole 100 mg Tablet Sig: One (1) Tablet PO DAILY (Daily) for fungal prophylaxis.
+Disp:*30 Tablet(s)* Refills:*2*
+
+Discharge Disposition:
+Home With Service
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Febrile neutropenia
+
+Secondary Diagnoses:
+Oral candidiasis
+Antifungal-associated transaminitis
+DVT
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - requires assistance or aid (walker or cane).
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 5545**], you were admitted to [**Hospital1
+18**] for febrile neutropenia. Your condition improved with medical
+management and you are now ready for discharge. Please seek immediate
+medical attention if you experience worsening shortness of breath, chest
+pain, dizziness, fever, new rash, or unusual bleeding. Bring an updated list
+of all medications to every outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 2558**], MD Phone:[**Telephone/Fax (1) 1195**] Date/Time:[**2145-2-23**] 11:00
+
+
+                             [**First Name8 (NamePattern2) 465**] [**Last Name (NamePattern1) 7673**] MD [**MD Number(2) 7109**]
+
+Completed by:[**2145-2-16**]

@@ -1,0 +1,194 @@
+Admission Date:  [**2180-8-20**]              Discharge Date:   [**2180-8-28**]
+
+Date of Birth:   [**2143-1-26**]             Sex:   F
+
+Service: MEDICINE
+
+Allergies:
+Iodine; Iodine Containing - Contrast Media (Anaphylaxis)
+
+Attending:[**First Name3 (LF) 1317**]
+Chief Complaint:
+Hematemesis and orthostasis
+
+Major Surgical or Invasive Procedure:
+Esophagogastroduodenoscopy (EGD) with epinephrine injection and hemoclip
+
+History of Present Illness:
+37 yo female with PMH significant for Osteoarthritis, Hyperlipidemia, and
+Hypertension who presented to the [**Hospital1 59**] ED with hematemesis and
+orthostasis consistent with acute upper gastrointestinal hemorrhage.
+Symptoms began 1 days prior to admission and progressively worsened. In the
+ED, initial vital signs were notable for T 101.1, BP 92/94, HR 96, RR 25, O2
+sat 97% on 2L NC. Prior to arrival, the patient developed peptic ulcer
+attributed to Ibuprofen; offending agent was stopped. Therapy was initiated
+with Protonix 40 mg PO q12h. Administered NS for dehydration. Outpatient
+records noted recent adherence to Metoprolol Succinate. Outpatient records
+noted recent adherence to Metoprolol Succinate. Outpatient records noted
+recent adherence to Protonix. Home Aspirin was last taken the evening before
+admission. On review of systems, the patient denied chest trauma,
+hemoptysis, or focal visual changes. Patient was admitted to the medical
+floor for further evaluation and management.
+
+Past Medical History:
+1. Hypertension
+2. Osteoarthritis
+3. History of peptic ulcer
+4. Coronary artery disease
+5. GERD
+
+Social History:
+Lives with daughter who assists with medications. Active 1/2 pack per day
+smoker (30 pack-years). Denies alcohol or recreational drugs.
+
+Family History:
+Sister with rheumatoid arthritis; father with coronary artery disease s/p
+CABG.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 98.1 BP 132/81 HR 111 RR 20 O2 sat 95% on RA
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Distended with shifting dullness, mildly tender in RUQ, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.6 BP 110/68 HR 83 RR 18 O2 sat 95% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2180-8-20**] 06:30AM BLOOD WBC-10.1 RBC-2.38 Hgb-7.1* Hct-21.6* MCV-92 MCH-31.4 MCHC-34.1 RDW-13.3 Plt Ct-325
+[**2180-8-20**] 06:13AM BLOOD Glucose-193* UreaN-11 Creat-1.0 Na-140 K-4.1 Cl-102 HCO3-21 AnGap-17
+[**2180-8-28**] 06:15AM BLOOD WBC-7.0 Hgb-8.5 Plt Ct-325 Creat-0.8 K-4.1
+
+IMAGING:
+EGD: Clean-based 1.2 cm antral ulcer with stigmata of recent bleeding; two hemoclips placed.
+
+MICROBIOLOGY:
+H. pylori stool antigen: Negative.
+
+Brief Hospital Course:
+37 yo female admitted to the MEDICINE service with acute upper
+gastrointestinal hemorrhage.
+
+# Upper Gastrointestinal Bleeding:
+Patient presented with clinical and laboratory evidence of acute upper
+gastrointestinal hemorrhage. Hemodynamics and volume status were monitored
+serially throughout the admission. Therapy was initiated with Prilosec 40 mg
+BID. Empiric therapy with aspirin and Plavix for coronary artery disease.
+After stabilization, lisinopril was restarted. Prior to discharge, Tylenol
+was resumed at baseline. Serum levels and clinical response to ondansetron
+were monitored closely. Regimen was transitioned to orally Zestril and
+metoprolol. Tolerated inpatient adjustments well and cleared for home
+transition.
+
+# Acute Blood Loss Anemia:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. Clinical course was complicated by melena induced by
+aspirin 81 mg, which was promptly discontinued. Patient was treated with
+Pantoprazole 40 mg IV q12h. Serum levels and clinical response to MVI were
+monitored closely. Prior to discharge, Toprol XL was resumed at baseline.
+Home Zestril was continued without complication. Regimen was transitioned to
+PO Senna and Docusate Sodium. Symptoms gradually improved prior to discharge
+with outpatient follow-up arranged.
+
+# Antithrombotic / NSAID Cessation:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. Clinical course was complicated by gastrointestinal bleeding
+induced by NSAID, which was promptly discontinued. Therapy was initiated
+with ondansetron 8 mg IV q8h PRN for chemotherapy-induced nausea. Regimen
+included 0.9% Sodium Chloride 0.9 % x1 for dehydration. During the
+hospitalization, Normal Saline was temporarily held. Patient remained
+hemodynamically stable on this regimen at the time of discharge.
+
+# Ulcer Healing:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+Therapy was initiated with Acetaminophen 1000 mg q6h PRN for
+musculoskeletal pain. Home Colace was continued without complication.
+Concurrent administration of ACE inhibitor and Coreg for heart failure.
+Laboratory parameters trended favorably and outpatient monitoring was
+scheduled.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Aspirin 81 mg DAILY
+2. Furosemide Tablet Two (2) PO BID
+3. Omeprazole Capsule, Delayed Release One (1) PO BID
+4. Plavix 600 mg PO DAILY
+5. Motrin 400 mg Tablet TID
+6. Atorvastatin 20 mg PO QPM
+7. Toprol XL 50 mg Tablet oral DAILY
+8. Lisinopril 10 mg DAILY
+
+Discharge Medications:
+1. MVI 1 tablet Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*1*
+2. Lisinopril 10 mg Tablet Sig: Two (2) Tablet PO DAILY (Daily) for heart failure.
+Disp:*90 Tablet(s)* Refills:*1*
+3. Potassium Chloride 10 mEq Tablet Extended Release Sig: Two (2) Tablet Extended Release PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*1*
+4. Folate 1 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*0*
+5. Senokot 8.6 mg Tablet Sig: One (1) Tablet PO QHS (at bedtime) as needed.
+Disp:*30 Tablet(s)* Refills:*2*
+6. Statin 80 mg Tablet Sig: 1 Tablet PO QPM (once a day (in the evening)) for hypercholesterolemia for 30 days.
+Disp:*60 Tablet(s)* Refills:*1*
+7. Miralax 17 g Powder Packet Sig: One (1) PO DAILY (Daily) for 30 days.
+Disp:*14 Packet(s)* Refills:*2*
+8. Metoprolol Succinate 25 mg Tablet Extended Release 24 hr Sig: 1 PO DAILY (Daily).
+Disp:*60 Tablet(s)* Refills:*1*
+9. Pantoprazole 40 mg Tablet, Delayed Release Sig: 40 mg Tablet, Delayed Release PO DAILY (Daily).
+Disp:*60 Tablet(s)* Refills:*0*
+10. Acetaminophen 650 mg Tablet Sig: One (1) Tablet PO Q6H:PRN.
+Disp:*90 Tablet(s)* Refills:*1*
+11. Docusate 100 mg Capsule Sig: 1 Capsule PO DAILY (Daily).
+Disp:*90 Capsule(s)* Refills:*2*
+12. Levothyroxine 75 mcg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*3*
+
+Discharge Disposition:
+Home
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Upper gastrointestinal bleed secondary to NSAID-induced gastric ulcer
+
+Secondary Diagnoses:
+Acute blood loss anemia
+NSAID-associated gastritis
+Hypertension
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 2168**], you were admitted to [**Hospital1
+18**] for acute upper gastrointestinal hemorrhage. Your condition improved
+with medical management and you are now ready for discharge. Please seek
+immediate medical attention if you experience worsening shortness of breath,
+chest pain, dizziness, fever, new rash, or unusual bleeding. Bring an
+updated list of all medications to every outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 5714**], MD Phone:[**Telephone/Fax (1) 3136**] Date/Time:[**2180-8-28**] 10:00
+
+
+                             [**First Name8 (NamePattern2) 665**] [**Last Name (NamePattern1) 6939**] MD [**MD Number(2) 6404**]
+
+Completed by:[**2180-8-28**]

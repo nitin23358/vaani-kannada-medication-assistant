@@ -1,0 +1,53 @@
+{
+  "policy": "A message is spoken to patients only when state is approved with clinical and Kannada review digests. Research drafts are shown, labeled, only when CM_AUDIO_MODE=research.",
+  "messages": [
+    {
+      "id": "access-complete-course",
+      "version": "2-research-draft",
+      "state": "research_draft",
+      "scope": ["Access"],
+      "english": "This is an antibiotic from the WHO Access group. Take it exactly as prescribed and finish the full course, even if you feel better. Do not share it or keep leftover tablets for later.",
+      "kannada": "ಇದು ಆಂಟಿಬಯಾಟಿಕ್ ಔಷಧ. ವೈದ್ಯರು ಹೇಳಿದಂತೆಯೇ ತೆಗೆದುಕೊಳ್ಳಿ. ಹುಷಾರಾದರೂ ಪೂರ್ತಿ ಕೋರ್ಸ್ ಮುಗಿಸಿ. ಬೇರೆಯವರಿಗೆ ಕೊಡಬೇಡಿ, ಉಳಿದ ಮಾತ್ರೆಗಳನ್ನು ನಂತರಕ್ಕೆ ಇಟ್ಟುಕೊಳ್ಳಬೇಡಿ.",
+      "source": "NCDC 'What can the community do for AMR containment' (2024) https://ncdc.mohfw.gov.in/wp-content/uploads/2024/04/What-can-the-community-do-for-AMR-containment.pdf; ICMR Treatment Guidelines for Antimicrobial Use in Common Syndromes (2019); WHO AWaRe Antibiotic Book (2022).",
+      "expires": null,
+      "clinical_review": null,
+      "kannada_review": null
+    },
+    {
+      "id": "watch-prescription-only",
+      "version": "2-research-draft",
+      "state": "research_draft",
+      "scope": ["Watch"],
+      "english": "This is a WHO Watch group antibiotic with a higher risk of resistance. Use it only with a doctor's prescription. Never self-medicate or share it, and finish the full course.",
+      "kannada": "ಇದು ಹೆಚ್ಚು ಎಚ್ಚರಿಕೆ ಬೇಕಾದ ಆಂಟಿಬಯಾಟಿಕ್. ಇದರ ವಿರುದ್ಧ ರೋಗಾಣುಗಳು ಪ್ರತಿರೋಧ ಬೆಳೆಸುವ ಅಪಾಯ ಹೆಚ್ಚು. ವೈದ್ಯರ ಚೀಟಿ ಇದ್ದಾಗ ಮಾತ್ರ ಬಳಸಿ. ನೀವಾಗಿಯೇ ತೆಗೆದುಕೊಳ್ಳಬೇಡಿ, ಬೇರೆಯವರಿಗೆ ಕೊಡಬೇಡಿ. ಪೂರ್ತಿ ಕೋರ್ಸ್ ಮುಗಿಸಿ.",
+      "source": "NCDC 'What can the community do for AMR containment' (2024) https://ncdc.mohfw.gov.in/wp-content/uploads/2024/04/What-can-the-community-do-for-AMR-containment.pdf; ICMR Treatment Guidelines for Antimicrobial Use in Common Syndromes (2019); WHO AWaRe Antibiotic Book (2022).",
+      "expires": null,
+      "clinical_review": null,
+      "kannada_review": null
+    },
+    {
+      "id": "reserve-last-resort",
+      "version": "2-research-draft",
+      "state": "research_draft",
+      "scope": ["Reserve"],
+      "english": "This is a WHO Reserve group, last-resort antibiotic. Use it only under close medical supervision, exactly as prescribed, and tell your doctor at once about any side effects.",
+      "kannada": "ಇದು ಕೊನೆಯ ಆಯ್ಕೆಯಾಗಿ ಬಳಸುವ ಆಂಟಿಬಯಾಟಿಕ್. ವೈದ್ಯರ ನಿಗಾದಲ್ಲಿ, ಹೇಳಿದಂತೆಯೇ ಮಾತ್ರ ಬಳಸಿ. ಯಾವುದೇ ತೊಂದರೆ ಕಂಡರೆ ತಕ್ಷಣ ವೈದ್ಯರಿಗೆ ತಿಳಿಸಿ.",
+      "source": "ICMR Treatment Guidelines for Antimicrobial Use in Common Syndromes (2019); WHO AWaRe Antibiotic Book (2022); NCDC National Action Plan on AMR.",
+      "expires": null,
+      "clinical_review": null,
+      "kannada_review": null
+    },
+    {
+      "id": "do-not-share",
+      "version": "1-draft",
+      "state": "draft",
+      "scope": ["Access", "Watch", "Reserve"],
+      "english": "Do not share your antibiotics with anyone else.",
+      "kannada": "ನಿಮ್ಮ ಪ್ರತಿಜೀವಕ ಔಷಧವನ್ನು ಬೇರೆಯವರಿಗೆ ಕೊಡಬೇಡಿ.",
+      "source": "NCDC community AMR poster, page 1, item 4. https://ncdc.mohfw.gov.in/wp-content/uploads/2024/04/What-can-the-community-do-for-AMR-containment.pdf",
+      "expires": null,
+      "clinical_review": null,
+      "kannada_review": null
+    }
+  ]
+}

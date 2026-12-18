@@ -1,0 +1,193 @@
+Admission Date:  [**2150-10-16**]              Discharge Date:   [**2150-10-26**]
+
+Date of Birth:   [**2092-5-18**]             Sex:   M
+
+Service: MEDICINE
+
+Allergies:
+Morphine (Pruritus)
+
+Attending:[**First Name3 (LF) 2314**]
+Chief Complaint:
+Fever, productive cough, and shortness of breath
+
+Major Surgical or Invasive Procedure:
+Central venous catheter placement
+
+History of Present Illness:
+58 yo male with PMH significant for Chronic kidney disease, GERD, and
+Hypertension who presented to the [**Hospital1 12**] ED with fever and
+rigors consistent with healthcare-associated pneumonia. Symptoms began 1
+days prior to admission and progressively worsened. In the ED, initial vital
+signs were notable for T 101.5, BP 124/57, HR 117, RR 19, O2 sat 89% on 4L
+NC. On presentation, the patient was noted to have Red Man Syndrome
+secondary to Vancomycin, prompting discontinuation. Therapy was initiated
+with Vancomycin 1.5 g 1 g every 12 hours for cellulitis. Regimen included
+Maxipime 1 g IV q12h. On review of systems, the patient denied chest trauma,
+hemoptysis, or focal visual changes. Patient was admitted to the medical
+floor for further evaluation and management.
+
+Past Medical History:
+1. GERD
+2. COPD
+3. Type 2 diabetes mellitus
+4. Chronic kidney disease
+
+Social History:
+Lives with spouse; retired schoolteacher. Never smoked. Occasional glass of
+wine on weekends. Denies IVDU.
+
+Family History:
+Mother with breast cancer; brother with hypertension and hyperlipidemia.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 100.7 BP 135/90 HR 116 RR 20 O2 sat 95% on 2L NC
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Bibasilar crackles halfway up, mild expiratory wheezes.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.6 BP 122/78 HR 68 RR 15 O2 sat 97% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2150-10-16**] 06:16AM BLOOD WBC-15.5* RBC-4.15 Hgb-12.4 Hct-37.6 MCV-89 MCH-29.1 MCHC-34.1 RDW-13.9 Plt Ct-248
+[**2150-10-16**] 06:53AM BLOOD Glucose-123 UreaN-28* Creat-2.6* Na-135 K-4.4 Cl-100 HCO3-27 AnGap-8
+[**2150-10-26**] 06:15AM BLOOD WBC-10.8 Hgb-12.4 Plt Ct-248 Creat-2.0 K-4.4
+
+IMAGING:
+CXR: Dense right lower lobe consolidation with trace parapneumonic effusion.
+
+MICROBIOLOGY:
+Sputum culture: Methicillin-resistant Staphylococcus aureus (MRSA).
+Blood cultures x2: No growth.
+
+Brief Hospital Course:
+58 yo male admitted to the MEDICINE service with healthcare-associated
+pneumonia.
+
+# Pneumonia / Acute Hypoxemia:
+Patient presented with clinical and laboratory evidence of
+healthcare-associated pneumonia. Hemodynamics and volume status were
+monitored serially throughout the admission. Patient received Zithromax
+250 mg PO for community-acquired pneumonia. Combination therapy with
+albuterol and Ipratropium Bromide for COPD exacerbation. Patient received
+Albuterol Sulfate 2.5 mg/3 mL. The patient tolerated 0.9% Sodium Chloride
+well throughout the stay. Prior to discharge, statin was resumed at
+baseline. Serum levels and clinical response to 0.9% Sodium Chloride were
+monitored closely. Laboratory parameters trended favorably and outpatient
+monitoring was scheduled.
+
+# Antibiotic-Associated Nephrotoxicity:
+Followed closely by the primary medical team with specialist input as
+needed. Clinical course was complicated by acute kidney injury attributed to
+Vancocin 1 g, prompting discontinuation. Serum levels and clinical response
+to Normal Saline were monitored closely. Serum levels and clinical response
+to omeprazole were monitored closely. After stabilization, Doxycycline was
+restarted. Tolerated inpatient adjustments well and cleared for home
+transition.
+
+# Chronic Obstructive Pulmonary Disease:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. The patient subsequently developed diarrhea induced by
+Zosyn; offending agent was stopped. The patient tolerated Zosyn well
+throughout the stay. Combination therapy with Rocephin and azithromycin for
+community-acquired pneumonia. Regimen was transitioned to inhalation
+Albuterol and Ipratropium Bromide. Symptoms gradually improved prior to
+discharge with outpatient follow-up arranged.
+
+# VTE Prophylaxis:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. During hospitalization, the patient experienced QTc prolongation
+attributed to Azithromycin; offending agent was stopped. Administered
+Rocephin for community-acquired pneumonia. The patient tolerated Tylenol
+well throughout the stay. Empiric therapy with Oxycodone HCl and
+Acetaminophen for post-operative pain. Hospital course was complicated by
+tachycardia precipitated by Albuterol Sulfate and Ipratropium, both of which were held.
+On clinical evaluation, the patient manifested gastrointestinal bleeding
+secondary to ASA and clopidogrel, both of which were held. The patient
+completed doxycycline and Amoxicillin-Clavulanate for 7 days. Patient
+remained hemodynamically stable on this regimen at the time of discharge.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+1. Omeprazole 40 mg Capsule, Delayed Release PO BID
+2. Lipitor 10 mg Tablet PO QPM
+3. Tiotropium Capsule, w/Inhalation Device One (1) Inhalation DAILY
+4. Metformin 850 mg oral DAILY
+5. Aspirin 325 mg Tablet, Delayed Release DAILY
+6. Albuterol 90 mcg/actuation HFA Aerosol Inhaler Q6H:PRN
+
+Discharge Medications:
+1. Sertraline 100 mg Tablet Sig: One (1) Tablet PO DAILY (Daily) for major depressive disorder.
+Disp:*20 Tablet(s)* Refills:*1*
+2. Albuterol Sulfate 90 mcg/actuation HFA Aerosol Inhaler Sig: 1 vial Inhalation Q6H:PRN for bronchospasm.
+Disp:*30 Inhaler(s)* Refills:*2*
+3. Statin 40 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*0*
+4. Acetaminophen 500 mg Tablet Sig: One (1) Tablet PO Q6H:PRN for pain.
+Disp:*30 Tablet(s)* Refills:*3*
+5. Doxycycline 100 mg Tablet Sig: One (1) Tablet PO Q12H for MRSA skin infection.
+Disp:*60 Tablet(s)* Refills:*3*
+6. Prilosec 20 mg Capsule, Delayed Release Sig: One (1) PO DAILY (Daily) for GERD.
+Disp:*20 Capsule(s)* Refills:*1*
+7. Loop Diuretic 80 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*3*
+8. Spiriva 18 mcg Capsule, w/Inhalation Device Sig: 1 Inhalation DAILY (Daily).
+Disp:*30 Capsule(s)* Refills:*2*
+9. Aspirin 81 mg Tablet, Delayed Release Sig: One (1) Tablet, Delayed Release PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*1*
+10. Amoxicillin-Clavulanate 875-125 mg Tablet Sig: 1 Tablet PO BID (2 times a day).
+Disp:*20 Tablet(s)* Refills:*3*
+
+Discharge Disposition:
+Rehab
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Healthcare-associated pneumonia
+
+Secondary Diagnoses:
+Acute hypoxemic respiratory failure
+Drug-induced acute kidney injury
+COPD
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 7570**], you were admitted to [**Hospital1
+18**] for healthcare-associated pneumonia. Your condition improved with
+medical management and you are now ready for discharge. Continue
+Albuterol Sulfate without interruption. Take Vancomycin 1.25 g. Your dose of
+Prilosec was adjusted during this admission. Do not resume Vancocin until
+cleared by your primary care physician. Do not resume Zithromax until
+cleared by your primary care physician. Take Amoxicillin-Clavulanate 1.
+Continue Tiotropium without interruption. Please seek immediate medical
+attention if you experience worsening shortness of breath, chest pain,
+dizziness, fever, new rash, or unusual bleeding. Bring an updated list of
+all medications to every outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 6674**], MD Phone:[**Telephone/Fax (1) 9544**] Date/Time:[**2150-10-28**] 13:00
+
+
+                             [**First Name8 (NamePattern2) 435**] [**Last Name (NamePattern1) 2851**] MD [**MD Number(2) 1864**]
+
+Completed by:[**2150-10-26**]

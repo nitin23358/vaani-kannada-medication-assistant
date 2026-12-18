@@ -1,0 +1,193 @@
+Admission Date:  [**2112-6-8**]              Discharge Date:   [**2112-6-15**]
+
+Date of Birth:   [**2054-5-9**]             Sex:   M
+
+Service: MEDICINE
+
+Allergies:
+Codeine (Nausea/Vomiting)
+
+Attending:[**First Name3 (LF) 3437**]
+Chief Complaint:
+Left calf swelling and shortness of breath
+
+Major Surgical or Invasive Procedure:
+CT pulmonary angiography
+
+History of Present Illness:
+58 yo male with PMH significant for Hypertension, Varicose veins, and
+Hyperlipidemia who presented to the [**Hospital1 25**] ED with acute
+pleuritic chest pain and dyspnea consistent with acute bilateral pulmonary
+embolism. Symptoms began 5 days prior to admission and progressively
+worsened. In the ED, initial vital signs were notable for T 98.5, BP 121/78,
+HR 84, RR 18, O2 sat 94% on 4L NC. Admission was complicated by
+injection site hematoma secondary to LMWH; offending agent was stopped.
+Patient received heparin 5000 units intravenously every 8 hours. Therapy was
+initiated with Lovenox 60 mg/0.6 mL subcutaneously every 12 hours. Prior to
+presentation, the patient had taken omeprazole earlier that morning. Prior
+to presentation, the patient had taken omeprazole earlier that morning. Home
+enoxaparin was last taken the evening before admission. On review of
+systems, the patient denied chest trauma, hemoptysis, or focal visual
+changes. Patient was admitted to the medical floor for further evaluation
+and management.
+
+Past Medical History:
+1. Hyperlipidemia
+2. Deep vein thrombosis
+3. Varicose veins
+4. Obesity
+5. Recent long-haul travel
+6. Hypertension
+
+Social History:
+Lives with partner. Reports daily alcohol intake (4-6 drinks/day); smokes 1
+ppd x 20 years. Denies IV drug use.
+
+Family History:
+Family history significant for stroke in father at age 72 and atrial
+fibrillation in sister.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 100.1 BP 158/89 HR 98 RR 24 O2 sat 95% on 2L NC
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Bibasilar crackles halfway up, mild expiratory wheezes.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.7 BP 112/80 HR 70 RR 18 O2 sat 99% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2112-6-8**] 06:45AM BLOOD WBC-9.9 RBC-4.63 Hgb-13.9 Hct-41.9 MCV-83 MCH-29.3 MCHC-32.7 RDW-12.8 Plt Ct-187
+[**2112-6-8**] 06:42AM BLOOD Glucose-142* UreaN-11 Creat-1.1 Na-137 K-3.9 Cl-100 HCO3-20 AnGap-17
+[**2112-6-15**] 06:15AM BLOOD WBC-6.9 Hgb-13.9 Plt Ct-187 Creat-0.8 K-3.9
+
+IMAGING:
+CTA Chest: Bilateral segmental pulmonary emboli without right ventricular strain.
+LE Duplex: Occlusive DVT in left popliteal vein.
+
+MICROBIOLOGY:
+No cultures ordered.
+
+Brief Hospital Course:
+58 yo male admitted to the MEDICINE service with acute bilateral pulmonary
+embolism.
+
+# Acute Pulmonary Embolism / DVT:
+Patient presented with clinical and laboratory evidence of acute bilateral
+pulmonary embolism. Hemodynamics and volume status were monitored serially
+throughout the admission. Administered Acetaminophen 650 mg IV for fever.
+The patient received Aspirin and ticagrelor for acute coronary syndrome.
+Home Eliquis was continued without complication. During hospitalization, the
+patient experienced melena attributed to Rivaroxaban; offending agent was stopped.
+Empiric therapy with Oxycodone and Acetaminophen for post-operative pain.
+Tolerated inpatient adjustments well and cleared for home transition.
+
+# Anticoagulation Therapy:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. Clinical course was complicated by thrombocytopenia
+secondary to Heparin, which was promptly discontinued. Therapy was initiated
+with Normal Saline 0.9 % x1 for hypotension. During the hospitalization,
+Prilosec was temporarily held. After stabilization, Atorvastatin was
+restarted. Serum levels and clinical response to rivaroxaban were monitored
+closely. Symptoms gradually improved prior to discharge with outpatient
+follow-up arranged.
+
+# Bleeding Monitoring:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. Patient received Apixaban 2.5 mg PO twice daily. Administered
+Heparin Sodium 1000 unit/mL subcutaneously q8h for VTE prophylaxis. The
+patient tolerated acetaminophen well throughout the stay. Home Eliquis was
+continued without complication. After stabilization, Tylenol was restarted.
+Patient remained hemodynamically stable on this regimen at the time of
+discharge.
+
+# Hypertension:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+The patient subsequently developed anemia secondary to rivaroxaban 1, prompting discontinuation.
+Patient received Lovenox One (1) every 12 hours for bridging anticoagulation.
+Prior to discharge, ACE inhibitor was resumed at baseline. Serum levels and
+clinical response to Prilosec were monitored closely. After stabilization,
+Xarelto was restarted. Combination therapy with Senna and docusate for
+constipation. Given One (1) of Metformin HCl or Omeprazole. Laboratory
+parameters trended favorably and outpatient monitoring was scheduled.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+1. Sertraline 100 mg DAILY
+2. Lisinopril 5 mg Tablet QD
+3. Aspirin 81 mg Tablet, Delayed Release
+4. MVI 1 tablet Tablet
+5. Lipitor 80 mg Tablet oral QPM
+6. Omeprazole 20 mg BID
+7. Levothyroxine Tablet 1 DAILY
+
+Discharge Medications:
+1. Docusate Sodium 100 mg Capsule Sig: 1 Capsule PO DAILY (Daily) for opioid prophylaxis.
+Disp:*90 Capsule(s)* Refills:*0*
+2. Apixaban 5 mg Tablet Sig: One (1) Tablet PO BID (2 times a day).
+Disp:*30 Tablet(s)* Refills:*0*
+3. Protonix 40 mg Tablet, Delayed Release Sig: 40 mg Tablet, Delayed Release PO DAILY (Daily).
+Disp:*60 Tablet(s)* Refills:*1*
+4. Omeprazole 20 mg Capsule, Delayed Release Sig: One (1) PO DAILY (Daily).
+Disp:*60 Capsule(s)* Refills:*1*
+5. Rivaroxaban 20 mg Tablet Sig: One (1) PO DAILY (Daily) for atrial fibrillation.
+Disp:*60 Tablet(s)* Refills:*0*
+6. Statin 80 mg Tablet Sig: 1 Tablet PO QPM (once a day (in the evening)).
+Disp:*20 Tablet(s)* Refills:*3*
+7. Lisinopril 20 mg Tablet Sig: Half (0.5) Tablet PO DAILY (Daily) for diabetic nephropathy.
+Disp:*20 Tablet(s)* Refills:*0*
+8. Acetaminophen 500 mg Tablet Sig: One (1) Tablet PO Q6H:PRN.
+Disp:*14 Tablet(s)* Refills:*3*
+9. Levothyroxine 100 mcg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*2*
+10. Neurontin 300 mg Capsule Sig: One (1) Capsule PO TID (3 times a day) for post-herpetic neuralgia.
+Disp:*20 Capsule(s)* Refills:*2*
+
+Discharge Disposition:
+Home With Service
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Acute bilateral pulmonary embolism
+
+Secondary Diagnoses:
+Left lower extremity DVT
+Anticoagulant-related epistaxis
+Hypertension
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Out of Bed with assistance to chair or wheelchair.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 1739**], you were admitted to [**Hospital1
+18**] for acute bilateral pulmonary embolism. Your condition improved with
+medical management and you are now ready for discharge. Do not resume
+Heparin until cleared by your primary care physician. Please seek immediate
+medical attention if you experience worsening shortness of breath, chest
+pain, dizziness, fever, new rash, or unusual bleeding. Bring an updated list
+of all medications to every outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 5677**], MD Phone:[**Telephone/Fax (1) 3090**] Date/Time:[**2112-6-22**] 10:00
+
+
+                             [**First Name8 (NamePattern2) 114**] [**Last Name (NamePattern1) 3991**] MD [**MD Number(2) 9553**]
+
+Completed by:[**2112-6-15**]

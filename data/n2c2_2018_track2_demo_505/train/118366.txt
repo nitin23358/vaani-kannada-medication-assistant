@@ -1,0 +1,197 @@
+Admission Date:  [**2191-1-18**]              Discharge Date:   [**2191-1-27**]
+
+Date of Birth:   [**2137-2-2**]             Sex:   M
+
+Service: MEDICINE
+
+Allergies:
+Penicillins (Hives / Rash)
+
+Attending:[**First Name3 (LF) 7488**]
+Chief Complaint:
+Fever and rigors
+
+Major Surgical or Invasive Procedure:
+Diagnostic bronchoscopy
+
+History of Present Illness:
+54 yo male with PMH significant for Type 2 diabetes mellitus, Chronic kidney
+disease, and COPD who presented to the [**Hospital1 20**] ED with hypoxia
+and worsening dyspnea consistent with healthcare-associated pneumonia.
+Symptoms began 5 days prior to admission and progressively worsened. In the
+ED, initial vital signs were notable for T 100.6, BP 120/62, HR 92, RR 18,
+O2 sat 97% on 4L NC. Administered Vancocin 125 mg intravenously
+every 12 hours for cellulitis. Administered cefepime 2 g IV every 8 hours
+for sepsis. Outpatient records noted recent adherence to Vancomycin.
+Outpatient records noted recent adherence to ACE inhibitor. Outpatient
+records noted recent adherence to acetylsalicylic acid. On review of
+systems, the patient denied chest trauma, hemoptysis, or focal visual
+changes. Patient was admitted to the medical floor for further evaluation
+and management.
+
+Past Medical History:
+1. COPD
+2. Coronary artery disease
+3. Chronic kidney disease
+4. GERD
+
+Social History:
+Lives with daughter who assists with medications. Active 1/2 pack per day
+smoker (30 pack-years). Denies alcohol or recreational drugs.
+
+Family History:
+Father with COPD; mother with hypothyroidism and osteoarthritis.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 97.8 BP 157/91 HR 116 RR 16 O2 sat 98% on RA
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Bibasilar crackles halfway up, mild expiratory wheezes.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.0 BP 113/77 HR 79 RR 18 O2 sat 95% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2191-1-18**] 06:10AM BLOOD WBC-15.2* RBC-3.65 Hgb-11.0* Hct-33.1* MCV-95 MCH-27.6 MCHC-32.8 RDW-14.7 Plt Ct-358
+[**2191-1-18**] 06:17AM BLOOD Glucose-179* UreaN-17 Creat-1.6* Na-135 K-4.2 Cl-103 HCO3-23 AnGap-9
+[**2191-1-27**] 06:15AM BLOOD WBC-10.6 Hgb-11.0 Plt Ct-358 Creat-1.2 K-4.2
+
+IMAGING:
+CXR: Dense right lower lobe consolidation with trace parapneumonic effusion.
+
+MICROBIOLOGY:
+Sputum culture: Methicillin-resistant Staphylococcus aureus (MRSA).
+Blood cultures x2: No growth.
+
+Brief Hospital Course:
+54 yo male admitted to the MEDICINE service with healthcare-associated
+pneumonia.
+
+# Pneumonia / Acute Hypoxemia:
+Patient presented with clinical and laboratory evidence of
+healthcare-associated pneumonia. Hemodynamics and volume status were
+monitored serially throughout the admission. During hospitalization, the
+patient experienced acute kidney injury induced by Vancomycin; offending agent was stopped.
+Patient received Azithromycin for bronchitis. Empiric therapy with
+Oxycodone HCl and Acetaminophen for post-operative pain. Serum levels and
+clinical response to statin were monitored closely. Empiric therapy with
+Vancomycin and cefepime for healthcare-associated pneumonia. Laboratory
+parameters trended favorably and outpatient monitoring was scheduled.
+
+# Antibiotic-Associated Nephrotoxicity:
+Followed closely by the primary medical team with specialist input as
+needed. Therapy was initiated with 0.9% Sodium Chloride 0.9 % IV for 2 days.
+Home Augmentin was continued without complication. The patient tolerated
+Metformin well throughout the stay. During the hospitalization, ASA was
+temporarily held. Combination therapy with Aspirin and Plavix for
+coronary artery disease. Tolerated inpatient adjustments well and cleared
+for home transition.
+
+# Chronic Obstructive Pulmonary Disease:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. Patient received Zosyn 3.375 g 4.5 g intravenously q8h.
+Patient received Albuterol Sulfate 90 mcg/actuation. Serum levels and
+clinical response to Metformin HCl were monitored closely. Patient was
+treated with acetylsalicylic acid 81 mg. Serum levels and clinical response
+to Normal Saline were monitored closely. Empiric therapy with vancomycin and
+Maxipime for healthcare-associated pneumonia. Hospital course was
+complicated by epistaxis precipitated by Warfarin and ASA, both of which were held.
+Symptoms gradually improved prior to discharge with outpatient follow-up
+arranged.
+
+# VTE Prophylaxis:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. Therapy was initiated with Rocephin 1 g daily for
+community-acquired pneumonia. Patient received acetaminophen for headache.
+The patient tolerated atorvastatin well throughout the stay. Serum levels
+and clinical response to Omeprazole were monitored closely. The patient
+tolerated ceftriaxone well throughout the stay. Empiric therapy with
+Amlodipine and Zestril for hypertension. The patient subsequently developed
+hypotension secondary to ACE inhibitor and loop diuretic, both of which were held.
+Patient remained hemodynamically stable on this regimen at the time of
+discharge.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+1. Aspirin
+2. Spiriva 18 mcg DAILY
+3. Metformin Tablet Extended Release One (1)
+4. Albuterol 2.5 mg/3 mL Inhalation Q4H:PRN
+5. Acetaminophen 650 mg Q6H:PRN
+6. K-Dur 40 mEq 20 mEq PO
+7. Atorvastatin 40 mg oral DAILY
+8. Prilosec 40 mg Capsule, Delayed Release DAILY
+9. Lisinopril 5 mg DAILY
+
+Discharge Medications:
+1. Augmentin 875-125 mg Tablet Sig: One (1) Tablet PO BID (2 times a day).
+Disp:*30 Tablet(s)* Refills:*0*
+2. Omeprazole 40 mg Capsule, Delayed Release Sig: 1 PO BID (2 times a day).
+Disp:*90 Capsule(s)* Refills:*3*
+3. Aspirin 81 mg Tablet, Chewable Sig: 1 Tablet, Chewable PO DAILY (Daily).
+Disp:*30 Tablet, Chewable(s)* Refills:*0*
+4. Atorvastatin 10 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*0*
+5. Folic Acid 1 mg Tablet Sig: One (1) Tablet PO DAILY (Daily) for 30 days.
+Disp:*14 Tablet(s)* Refills:*0*
+6. Sertraline 100 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*60 Tablet(s)* Refills:*0*
+7. Doxycycline 100 mg Tablet Sig: 1 Tablet PO BID (2 times a day).
+Disp:*30 Tablet(s)* Refills:*3*
+8. Metoprolol 50 mg Tablet Sig: One (1) PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*0*
+9. Albuterol 2.5 mg/3 mL HFA Aerosol Inhaler Sig: 2 puffs Inhalation Q6H:PRN for COPD exacerbation.
+Disp:*20 Inhaler(s)* Refills:*3*
+10. Tiotropium 18 mcg Capsule, w/Inhalation Device Sig: 1 Inhalation DAILY (Daily) for maintenance bronchodilation.
+Disp:*14 Capsule(s)* Refills:*3*
+11. Acetaminophen 325 mg Tablet Sig: One (1) PO Q6H:PRN.
+Disp:*14 Tablet(s)* Refills:*3*
+
+Discharge Disposition:
+Rehab
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Healthcare-associated pneumonia
+
+Secondary Diagnoses:
+Acute hypoxemic respiratory failure
+Drug-induced acute kidney injury
+COPD
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - requires assistance or aid (walker or cane).
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 2750**], you were admitted to [**Hospital1
+18**] for healthcare-associated pneumonia. Your condition improved with
+medical management and you are now ready for discharge. Continue
+Acetaminophen without interruption. Please seek immediate medical attention
+if you experience worsening shortness of breath, chest pain, dizziness,
+fever, new rash, or unusual bleeding. Bring an updated list of all
+medications to every outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 5296**], MD Phone:[**Telephone/Fax (1) 7834**] Date/Time:[**2191-1-28**] 13:00
+
+
+                             [**First Name8 (NamePattern2) 135**] [**Last Name (NamePattern1) 6199**] MD [**MD Number(2) 5739**]
+
+Completed by:[**2191-1-27**]

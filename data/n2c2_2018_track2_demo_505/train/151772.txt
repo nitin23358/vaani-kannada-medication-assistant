@@ -1,0 +1,182 @@
+Admission Date:  [**2154-12-7**]              Discharge Date:   [**2154-12-17**]
+
+Date of Birth:   [**2090-6-22**]             Sex:   M
+
+Service: MEDICINE
+
+Allergies:
+Penicillins / Sulfa (Sulfonamides)
+
+Attending:[**First Name3 (LF) 6445**]
+Chief Complaint:
+Weakness and peaked T waves on ECG
+
+Major Surgical or Invasive Procedure:
+None
+
+History of Present Illness:
+64 yo male with PMH significant for Heart failure, Hypertension, and Chronic
+kidney disease stage IV who presented to the [**Hospital1 64**] ED with
+weakness and peaked t waves on ecg consistent with acute kidney injury with
+severe hyperkalemia. Symptoms began 1 days prior to admission and
+progressively worsened. In the ED, initial vital signs were notable for T
+97.5, BP 147/66, HR 87, RR 17, O2 sat 93% on RA. Home calcium gluconate was
+last taken the evening before admission. Administered insulin lispro
+100 unit/mL before meals for hyperglycemia. Home D50W was last taken the
+evening before admission. Home Insulin Glargine was last taken the evening
+before admission. Home regular insulin was last taken the evening before
+admission. On review of systems, the patient denied chest trauma,
+hemoptysis, or focal visual changes. Patient was admitted to the medical
+floor for further evaluation and management.
+
+Past Medical History:
+1. Benign prostatic hyperplasia
+2. Gout
+3. Heart failure
+4. Type 2 diabetes mellitus
+
+Social History:
+Lives alone in an apartment, independent with ADLs. Former smoker (25
+pack-years, quit 8 years ago). Denies alcohol or illicit drug use.
+
+Family History:
+No known family history of sudden cardiac death, clotting disorders, or
+autoimmune disease.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 98.2 BP 156/84 HR 82 RR 22 O2 sat 92% on RA
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: 2+ pitting edema to mid-shins bilaterally, warm.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.4 BP 109/72 HR 71 RR 16 O2 sat 97% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2154-12-7**] 06:51AM BLOOD WBC-8.6 RBC-3.63 Hgb-10.9* Hct-32.9* MCV-90 MCH-29.8 MCHC-33.1 RDW-15.1 Plt Ct-312
+[**2154-12-7**] 06:21AM BLOOD Glucose-195* UreaN-74* Creat-4.7* Na-133 K-6.6* Cl-101 HCO3-25 AnGap-7
+[**2154-12-17**] 06:15AM BLOOD WBC-6.0 Hgb-10.9 Plt Ct-312 Creat-3.5 K-4.7
+
+IMAGING:
+Renal Ultrasound: Bilateral echogenic kidneys consistent with chronic medical renal disease; no hydronephrosis.
+
+MICROBIOLOGY:
+Urine culture: Negative.
+
+Brief Hospital Course:
+64 yo male admitted to the MEDICINE service with acute kidney injury with
+severe hyperkalemia.
+
+# Severe Hyperkalemia:
+Patient presented with clinical and laboratory evidence of acute kidney
+injury with severe hyperkalemia. Hemodynamics and volume status were
+monitored serially throughout the admission. Clinical course was complicated
+by lactic acidosis attributed to Metformin; offending agent was stopped.
+Patient was treated with loop diuretic for edema. The patient received
+amlodipine and lisinopril for hypertension. After stabilization, D50W was
+restarted. The patient subsequently developed volume overload induced by
+0.9% Sodium Chloride; offending agent was stopped. The patient received
+Insulin Lispro and Dextrose 50% for hyperkalemia. Patient remained
+hemodynamically stable on this regimen at the time of discharge.
+
+# Acute on Chronic Kidney Injury:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+Clinical course was complicated by hyperkalemia secondary to Spironolactone, which was promptly discontinued.
+Serum levels and clinical response to normal saline were monitored closely.
+Combination therapy with Amlodipine and ACE inhibitor for hypertension. The
+patient completed vancomycin and piperacillin-tazobactam for 7 days.
+Laboratory parameters trended favorably and outpatient monitoring was
+scheduled.
+
+# Hypertension Management:
+Followed closely by the primary medical team with specialist input as
+needed. The patient subsequently developed hyperkalemia induced by Bactrim, which was promptly discontinued.
+Therapy was initiated with D50W 1 ampule IV push. Concurrent administration
+of amlodipine and lisinopril for hypertension. Empiric therapy with
+lisinopril and Coreg for heart failure. Tolerated inpatient adjustments well
+and cleared for home transition.
+
+# Medication Reconciliation:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. The patient subsequently developed hyperkalemia secondary
+to Lisinopril, prompting discontinuation. Therapy was initiated with
+Kayexalate for potassium reduction. Home Zyloprim was continued without
+complication. After stabilization, Dextrose 50% in Water was restarted.
+Concurrent administration of Lisinopril and Carvedilol for heart failure.
+Symptoms gradually improved prior to discharge with outpatient follow-up
+arranged.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. TMP-SMX 800-160 mg PO BID
+2. Zyloprim 300 mg PO DAILY
+3. ACE inhibitor 10 mg tablet oral DAILY
+4. Spironolactone 12.5 mg Tablet oral DAILY
+5. Amlodipine 2.5 mg oral DAILY
+6. Loop Diuretic 20 mg BID
+
+Discharge Medications:
+1. Zyloprim 100 mg Tablet Sig: One (1) Tablet PO DAILY (Daily) for tumor lysis prophylaxis.
+Disp:*90 Tablet(s)* Refills:*3*
+2. Hydralazine 50 mg Tablet Sig: Two (2) Tablet PO TID (3 times a day).
+Disp:*90 Tablet(s)* Refills:*2*
+3. Lantus 100 unit/mL Solution Sig: 15 units Subcutaneous QHS (at bedtime) for type 2 diabetes.
+Disp:*90 mL* Refills:*2*
+4. Amlodipine 2.5 mg Tablet Sig: 1 Tablet PO DAILY (Daily) for blood pressure control.
+Disp:*90 Tablet(s)* Refills:*0*
+5. Tylenol 650 mg Tablet Sig: Two (2) Tablet PO Q6H:PRN.
+Disp:*20 Tablet(s)* Refills:*0*
+6. Tamsulosin 0.4 mg Capsule, Extended Release Sig: 1 PO DAILY (Daily).
+Disp:*60 Capsule(s)* Refills:*2*
+7. Loop Diuretic 80 mg Tablet Sig: Two (2) Tablet PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*1*
+
+Discharge Disposition:
+Home With Service
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Acute on chronic kidney injury with severe hyperkalemia
+
+Secondary Diagnoses:
+Drug-induced hyperkalemia
+Hypertension
+Heart failure
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Out of Bed with assistance to chair or wheelchair.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 7634**], you were admitted to [**Hospital1
+18**] for acute kidney injury with severe hyperkalemia. Your condition
+improved with medical management and you are now ready for discharge. Take
+Tylenol 650 mg. Please seek immediate medical attention if you experience
+worsening shortness of breath, chest pain, dizziness, fever, new rash, or
+unusual bleeding. Bring an updated list of all medications to every
+outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 4527**], MD Phone:[**Telephone/Fax (1) 5803**] Date/Time:[**2154-12-24**] 9:00
+
+
+                             [**First Name8 (NamePattern2) 698**] [**Last Name (NamePattern1) 1299**] MD [**MD Number(2) 2134**]
+
+Completed by:[**2154-12-17**]

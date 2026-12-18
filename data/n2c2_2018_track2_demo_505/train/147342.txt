@@ -1,0 +1,180 @@
+Admission Date:  [**2162-8-14**]              Discharge Date:   [**2162-8-17**]
+
+Date of Birth:   [**2106-7-18**]             Sex:   F
+
+Service: CCU
+
+Allergies:
+Penicillins / Sulfa (Sulfonamides)
+
+Attending:[**First Name3 (LF) 2059**]
+Chief Complaint:
+Chest tightness and hypertensive urgency
+
+Major Surgical or Invasive Procedure:
+None
+
+History of Present Illness:
+56 yo female with PMH significant for Left ventricular hypertrophy, Severe
+essential hypertension, and Chronic kidney disease stage III who presented
+to the [**Hospital1 38**] ED with chest tightness and hypertensive urgency
+consistent with hypertensive emergency. Symptoms began 4 days prior to
+admission and progressively worsened. In the ED, initial vital signs were
+notable for T 101.2, BP 112/98, HR 67, RR 23, O2 sat 99% on 4L NC.
+Administered Cardene 20 mg/200 mL IV for 24 hours for aortic dissection.
+Therapy was initiated with Labetalol for blood pressure control. Home
+Hydralazine was last taken the evening before admission. Home Lisinopril was
+last taken the evening before admission. Home ASA was last taken the evening
+before admission. Prior to presentation, the patient had taken heparin
+earlier that morning. On review of systems, the patient denied chest trauma,
+hemoptysis, or focal visual changes. Patient was admitted to the medical
+floor for further evaluation and management.
+
+Past Medical History:
+1. Hyperlipidemia
+2. Left ventricular hypertrophy
+3. Severe essential hypertension
+4. Chronic kidney disease stage III
+5. Type 2 diabetes
+
+Social History:
+Resides in assisted living facility. Denies tobacco, alcohol, or illicit
+substance use.
+
+Family History:
+Family history significant for stroke in father at age 72 and atrial
+fibrillation in sister.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 101.4 BP 164/86 HR 69 RR 18 O2 sat 92% on 2L NC
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.2 BP 137/74 HR 76 RR 16 O2 sat 97% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2162-8-14**] 06:22AM BLOOD WBC-9.1 RBC-3.88 Hgb-11.6* Hct-35.2* MCV-94 MCH-29.1 MCHC-32.7 RDW-13.8 Plt Ct-247
+[**2162-8-14**] 06:54AM BLOOD Glucose-177* UreaN-29* Creat-1.8* Na-137 K-4.1 Cl-102 HCO3-21 AnGap-14
+[**2162-8-17**] 06:15AM BLOOD WBC-6.4 Hgb-11.6 Plt Ct-247 Creat-1.4 K-4.1
+
+IMAGING:
+CT Head: No acute hemorrhage or posterior reversible encephalopathy.
+TTE: Concentric LVH, EF 55%.
+
+MICROBIOLOGY:
+Urinalysis: 1+ protein, no hematuria.
+
+Brief Hospital Course:
+56 yo female admitted to the CCU service with hypertensive emergency.
+
+# Hypertensive Emergency:
+Patient presented with clinical and laboratory evidence of hypertensive
+emergency. Hemodynamics and volume status were monitored serially throughout
+the admission. During hospitalization, the patient experienced headache
+secondary to hydralazine, prompting discontinuation. Patient was treated
+with amlodipine 10 mg for 30 days for hypertension. The patient received ASA
+and ticagrelor for acute coronary syndrome. During the hospitalization,
+hydralazine was temporarily held. The patient received loop diuretic and
+Aldactone for ascites. Symptoms gradually improved prior to discharge with
+outpatient follow-up arranged.
+
+# Oral Antihypertensive Titration:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. The patient subsequently developed peripheral edema induced by
+amlodipine; offending agent was stopped. Home amlodipine was continued
+without complication. After stabilization, Amlodipine was restarted. Patient
+remained hemodynamically stable on this regimen at the time of discharge.
+
+# Renal Protection:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+During hospitalization, the patient experienced bradycardia secondary to
+Labetalol, prompting discontinuation. Therapy was initiated with Hydralazine
+One (1) IV TID. The patient received ASA and ticagrelor for
+acute coronary syndrome. Laboratory parameters trended favorably and
+outpatient monitoring was scheduled.
+
+# Lipid Management:
+Followed closely by the primary medical team with specialist input as
+needed. Clinical course was complicated by reflex tachycardia secondary to
+nicardipine, which was promptly discontinued. Regimen included Lisinopril
+Two (2) by mouth once daily for systolic dysfunction. Prior to discharge,
+Norvasc was resumed at baseline. Empiric therapy with amlodipine and
+ACE inhibitor for hypertension. Tolerated inpatient adjustments well and
+cleared for home transition.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+1. Zestril 20 mg tablet DAILY
+2. Atorvastatin Tablet One (1) oral QHS
+3. Loop Diuretic 80 mg Q12H
+4. Amlodipine Tablet 1 PO DAILY
+5. Aspirin 325 mg PO DAILY
+6. Hydralazine 25 mg PO Q8H
+
+Discharge Medications:
+1. Hydralazine 50 mg Tablet Sig: 1 Tablet PO TID (3 times a day).
+Disp:*60 Tablet(s)* Refills:*3*
+2. Zestril 40 mg Tablet Sig: Two (2) Tablet PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*1*
+3. Aspirin 325 mg Tablet, Delayed Release Sig: 1 Tablet, Delayed Release PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*3*
+4. Amlodipine 10 mg Tablet Sig: 1 Tablet PO DAILY (Daily) for hypertension.
+Disp:*14 Tablet(s)* Refills:*3*
+5. Lipitor 80 mg Tablet Sig: 1 PO QPM (once a day (in the evening)).
+Disp:*20 Tablet(s)* Refills:*3*
+6. Loop Diuretic 20 mg Tablet Sig: 2 Tablet PO DAILY (Daily).
+Disp:*60 Tablet(s)* Refills:*0*
+7. Labetalol 100 mg Tablet Sig: 10 mg Tablet PO BID (2 times a day) for blood pressure control.
+Disp:*14 Tablet(s)* Refills:*2*
+
+Discharge Disposition:
+Home
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Hypertensive emergency (resolved)
+
+Secondary Diagnoses:
+Calcium channel blocker-induced edema
+Chronic kidney disease
+Hyperlipidemia
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Out of Bed with assistance to chair or wheelchair.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 4268**], you were admitted to [**Hospital1
+18**] for hypertensive emergency. Your condition improved with medical
+management and you are now ready for discharge. Please continue taking
+furosemide as directed. Please continue taking furosemide as directed.
+Please continue taking Tylenol as directed. Please seek immediate medical
+attention if you experience worsening shortness of breath, chest pain,
+dizziness, fever, new rash, or unusual bleeding. Bring an updated list of
+all medications to every outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 2384**], MD Phone:[**Telephone/Fax (1) 6503**] Date/Time:[**2162-8-24**] 12:00
+
+
+                             [**First Name8 (NamePattern2) 827**] [**Last Name (NamePattern1) 6434**] MD [**MD Number(2) 3145**]
+
+Completed by:[**2162-8-17**]

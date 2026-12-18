@@ -1,0 +1,191 @@
+Admission Date:  [**2166-8-3**]              Discharge Date:   [**2166-8-5**]
+
+Date of Birth:   [**2116-3-15**]             Sex:   F
+
+Service: ONCOLOGY
+
+Allergies:
+Latex
+
+Attending:[**First Name3 (LF) 1067**]
+Chief Complaint:
+Malaise and rigors
+
+Major Surgical or Invasive Procedure:
+Port-a-cath access
+
+History of Present Illness:
+50 yo female with PMH significant for Breast adenocarcinoma, Diffuse large
+B-cell lymphoma, and Deep vein thrombosis who presented to the [**Hospital1
+28**] ED with malaise and rigors consistent with febrile neutropenia.
+Symptoms began 1 days prior to admission and progressively worsened. In the
+ED, initial vital signs were notable for T 98.3, BP 92/86, HR 118, RR 21, O2
+sat 95% on RA. On presentation, the patient was noted to have rash
+attributed to Maxipime, prompting discontinuation. Patient received Cefepime
+1 g 1 g IV every 8 hours. Patient received Vancocin 125 mg every 12 hours
+for MRSA bacteremia. Home Vancomycin was last taken the evening before
+admission. Home 0.9% Sodium Chloride was last taken the evening before
+admission. Outpatient records noted recent adherence to Neupogen. Prior to
+presentation, the patient had taken cefepime earlier that morning. On review
+of systems, the patient denied chest trauma, hemoptysis, or focal visual
+changes. Patient was admitted to the medical floor for further evaluation
+and management.
+
+Past Medical History:
+1. Hypertension
+2. Chemotherapy-induced nausea
+3. Diffuse large B-cell lymphoma
+4. Deep vein thrombosis
+
+Social History:
+Lives with partner. Reports daily alcohol intake (4-6 drinks/day); smokes 1
+ppd x 20 years. Denies IV drug use.
+
+Family History:
+Father with COPD; mother with hypothyroidism and osteoarthritis.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 100.9 BP 162/79 HR 78 RR 16 O2 sat 91% on RA
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.5 BP 120/72 HR 80 RR 14 O2 sat 98% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2166-8-3**] 06:15AM BLOOD WBC-1.0* RBC-3.52 Hgb-10.5* Hct-31.8* MCV-94 MCH-30.1 MCHC-33.7 RDW-15.1 Plt Ct-175
+[**2166-8-3**] 06:43AM BLOOD Glucose-97 UreaN-13 Creat-1.2* Na-139 K-4.2 Cl-102 HCO3-25 AnGap-12
+[**2166-8-5**] 06:15AM BLOOD WBC-4.5 Hgb-10.5 Plt Ct-175 Creat-0.9 K-4.2
+
+IMAGING:
+CT Chest/Abdomen/Pelvis: No focal abscess or pneumonia; stable lymphadenopathy.
+
+MICROBIOLOGY:
+Blood cultures x2 (peripheral and port): No growth at 48 hours.
+
+Brief Hospital Course:
+50 yo female admitted to the ONCOLOGY service with febrile neutropenia.
+
+# Febrile Neutropenia:
+Patient presented with clinical and laboratory evidence of febrile
+neutropenia. Hemodynamics and volume status were monitored serially
+throughout the admission. Patient received dexamethasone 4 mg IV daily for
+chemotherapy-induced nausea. Empiric therapy with Amlodipine and Lisinopril
+for hypertension. Home acyclovir was continued without complication. The
+patient subsequently developed diarrhea induced by Omeprazole; offending agent was stopped.
+Laboratory parameters trended favorably and outpatient monitoring was
+scheduled.
+
+# Antimicrobial Prophylaxis:
+Followed closely by the primary medical team with specialist input as
+needed. During hospitalization, the patient experienced transaminitis
+attributed to fluconazole, which was promptly discontinued. Patient was
+treated with fluconazole for fungal prophylaxis. During the hospitalization,
+Acyclovir was temporarily held. Tolerated inpatient adjustments well and
+cleared for home transition.
+
+# Chemotherapy-Induced Nausea:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. Therapy was initiated with filgrastim 480 mcg daily.
+Patient received Zovirax for herpes zoster. Clinical course was complicated
+by hyperchloremic acidosis secondary to NS, which was promptly discontinued.
+After stabilization, Fluconazole was restarted. Serum levels and clinical
+response to Filgrastim were monitored closely. Empiric therapy with
+Lisinopril and Coreg for heart failure. Symptoms gradually improved prior to
+discharge with outpatient follow-up arranged.
+
+# Anticoagulation:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. Administered ondansetron 4 mg IV for 5 days for
+chemotherapy-induced nausea. Therapy was initiated with Normal Saline 0.9 %
+for acute kidney injury. Home Neupogen was continued without complication.
+Empiric therapy with senna and docusate for constipation. Notably, the
+patient experienced hyperkalemia precipitated by Zestril and spironolactone, both of which were held.
+Patient remained hemodynamically stable on this regimen at the time of
+discharge.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Dexamethasone 4 mg PO Q6H
+2. Acyclovir Tablet 1 PO
+3. Zestril 20 mg oral QD
+4. Zofran
+5. Apixaban 5 mg BID
+6. Omeprazole 40 mg BID
+7. Fluconazole Tablet 1 PO DAILY
+
+Discharge Medications:
+1. Omeprazole 20 mg Capsule, Delayed Release Sig: One (1) PO BID (2 times a day) for peptic ulcer.
+Disp:*60 Capsule(s)* Refills:*1*
+2. Dexamethasone 8 mg Tablet Sig: One (1) Tablet IV Q6H (every 6 hours).
+Disp:*60 Tablet(s)* Refills:*0*
+3. Acyclovir 400 mg Tablet Sig: One (1) Tablet PO BID (2 times a day) for HSV prophylaxis.
+Disp:*14 Tablet(s)* Refills:*1*
+4. Folic Acid 1 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*0*
+5. Fluconazole 200 mg Tablet Sig: 1 PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*2*
+6. Apixaban 2.5 mg Tablet Sig: One (1) Tablet PO BID (2 times a day) for pulmonary embolism.
+Disp:*30 Tablet(s)* Refills:*2*
+7. Docusate Sodium 100 mg Capsule Sig: One (1) PO BID (2 times a day) for constipation.
+Disp:*30 Capsule(s)* Refills:*3*
+8. Levaquin 500 mg Tablet Sig: One (1) Tablet PO DAILY (Daily) for COPD exacerbation.
+Disp:*14 Tablet(s)* Refills:*2*
+9. Pantoprazole 40 mg Tablet, Delayed Release Sig: 40 mg PO DAILY (Daily) for gastritis.
+Disp:*30 Tablet(s)* Refills:*0*
+10. Zofran 8 mg Tablet Sig: 4 mg Tablet PO Q8H:PRN.
+Disp:*60 Tablet(s)* Refills:*3*
+11. Gabapentin 300 mg Tablet Sig: 1 Tablet PO QHS.
+Disp:*90 Tablet(s)* Refills:*2*
+
+Discharge Disposition:
+Home
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Febrile neutropenia
+
+Secondary Diagnoses:
+Oral candidiasis
+Antifungal-associated transaminitis
+DVT
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 2321**], you were admitted to [**Hospital1
+18**] for febrile neutropenia. Your condition improved with medical
+management and you are now ready for discharge. Your dose of Decadron was
+adjusted during this admission. Your dose of Neupogen was adjusted during
+this admission. Continue 0.9% Sodium Chloride without interruption. Please
+seek immediate medical attention if you experience worsening shortness of
+breath, chest pain, dizziness, fever, new rash, or unusual bleeding. Bring
+an updated list of all medications to every outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 4239**], MD Phone:[**Telephone/Fax (1) 6800**] Date/Time:[**2166-8-12**] 12:00
+
+
+                             [**First Name8 (NamePattern2) 764**] [**Last Name (NamePattern1) 9243**] MD [**MD Number(2) 5676**]
+
+Completed by:[**2166-8-5**]

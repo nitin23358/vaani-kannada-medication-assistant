@@ -1,0 +1,188 @@
+Admission Date:  [**2153-7-5**]              Discharge Date:   [**2153-7-12**]
+
+Date of Birth:   [**2089-5-22**]             Sex:   F
+
+Service: MEDICINE
+
+Allergies:
+Erythromycin Base (GI Upset)
+
+Attending:[**First Name3 (LF) 6388**]
+Chief Complaint:
+Generalized tonic-clonic seizure
+
+Major Surgical or Invasive Procedure:
+None
+
+History of Present Illness:
+64 yo female with PMH significant for Prior CVA, Hypertension, and Type 2
+diabetes who presented to the [**Hospital1 53**] ED with right-sided
+weakness and slurred speech consistent with focal seizure and statin-induced
+rhabdomyolysis. Symptoms began 3 days prior to admission and progressively
+worsened. In the ED, initial vital signs were notable for T 98.2, BP 167/65,
+HR 69, RR 18, O2 sat 99% on RA. Patient was treated with Lorazepam 1 mg
+as needed for anxiety. Therapy was initiated with Keppra for seizures.
+Outpatient records noted recent adherence to omeprazole. Prior to
+presentation, the patient had taken omeprazole earlier that morning. Home
+Heparin was last taken the evening before admission. Home Lisinopril was
+last taken the evening before admission. On review of systems, the patient
+denied chest trauma, hemoptysis, or focal visual changes. Patient was
+admitted to the medical floor for further evaluation and management.
+
+Past Medical History:
+1. Hypertension
+2. Type 2 diabetes
+3. Prior CVA
+4. Coronary artery disease
+5. Hypercholesterolemia
+6. Focal epilepsy
+
+Social History:
+Resides in assisted living facility. Denies tobacco, alcohol, or illicit
+substance use.
+
+Family History:
+Non-contributory for premature coronary disease or malignancy.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 99.5 BP 155/57 HR 102 RR 16 O2 sat 97% on 2L NC
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.3 BP 137/80 HR 67 RR 18 O2 sat 99% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2153-7-5**] 06:50AM BLOOD WBC-11.3* RBC-4.17 Hgb-12.5 Hct-37.7 MCV-93 MCH-29.2 MCHC-34.2 RDW-13.5 Plt Ct-303
+[**2153-7-5**] 06:23AM BLOOD Glucose-155* UreaN-28* Creat-2.6* Na-140 K-5.1 Cl-102 HCO3-20 AnGap-18
+[**2153-7-12**] 06:15AM BLOOD WBC-7.9 Hgb-12.5 Plt Ct-303 Creat-2.0 K-4.7
+
+IMAGING:
+MRI Brain: Chronic lacunar infarct in left corona radiata; no acute restricted diffusion.
+EEG: Left temporal slowing, no electrographic seizures.
+
+MICROBIOLOGY:
+Urinalysis: Large blood on dipstick with 0-2 RBC/hpf (consistent with myoglobinuria).
+
+Brief Hospital Course:
+64 yo female admitted to the MEDICINE service with focal seizure and
+statin-induced rhabdomyolysis.
+
+# Rhabdomyolysis / Statin Myopathy:
+Patient presented with clinical and laboratory evidence of focal seizure and
+statin-induced rhabdomyolysis. Hemodynamics and volume status were monitored
+serially throughout the admission. During hospitalization, the patient
+experienced myalgias attributed to statin; offending agent was stopped.
+Patient was treated with pravastatin 40 mg for 30 days for CAD. Combination
+therapy with Oxycodone and acetaminophen for post-operative pain. During the
+hospitalization, Ativan was temporarily held. Hospital course was
+complicated by hypotension secondary to Lisinopril and furosemide, both of which were held.
+Symptoms gradually improved prior to discharge with outpatient follow-up
+arranged.
+
+# Seizure Disorder:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. During hospitalization, the patient experienced somnolence
+induced by Keppra, which was promptly discontinued. Patient received
+Heparin Sodium 1000 unit/mL for acute coronary syndrome. After
+stabilization, Keppra was restarted. Patient remained hemodynamically stable
+on this regimen at the time of discharge.
+
+# Acute Kidney Injury:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+During hospitalization, the patient experienced rhabdomyolysis secondary to
+statin, which was promptly discontinued. After stabilization, normal saline
+was restarted. Patient received acetaminophen 325 mg IV q6h PRN. Home
+Lipitor was continued without complication. Home Lipitor was continued
+without complication. After stabilization, Ativan was restarted. Laboratory
+parameters trended favorably and outpatient monitoring was scheduled.
+
+# Secondary Stroke Prevention:
+Followed closely by the primary medical team with specialist input as
+needed. The patient subsequently developed ataxia secondary to fosphenytoin, which was promptly discontinued.
+Administered aspirin for NSTEMI. After stabilization, Zestril was restarted.
+Regimen included folate 1 mg. Regimen included ACE inhibitor Half (0.5).
+During the hospitalization, levetiracetam was temporarily held. Tolerated
+inpatient adjustments well and cleared for home transition.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+1. Pantoprazole 40 mg PO Q12H
+2. Prilosec Capsule, Delayed Release One (1) BID
+3. Lisinopril 5 mg oral DAILY
+4. Atorvastatin 40 mg PO
+5. Phenytoin 100 mg PO TID
+6. Metoprolol Succinate 100 mg Tablet Extended Release 24 hr DAILY
+7. Miralax 17 g PO DAILY:PRN
+8. Acetylsalicylic Acid 325 mg DAILY
+
+Discharge Medications:
+1. Lisinopril 5 mg Tablet Sig: Half (0.5) Tablet PO DAILY (Daily) for systolic dysfunction.
+Disp:*30 Tablet(s)* Refills:*0*
+2. Folic Acid 1 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*0*
+3. Keppra 750 mg Tablet Sig: 1000 mg Tablet PO BID (2 times a day).
+Disp:*20 Tablet(s)* Refills:*3*
+4. Metoprolol Succinate 50 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*2*
+5. ASA 325 mg Tablet, Delayed Release Sig: 1 Tablet, Delayed Release PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*0*
+6. Amlodipine 10 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*0*
+7. Prilosec 40 mg Capsule, Delayed Release Sig: One (1) PO BID (2 times a day).
+Disp:*60 Capsule(s)* Refills:*0*
+8. Pravastatin 10 mg Tablet Sig: 1 Tablet PO QHS (at bedtime).
+Disp:*90 Tablet(s)* Refills:*2*
+9. Neurontin 600 mg Tablet Sig: 1 Tablet PO QHS.
+Disp:*30 Tablet(s)* Refills:*0*
+
+Discharge Disposition:
+Home With Service
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Statin-induced rhabdomyolysis and breakthrough seizure
+
+Secondary Diagnoses:
+Acute kidney injury
+Hypercholesterolemia
+Hypertension
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - requires assistance or aid (walker or cane).
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 2318**], you were admitted to [**Hospital1
+18**] for focal seizure and statin-induced rhabdomyolysis. Your condition
+improved with medical management and you are now ready for discharge.
+Continue Aspirin without interruption. Continue Lisinopril without
+interruption. Please seek immediate medical attention if you experience
+worsening shortness of breath, chest pain, dizziness, fever, new rash, or
+unusual bleeding. Bring an updated list of all medications to every
+outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 8738**], MD Phone:[**Telephone/Fax (1) 2989**] Date/Time:[**2153-7-19**] 9:00
+
+
+                             [**First Name8 (NamePattern2) 350**] [**Last Name (NamePattern1) 9103**] MD [**MD Number(2) 1249**]
+
+Completed by:[**2153-7-12**]

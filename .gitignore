@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.venv/
+node_modules/
+dist/
+*.tsbuildinfo
+backend/runtime/
+.env
+
+# Local model paths and API keys
+local.env

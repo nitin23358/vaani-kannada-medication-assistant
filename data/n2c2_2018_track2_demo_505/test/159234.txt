@@ -1,0 +1,190 @@
+Admission Date:  [**2169-2-4**]              Discharge Date:   [**2169-2-7**]
+
+Date of Birth:   [**2109-12-1**]             Sex:   F
+
+Service: PULMONARY
+
+Allergies:
+Erythromycin Base (GI Upset)
+
+Attending:[**First Name3 (LF) 1005**]
+Chief Complaint:
+Worsening dyspnea and productive sputum
+
+Major Surgical or Invasive Procedure:
+Arterial blood gas sampling
+
+History of Present Illness:
+60 yo female with PMH significant for Osteoporosis, Asthma, and GERD who
+presented to the [**Hospital1 69**] ED with asthma exacerbation consistent
+with acute COPD exacerbation. Symptoms began 1 days prior to admission and
+progressively worsened. In the ED, initial vital signs were notable for T
+99.9, BP 102/79, HR 63, RR 24, O2 sat 97% on 2L NC. Admission was
+complicated by fine hand tremors secondary to albuterol; offending agent was stopped.
+Regimen included Solu-Medrol 125 mg intravenously every 8 hours for
+severe asthma. Patient was treated with Prednisone 40 mg PO for 5 days for
+COPD exacerbation. Prior to arrival, the patient developed constipation
+secondary to Spiriva; offending agent was stopped. Regimen included Aspirin
+One (1). Prior to presentation, the patient had taken
+fluticasone propionate/salmeterol earlier that morning. On review of
+systems, the patient denied chest trauma, hemoptysis, or focal visual
+changes. Patient was admitted to the medical floor for further evaluation
+and management.
+
+Past Medical History:
+1. Hypertension
+2. Asthma
+3. Tobacco dependence
+4. COPD (GOLD Stage III)
+
+Social History:
+Lives with daughter who assists with medications. Active 1/2 pack per day
+smoker (30 pack-years). Denies alcohol or recreational drugs.
+
+Family History:
+Non-contributory for premature coronary disease or malignancy.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 100.1 BP 174/63 HR 77 RR 20 O2 sat 94% on 2L NC
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Bibasilar crackles halfway up, mild expiratory wheezes.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.0 BP 122/67 HR 64 RR 18 O2 sat 97% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2169-2-4**] 06:22AM BLOOD WBC-16.0* RBC-4.64 Hgb-13.9 Hct-42.0 MCV-95 MCH-29.5 MCHC-34.2 RDW-13.4 Plt Ct-356
+[**2169-2-4**] 06:50AM BLOOD Glucose-154* UreaN-17 Creat-1.0 Na-142 K-3.5 Cl-107 HCO3-22 AnGap-13
+[**2169-2-7**] 06:15AM BLOOD WBC-11.2 Hgb-13.9 Plt Ct-356 Creat-0.8 K-3.7
+
+IMAGING:
+CXR: Hyperinflated lungs consistent with emphysema; no focal infiltrate or pneumothorax.
+
+MICROBIOLOGY:
+Sputum culture: Normal respiratory flora.
+
+Brief Hospital Course:
+60 yo female admitted to the PULMONARY service with acute COPD exacerbation.
+
+# COPD Exacerbation:
+Patient presented with clinical and laboratory evidence of acute COPD
+exacerbation. Hemodynamics and volume status were monitored serially
+throughout the admission. Regimen included Azithromycin 250 mg orally for
+bronchitis. Concurrent administration of Amlodipine and ACE inhibitor for
+hypertension. The patient tolerated Aspirin well throughout the stay. Home
+methylprednisolone was continued without complication. Prior to discharge,
+corticosteroid was resumed at baseline. Symptoms gradually improved prior to
+discharge with outpatient follow-up arranged.
+
+# Bronchodilator Side Effects:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. The patient subsequently developed hyperglycemia attributed to
+prednisone; offending agent was stopped. Patient received insulin lispro for
+hyperkalemia. The patient tolerated regular insulin well throughout the
+stay. Home regular insulin was continued without complication. Notably, the
+patient experienced hyperkalemia secondary to Zestril and Aldactone, both of which were held.
+Patient remained hemodynamically stable on this regimen at the time of
+discharge.
+
+# Steroid-Induced Hyperglycemia:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+Therapy was initiated with Albuterol 90 mcg/actuation inhalation q4h PRN for
+COPD exacerbation. Regimen included Heparin Sodium for DVT prophylaxis. The
+patient tolerated azithromycin well throughout the stay. During the
+hospitalization, Fluticasone-Salmeterol was temporarily held. Home Zestril
+was continued without complication. Concurrent administration of lisinopril
+and Carvedilol for heart failure. On clinical evaluation, the patient
+manifested gastritis precipitated by Motrin and Aspirin, both of which were held.
+Laboratory parameters trended favorably and outpatient monitoring was
+scheduled.
+
+# Tobacco Cessation:
+Followed closely by the primary medical team with specialist input as
+needed. Patient was treated with Ipratropium 0.5 mg/2.5 mL inhalation
+every 6 hours for bronchospasm. Regimen included Solu-Medrol 40 mg
+intravenously every 8 hours for COPD exacerbation. The patient tolerated
+ipratropium well throughout the stay. After stabilization, Heparin was
+restarted. Tolerated inpatient adjustments well and cleared for home
+transition.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+1. Levothyroxine 125 mcg PO QAM
+2. Advair Diskus 250-50 mcg/dose BID
+3. Lisinopril 20 mg QD
+4. Tiotropium 18 mcg DAILY
+5. ASA 81 mg DAILY
+6. Ipratropium Bromide 0.02 % Aerosol Q6H
+7. Albuterol 2.5 mg/3 mL Q6H:PRN
+8. Omeprazole 40 mg Capsule, Delayed Release
+9. Metoprolol 25 mg Tablet PO DAILY
+
+Discharge Medications:
+1. Tiotropium 18 mcg Capsule, w/Inhalation Device Sig: One (1) Inhalation DAILY (Daily).
+Disp:*20 Capsule(s)* Refills:*0*
+2. Omeprazole 40 mg Capsule, Delayed Release Sig: One (1) PO DAILY (Daily).
+Disp:*14 Capsule(s)* Refills:*0*
+3. Azithromycin 500 mg Tablet Sig: Two (2) PO DAILY (Daily) for community-acquired pneumonia.
+Disp:*60 Tablet(s)* Refills:*2*
+4. Fluticasone-Salmeterol 250-50 mcg/dose Diskus Sig: 1 blister Inhalation BID (2 times a day) for chronic bronchitis.
+Disp:*90 Diskus(es)* Refills:*1*
+5. Docusate Sodium 100 mg Capsule Sig: 1 Capsule PO BID (2 times a day).
+Disp:*14 Capsule(s)* Refills:*3*
+6. Lisinopril 5 mg Tablet Sig: Two (2) Tablet PO DAILY (Daily).
+Disp:*60 Tablet(s)* Refills:*2*
+7. Albuterol 2.5 mg/3 mL HFA Aerosol Inhaler Sig: 2 puffs Inhalation Q6H:PRN for COPD exacerbation.
+Disp:*14 Inhaler(s)* Refills:*0*
+8. Prednisone 20 mg Tablet Sig: Two (2) PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*0*
+9. Atrovent 0.5 mg/2.5 mL Aerosol Sig: 2 puffs Inhalation Q6H (every 6 hours).
+Disp:*60 Inhaler(s)* Refills:*3*
+
+Discharge Disposition:
+Home With Service
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Acute exacerbation of chronic obstructive pulmonary disease
+
+Secondary Diagnoses:
+Steroid-induced hyperglycemia
+Albuterol-induced tachycardia
+Hypertension
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Out of Bed with assistance to chair or wheelchair.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 6687**], you were admitted to [**Hospital1
+18**] for acute COPD exacerbation. Your condition improved with medical
+management and you are now ready for discharge. Your dose of Lisinopril was
+adjusted during this admission. Please seek immediate medical attention if
+you experience worsening shortness of breath, chest pain, dizziness, fever,
+new rash, or unusual bleeding. Bring an updated list of all medications to
+every outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 1456**], MD Phone:[**Telephone/Fax (1) 7714**] Date/Time:[**2169-2-14**] 12:00
+
+
+                             [**First Name8 (NamePattern2) 814**] [**Last Name (NamePattern1) 2769**] MD [**MD Number(2) 1395**]
+
+Completed by:[**2169-2-7**]

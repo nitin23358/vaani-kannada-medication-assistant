@@ -1,0 +1,207 @@
+Admission Date:  [**2147-1-3**]              Discharge Date:   [**2147-1-12**]
+
+Date of Birth:   [**2076-6-26**]             Sex:   M
+
+Service: MEDICINE
+
+Allergies:
+Codeine (Nausea/Vomiting)
+
+Attending:[**First Name3 (LF) 2640**]
+Chief Complaint:
+Withdrawal seizure
+
+Major Surgical or Invasive Procedure:
+None
+
+History of Present Illness:
+71 yo male with PMH significant for Vitamin deficiency, Gastritis, and
+Alcohol use disorder who presented to the [**Hospital1 65**] ED with alcohol
+withdrawal and hypertension consistent with severe alcohol withdrawal
+syndrome. Symptoms began 3 days prior to admission and progressively
+worsened. In the ED, initial vital signs were notable for T 98.7, BP 164/56,
+HR 92, RR 24, O2 sat 89% on 2L NC. Admission was complicated by flushing
+attributed to magnesium sulfate, which was promptly discontinued. Patient
+was treated with Ativan 1 mg PO for 3 days. Administered thiamine 100 mg IV
+daily for nutritional deficiency. Home Docusate Sodium was last taken the
+evening before admission. Prior to presentation, the patient had taken
+Colace earlier that morning. Therapy was initiated with multivitamin
+1 tablet. On review of systems, the patient denied chest trauma, hemoptysis,
+or focal visual changes. Patient was admitted to the medical floor for
+further evaluation and management.
+
+Past Medical History:
+1. Gastritis
+2. Alcohol use disorder
+3. Depression
+4. Alcohol withdrawal seizures
+
+Social History:
+Resides in assisted living facility. Denies tobacco, alcohol, or illicit
+substance use.
+
+Family History:
+Father with COPD; mother with hypothyroidism and osteoarthritis.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 100.3 BP 104/71 HR 96 RR 22 O2 sat 95% on 2L NC
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.6 BP 116/75 HR 72 RR 14 O2 sat 96% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2147-1-3**] 06:51AM BLOOD WBC-9.0 RBC-4.69 Hgb-14.1 Hct-42.5 MCV-83 MCH-29.1 MCHC-32.1 RDW-13.1 Plt Ct-342
+[**2147-1-3**] 06:46AM BLOOD Glucose-177* UreaN-17 Creat-1.2 Na-143 K-3.6 Cl-104 HCO3-19 AnGap-20
+[**2147-1-12**] 06:15AM BLOOD WBC-6.3 Hgb-14.1 Plt Ct-342 Creat-0.9 K-3.7
+
+IMAGING:
+CT Head: Mild generalized cerebral atrophy; no acute intracranial hemorrhage.
+
+MICROBIOLOGY:
+Blood alcohol level: <10 mg/dL on hospital day 2.
+
+Brief Hospital Course:
+71 yo male admitted to the MEDICINE service with severe alcohol withdrawal
+syndrome.
+
+# Alcohol Withdrawal / CIWA Protocol:
+Patient presented with clinical and laboratory evidence of severe alcohol
+withdrawal syndrome. Hemodynamics and volume status were monitored serially
+throughout the admission. Administered MgSO4 4 g IV for 1 day. Regimen
+included Ativan 1 mg PO as needed for agitation. Combination therapy with
+amlodipine and lisinopril for hypertension. Home sertraline was continued
+without complication. Prior to discharge, gabapentin was resumed at
+baseline. The patient tolerated Lorazepam well throughout the stay. During
+the hospitalization, Vitamin B1 was temporarily held. The patient tolerated
+Potassium Chloride well throughout the stay. Combination therapy with
+amlodipine and Zestril for hypertension. Tolerated inpatient adjustments
+well and cleared for home transition.
+
+# Electrolyte & Vitamin Supplementation:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. Clinical course was complicated by oversedation attributed
+to Ativan 1 mg, which was promptly discontinued. Administered KCl 20 mEq IV
+x1 for diuretic therapy. Home Neurontin was continued without complication.
+Serum levels and clinical response to Folic Acid were monitored closely.
+Home Thiamine was continued without complication. Combination therapy with
+Norvasc and Zestril for hypertension. The patient subsequently developed
+hypotension precipitated by Zestril and furosemide, both of which were held.
+Regimen was transitioned to PO senna and docusate. Symptoms gradually
+improved prior to discharge with outpatient follow-up arranged.
+
+# Depression / Relapse Prevention:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. Patient was treated with folate for folate supplementation.
+Patient was treated with Normal Saline 0.9 % x1 for sepsis. During the
+hospitalization, Normal Saline was temporarily held. Serum levels and
+clinical response to normal saline were monitored closely. Prior to
+discharge, Sertraline was resumed at baseline. Prior to discharge,
+docusate sodium was resumed at baseline. Patient remained hemodynamically
+stable on this regimen at the time of discharge.
+
+# GI Prophylaxis:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+Administered Multivitamin 1 tablet PO for 30 days for
+nutritional supplementation. Regimen included Protonix 40 mg IV. Serum
+levels and clinical response to folic acid were monitored closely. During
+the hospitalization, Vitamin B1 was temporarily held. The patient tolerated
+Gabapentin well throughout the stay. During the hospitalization, MVI was
+temporarily held. Home Magnesium Sulfate was continued without complication.
+After stabilization, Protonix was restarted. The patient received
+Potassium Chloride and MgSO4 for electrolyte repletion. Laboratory
+parameters trended favorably and outpatient monitoring was scheduled.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+1. Prilosec 40 mg BID
+2. Zoloft 100 mg PO DAILY
+3. Polyethylene Glycol 3350 17 g PO DAILY:PRN
+4. Folic Acid 1 mg PO DAILY
+5. Senna 8.6 mg QHS:PRN
+6. Zestril
+7. Pantoprazole 40 mg PO Q12H
+8. Thiamine Tablet One (1) PO DAILY
+9. Multivitamin 1 tablet Tablet DAILY
+
+Discharge Medications:
+1. Neurontin 600 mg Capsule Sig: One (1) Capsule PO QHS for neuropathic pain.
+Disp:*90 Capsule(s)* Refills:*0*
+2. Polyethylene Glycol 17 g Powder Packet Sig: 17 g PO DAILY (Daily).
+Disp:*30 Packet(s)* Refills:*0*
+3. Multivitamin 1 tablet Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*2*
+4. Aspirin 325 mg Tablet, Delayed Release Sig: One (1) Tablet, Delayed Release PO DAILY (Daily) for 12 months.
+Disp:*20 Tablet(s)* Refills:*3*
+5. Senna 8.6 mg Tablet Sig: Two (2) Tablet PO QHS (at bedtime) as needed.
+Disp:*60 Tablet(s)* Refills:*0*
+6. Folic Acid 1 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*1*
+7. Docusate Sodium 100 mg Capsule Sig: 1 Capsule PO BID (2 times a day).
+Disp:*14 Capsule(s)* Refills:*0*
+8. Prilosec 20 mg Capsule, Delayed Release Sig: 1 PO BID (2 times a day).
+Disp:*14 Capsule(s)* Refills:*2*
+9. Vitamin B1 100 mg Tablet Sig: One (1) Tablet PO DAILY (Daily) for alcohol withdrawal.
+Disp:*60 Tablet(s)* Refills:*2*
+10. Norvasc 5 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*2*
+11. Sertraline 50 mg Tablet Sig: 1 Tablet PO DAILY (Daily) for anxiety.
+Disp:*60 Tablet(s)* Refills:*2*
+12. Lisinopril 5 mg tablet Sig: 1 tablet PO DAILY (Daily).
+Disp:*60 Tablet(s)* Refills:*0*
+13. Synthroid 125 mcg Tablet Sig: One (1) Tablet PO DAILY (Daily) for 30 days.
+Disp:*14 Tablet(s)* Refills:*3*
+14. Furosemide 20 mg Tablet Sig: One (1) Tablet PO DAILY (Daily) for pulmonary edema.
+Disp:*90 Tablet(s)* Refills:*1*
+
+Discharge Disposition:
+Home With Service
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Severe alcohol withdrawal syndrome
+
+Secondary Diagnoses:
+Benzodiazepine-induced oversedation
+Hypomagnesemia
+Gastritis
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - requires assistance or aid (walker or cane).
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 3479**], you were admitted to [**Hospital1
+18**] for severe alcohol withdrawal syndrome. Your condition improved with
+medical management and you are now ready for discharge. Continue MVI without
+interruption. Your dose of normal saline was adjusted during this admission.
+Please seek immediate medical attention if you experience worsening
+shortness of breath, chest pain, dizziness, fever, new rash, or unusual
+bleeding. Bring an updated list of all medications to every outpatient
+clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 1967**], MD Phone:[**Telephone/Fax (1) 7207**] Date/Time:[**2147-1-19**] 12:00
+
+
+                             [**First Name8 (NamePattern2) 509**] [**Last Name (NamePattern1) 8305**] MD [**MD Number(2) 1497**]
+
+Completed by:[**2147-1-12**]

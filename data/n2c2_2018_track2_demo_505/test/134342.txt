@@ -1,0 +1,194 @@
+Admission Date:  [**2173-11-2**]              Discharge Date:   [**2173-11-13**]
+
+Date of Birth:   [**2112-9-8**]             Sex:   M
+
+Service: ONCOLOGY
+
+Allergies:
+Sulfa (Sulfonamides) (Rash)
+
+Attending:[**First Name3 (LF) 6613**]
+Chief Complaint:
+Intractable nausea, vomiting, and fever
+
+Major Surgical or Invasive Procedure:
+None
+
+History of Present Illness:
+61 yo male with PMH significant for Chemotherapy-induced nausea, Breast
+adenocarcinoma, and Hypertension who presented to the [**Hospital1 89**] ED
+with intractable nausea, vomiting, and fever consistent with febrile
+neutropenia. Symptoms began 3 days prior to admission and progressively
+worsened. In the ED, initial vital signs were notable for T 97.9, BP 158/54,
+HR 91, RR 25, O2 sat 96% on RA. Patient was treated with Cefepime 1 g
+intravenously for febrile neutropenia. Patient received Vancomycin for
+osteomyelitis. Prior to presentation, the patient had taken dexamethasone
+earlier that morning. Home Docusate Sodium was last taken the evening before
+admission. On review of systems, the patient denied chest trauma,
+hemoptysis, or focal visual changes. Patient was admitted to the medical
+floor for further evaluation and management.
+
+Past Medical History:
+1. Breast adenocarcinoma
+2. Deep vein thrombosis
+3. Diffuse large B-cell lymphoma
+4. Chemotherapy-induced nausea
+5. Hypertension
+
+Social History:
+Lives with family; works in construction. Drinks 2-3 beers on weekends; 15
+pack-year smoking history, quit 2 years ago.
+
+Family History:
+Father passed from myocardial infarction at age 68; mother with hypertension
+and type 2 diabetes.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 99.8 BP 161/88 HR 99 RR 22 O2 sat 92% on RA
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.3 BP 137/79 HR 63 RR 14 O2 sat 97% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2173-11-2**] 06:13AM BLOOD WBC-0.6* RBC-3.26 Hgb-9.8* Hct-29.6* MCV-93 MCH-29.4 MCHC-32.7 RDW-14.2 Plt Ct-202
+[**2173-11-2**] 06:48AM BLOOD Glucose-106 UreaN-14 Creat-1.1 Na-135 K-3.9 Cl-98 HCO3-27 AnGap-10
+[**2173-11-13**] 06:15AM BLOOD WBC-4.5 Hgb-9.8 Plt Ct-202 Creat-0.8 K-3.9
+
+IMAGING:
+CT Chest/Abdomen/Pelvis: No focal abscess or pneumonia; stable lymphadenopathy.
+
+MICROBIOLOGY:
+Blood cultures x2 (peripheral and port): No growth at 48 hours.
+
+Brief Hospital Course:
+61 yo male admitted to the ONCOLOGY service with febrile neutropenia.
+
+# Febrile Neutropenia:
+Patient presented with clinical and laboratory evidence of febrile
+neutropenia. Hemodynamics and volume status were monitored serially
+throughout the admission. During hospitalization, the patient experienced
+constipation attributed to Zofran, which was promptly discontinued.
+Administered dexamethasone One (1) PO every 6 hours. Empiric therapy with
+Vancocin and cefepime for healthcare-associated pneumonia. The patient
+subsequently developed neurotoxicity secondary to Zovirax, which was promptly discontinued.
+The patient tolerated Eliquis well throughout the stay. Clinical course was
+complicated by hyperglycemia induced by Decadron; offending agent was stopped.
+Combination therapy with Vancocin and piperacillin-tazobactam for sepsis.
+Laboratory parameters trended favorably and outpatient monitoring was
+scheduled.
+
+# Antimicrobial Prophylaxis:
+Followed closely by the primary medical team with specialist input as
+needed. The patient subsequently developed rash secondary to Maxipime, which was promptly discontinued.
+Patient received Fluconazole 100 mg PO for candiduria. Serum levels and
+clinical response to Neupogen were monitored closely. Serum levels and
+clinical response to Omeprazole were monitored closely. The patient received
+Senokot and Colace for constipation. Combination therapy with Senokot and
+Colace for constipation. Tolerated inpatient adjustments well and cleared
+for home transition.
+
+# Chemotherapy-Induced Nausea:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. The patient subsequently developed transaminitis secondary
+to Fluconazole; offending agent was stopped. Therapy was initiated with
+Neupogen 480 mcg subcutaneously for 7 days for febrile neutropenia. Patient
+was treated with Zovirax 800 mg twice daily for HSV prophylaxis. Home
+Ondansetron was continued without complication. The patient received
+ACE inhibitor and carvedilol for heart failure. Empiric therapy with
+Amlodipine and Zestril for hypertension. Concurrent administration of
+Vancocin and Cefepime for healthcare-associated pneumonia. Symptoms
+gradually improved prior to discharge with outpatient follow-up arranged.
+
+# Anticoagulation:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. Regimen included Ondansetron One (1) q8h PRN for
+chemotherapy-induced nausea. Therapy was initiated with 0.9% Sodium Chloride
+0.9 % x1. After stabilization, acyclovir was restarted. Patient remained
+hemodynamically stable on this regimen at the time of discharge.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+1. Gabapentin 100 mg PO QHS
+2. Prilosec Capsule, Delayed Release One (1) BID
+3. ACE inhibitor Tablet One (1) oral
+4. Docusate Sodium 100 mg DAILY
+5. Dexamethasone 8 mg Tablet PO DAILY
+6. Acyclovir 400 mg TID
+7. Fluconazole 100 mg PO
+8. Apixaban 2.5 mg PO BID
+9. Ondansetron
+
+Discharge Medications:
+1. Omeprazole 40 mg Capsule, Delayed Release Sig: One (1) PO BID (2 times a day).
+Disp:*90 Capsule(s)* Refills:*2*
+2. Fluconazole 200 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*1*
+3. Docusate 100 mg Capsule Sig: One (1) Capsule PO DAILY (Daily) for constipation.
+Disp:*30 Capsule(s)* Refills:*1*
+4. Apixaban 5 mg Tablet Sig: 1 PO BID (2 times a day).
+Disp:*20 Tablet(s)* Refills:*2*
+5. Dexamethasone 6 mg Tablet Sig: 4 mg Tablet PO Q6H (every 6 hours).
+Disp:*90 Tablet(s)* Refills:*1*
+6. Levofloxacin 500 mg Tablet Sig: 1 Tablet PO DAILY (Daily) for pyelonephritis.
+Disp:*20 Tablet(s)* Refills:*3*
+7. Neurontin 300 mg Capsule Sig: One (1) Capsule PO TID (3 times a day).
+Disp:*20 Capsule(s)* Refills:*1*
+8. Ondansetron 4 mg Tablet Sig: 4 mg Tablet PO Q8H:PRN for 3 days.
+Disp:*60 Tablet(s)* Refills:*0*
+9. Zovirax 400 mg Tablet Sig: One (1) Tablet PO BID (2 times a day).
+Disp:*30 Tablet(s)* Refills:*2*
+
+Discharge Disposition:
+Home
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Febrile neutropenia
+
+Secondary Diagnoses:
+Oral candidiasis
+Antifungal-associated transaminitis
+DVT
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Out of Bed with assistance to chair or wheelchair.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 8869**], you were admitted to [**Hospital1
+18**] for febrile neutropenia. Your condition improved with medical
+management and you are now ready for discharge. Your dose of ondansetron was
+adjusted during this admission. Do not resume dexamethasone until cleared by
+your primary care physician. Do not resume ACE inhibitor until cleared by
+your primary care physician. Do not resume docusate until cleared by your
+primary care physician. Please seek immediate medical attention if you
+experience worsening shortness of breath, chest pain, dizziness, fever, new
+rash, or unusual bleeding. Bring an updated list of all medications to every
+outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 3488**], MD Phone:[**Telephone/Fax (1) 9483**] Date/Time:[**2173-11-20**] 16:00
+
+
+                             [**First Name8 (NamePattern2) 517**] [**Last Name (NamePattern1) 7760**] MD [**MD Number(2) 8396**]
+
+Completed by:[**2173-11-13**]

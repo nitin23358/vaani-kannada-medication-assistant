@@ -1,0 +1,183 @@
+Admission Date:  [**2140-4-6**]              Discharge Date:   [**2140-4-8**]
+
+Date of Birth:   [**2101-6-23**]             Sex:   M
+
+Service: MEDICINE
+
+Allergies:
+Codeine (Nausea/Vomiting)
+
+Attending:[**First Name3 (LF) 1226**]
+Chief Complaint:
+Nausea, vomiting, and hyperglycemia
+
+Major Surgical or Invasive Procedure:
+None
+
+History of Present Illness:
+39 yo male with PMH significant for Diabetic neuropathy, Obesity, and Type 2
+diabetes mellitus who presented to the [**Hospital1 45**] ED with
+unresponsiveness with fingerstick glucose 34 mg/dl consistent with severe
+sulfonylurea-induced hypoglycemia. Symptoms began 4 days prior to admission
+and progressively worsened. In the ED, initial vital signs were notable for
+T 100.3, BP 136/59, HR 117, RR 26, O2 sat 99% on 2L NC. On presentation, the
+patient was noted to have severe hypoglycemia induced by Glipizide; offending agent was stopped.
+Administered D50W 25 g/50 mL IV push as needed for hyperkalemia protocol.
+Regimen included Normal Saline 0.9 % IV for 2 days. On review of systems,
+the patient denied chest trauma, hemoptysis, or focal visual changes.
+Patient was admitted to the medical floor for further evaluation and
+management.
+
+Past Medical History:
+1. Diabetic neuropathy
+2. Obesity
+3. Hyperlipidemia
+4. Chronic kidney disease stage III
+5. Type 2 diabetes mellitus
+6. Hypertension
+
+Social History:
+Lives alone in an apartment, independent with ADLs. Former smoker (25
+pack-years, quit 8 years ago). Denies alcohol or illicit drug use.
+
+Family History:
+Father passed from myocardial infarction at age 68; mother with hypertension
+and type 2 diabetes.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 98.6 BP 133/59 HR 92 RR 23 O2 sat 92% on 2L NC
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.6 BP 137/67 HR 84 RR 18 O2 sat 95% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2140-4-6**] 06:26AM BLOOD WBC-8.3 RBC-4.00 Hgb-12.0* Hct-36.2 MCV-95 MCH-29.3 MCHC-33.6 RDW-15.1 Plt Ct-355
+[**2140-4-6**] 06:37AM BLOOD Glucose-121 UreaN-16 Creat-1.5* Na-141 K-4.2 Cl-101 HCO3-19 AnGap-21
+[**2140-4-8**] 06:15AM BLOOD WBC-5.8 Hgb-12.0 Plt Ct-355 Creat-1.1 K-4.2
+
+IMAGING:
+CXR: Clear lungs, no acute abnormality.
+CT Head: No acute hemorrhage or territorial infarct.
+
+MICROBIOLOGY:
+Urine culture: No growth.
+
+Brief Hospital Course:
+39 yo male admitted to the MEDICINE service with severe sulfonylurea-induced
+hypoglycemia.
+
+# Severe Hypoglycemia:
+Patient presented with clinical and laboratory evidence of severe
+sulfonylurea-induced hypoglycemia. Hemodynamics and volume status were
+monitored serially throughout the admission. Patient was treated with
+Ondansetron 4 mg PO q6h PRN for chemotherapy-induced nausea. Empiric therapy
+with Zestril and Carvedilol for heart failure. During the hospitalization,
+Insulin Glargine was temporarily held. During the hospitalization, ASA was
+temporarily held. The patient subsequently developed epistaxis attributed to
+Warfarin and Aspirin, both of which were held. Laboratory parameters trended
+favorably and outpatient monitoring was scheduled.
+
+# Type 2 Diabetes Regimen Adjustment:
+Followed closely by the primary medical team with specialist input as
+needed. During hospitalization, the patient experienced hypoglycemia induced
+by insulin glargine; offending agent was stopped. The patient tolerated
+Glucotrol well throughout the stay. Home Insulin Glargine was continued
+without complication. Concurrent administration of ASA and clopidogrel for
+coronary artery disease. The patient received ASA and Ticagrelor for
+acute coronary syndrome. The patient received Norvasc and Lisinopril for
+hypertension. The patient completed acetylsalicylic acid and clopidogrel for
+12 months. Tolerated inpatient adjustments well and cleared for home
+transition.
+
+# Acute Kidney Injury:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. Regimen included Humalog 100 unit/mL for 5 days for
+hyperglycemia. Serum levels and clinical response to NS were monitored
+closely. Combination therapy with Aspirin and Plavix for
+coronary artery disease. Symptoms gradually improved prior to discharge with
+outpatient follow-up arranged.
+
+# Diabetic Neuropathy:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. Administered Insulin Glargine 100 unit/mL subcutaneously for
+30 days. Home MVI was continued without complication. Patient remained
+hemodynamically stable on this regimen at the time of discharge.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Atorvastatin 80 mg QHS
+2. Neurontin 300 mg PO
+3. Glucophage 1000 mg DAILY
+4. Glucotrol 10 mg oral BID
+5. Insulin Glargine 24 units Subcutaneous DAILY
+
+Discharge Medications:
+1. Gabapentin 600 mg Tablet Sig: One (1) Tablet PO QHS for neuropathic pain.
+Disp:*14 Tablet(s)* Refills:*2*
+2. Glucophage 850 mg Tablet Extended Release Sig: 1 Tablet Extended Release PO DAILY (Daily) for glycemic control.
+Disp:*14 Tablet(s)* Refills:*1*
+3. Lipitor 20 mg Tablet Sig: One (1) Tablet PO QPM (once a day (in the evening)).
+Disp:*30 Tablet(s)* Refills:*0*
+4. Regular Insulin 100 unit/mL Solution Sig: 4 units Subcutaneous TID with meals.
+Disp:*14 mL* Refills:*3*
+5. Aspirin 81 mg Tablet Sig: One (1) Tablet PO DAILY (Daily) for NSTEMI.
+Disp:*60 Tablet(s)* Refills:*3*
+6. Multivitamin 1 tablet Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*60 Tablet(s)* Refills:*0*
+7. Lisinopril 40 mg Tablet Sig: One (1) Tablet PO DAILY (Daily) for afterload reduction.
+Disp:*14 Tablet(s)* Refills:*0*
+8. Insulin Glargine 100 unit/mL Solution Sig: 15 units Subcutaneous QHS (at bedtime).
+Disp:*90 mL* Refills:*2*
+
+Discharge Disposition:
+Home
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Severe symptomatic hypoglycemia secondary to glipizide
+
+Secondary Diagnoses:
+Type 2 diabetes mellitus
+Acute kidney injury (resolved)
+Hypertension
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 1533**], you were admitted to [**Hospital1
+18**] for severe sulfonylurea-induced hypoglycemia. Your condition improved
+with medical management and you are now ready for discharge. Continue
+Metformin without interruption. Please seek immediate medical attention if
+you experience worsening shortness of breath, chest pain, dizziness, fever,
+new rash, or unusual bleeding. Bring an updated list of all medications to
+every outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 3690**], MD Phone:[**Telephone/Fax (1) 7564**] Date/Time:[**2140-4-15**] 15:00
+
+
+                             [**First Name8 (NamePattern2) 118**] [**Last Name (NamePattern1) 1766**] MD [**MD Number(2) 6138**]
+
+Completed by:[**2140-4-8**]

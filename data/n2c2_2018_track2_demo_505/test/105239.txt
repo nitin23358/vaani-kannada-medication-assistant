@@ -1,0 +1,186 @@
+Admission Date:  [**2180-2-4**]              Discharge Date:   [**2180-2-13**]
+
+Date of Birth:   [**2106-4-2**]             Sex:   M
+
+Service: HEPATOLOGY
+
+Allergies:
+Erythromycin Base (GI Upset)
+
+Attending:[**First Name3 (LF) 2105**]
+Chief Complaint:
+Worsening ascites and jaundice
+
+Major Surgical or Invasive Procedure:
+Large-volume diagnostic and therapeutic paracentesis
+
+History of Present Illness:
+74 yo male with PMH significant for Chronic hepatitis C, Ascites, and
+Esophageal varices who presented to the [**Hospital1 21**] ED with
+confusion, asterixis, and abdominal distension consistent with decompensated
+cirrhosis with hepatic encephalopathy. Symptoms began 5 days prior to
+admission and progressively worsened. In the ED, initial vital signs were
+notable for T 97.8, BP 173/82, HR 113, RR 23, O2 sat 93% on 4L NC. On
+presentation, the patient was noted to have hyponatremia attributed to Lasix, prompting discontinuation.
+Administered lactulose 10 g/15 mL TID. Regimen included Rifaximin 550 mg for
+hepatic encephalopathy. Home MVI was last taken the evening before
+admission. On review of systems, the patient denied chest trauma,
+hemoptysis, or focal visual changes. Patient was admitted to the medical
+floor for further evaluation and management.
+
+Past Medical History:
+1. Ascites
+2. Chronic hepatitis C
+3. Portal hypertension
+4. Hyponatremia
+5. Esophageal varices
+6. Alcoholic cirrhosis
+
+Social History:
+Lives with daughter who assists with medications. Active 1/2 pack per day
+smoker (30 pack-years). Denies alcohol or recreational drugs.
+
+Family History:
+No known family history of sudden cardiac death, clotting disorders, or
+autoimmune disease.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 101.5 BP 165/65 HR 63 RR 21 O2 sat 98% on 2L NC
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Distended with shifting dullness, mildly tender in RUQ, normoactive bowel sounds.
+Ext: 2+ pitting edema to mid-shins bilaterally, warm.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.1 BP 109/64 HR 73 RR 18 O2 sat 97% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2180-2-4**] 06:25AM BLOOD WBC-7.0 RBC-3.54 Hgb-10.6* Hct-32.1* MCV-89 MCH-28.0 MCHC-33.0 RDW-12.7 Plt Ct-148
+[**2180-2-4**] 06:44AM BLOOD Glucose-171* UreaN-19 Creat-1.5* Na-138 K-4.2 Cl-105 HCO3-21 AnGap-12
+[**2180-2-13**] 06:15AM BLOOD WBC-4.9 Hgb-10.6 Plt Ct-148 Creat-1.1 K-4.2
+
+IMAGING:
+RUQ Ultrasound: Cirrhotic liver morphology, moderate-to-large ascites, patent portal vein.
+
+MICROBIOLOGY:
+Ascitic fluid cell count: 95 PMNs/mm3 (negative for SBP); fluid culture negative.
+
+Brief Hospital Course:
+74 yo male admitted to the HEPATOLOGY service with decompensated cirrhosis
+with hepatic encephalopathy.
+
+# Hepatic Encephalopathy:
+Patient presented with clinical and laboratory evidence of decompensated
+cirrhosis with hepatic encephalopathy. Hemodynamics and volume status were
+monitored serially throughout the admission. The patient received K-Dur and
+magnesium sulfate for electrolyte repletion. Serum levels and clinical
+response to Furosemide were monitored closely. The patient tolerated
+Lactulose well throughout the stay. Serum levels and clinical response to
+omeprazole were monitored closely. Notably, the patient experienced
+hyperkalemia attributed to ACE inhibitor and spironolactone, both of which were held.
+Tolerated inpatient adjustments well and cleared for home transition.
+
+# Ascites / Diuretic Management:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. Prior to discharge, multivitamin was resumed at baseline.
+After stabilization, multivitamin was restarted. Serum levels and clinical
+response to omeprazole were monitored closely. Concurrent administration of
+Lactulose and rifaximin for hepatic encephalopathy. Symptoms gradually
+improved prior to discharge with outpatient follow-up arranged.
+
+# Variceal Prophylaxis:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. Therapy was initiated with ceftriaxone for
+spontaneous bacterial peritonitis. Empiric therapy with furosemide and
+Spironolactone for ascites. Notably, the patient experienced hyponatremia
+attributed to Aldactone and furosemide, both of which were held. The patient
+completed Rocephin and Azithromycin for 5 days. Patient remained
+hemodynamically stable on this regimen at the time of discharge.
+
+# Nutrition & Thiamine:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+Patient received Propranolol 10 mg. Prior to discharge, MVI was resumed at
+baseline. After stabilization, Prilosec was restarted. Concurrent
+administration of Rocephin and azithromycin for community-acquired pneumonia.
+Concurrent administration of K-Dur and Magnesium Sulfate for
+electrolyte repletion. Empiric therapy with Potassium Chloride and
+Magnesium Sulfate for electrolyte repletion. Laboratory parameters trended
+favorably and outpatient monitoring was scheduled.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+1. Rifaximin 550 mg BID
+2. Lactulose 30 mL PO Q6H
+3. Omeprazole 40 mg PO BID
+4. Thiamine 100 mg PO DAILY
+5. Furosemide 20 mg PO BID
+6. Folate 1 mg DAILY
+
+Discharge Medications:
+1. Rifaximin 550 mg Tablet Sig: 1 Tablet PO BID (2 times a day) for hepatic encephalopathy.
+Disp:*60 Tablet(s)* Refills:*3*
+2. Thiamine 100 mg Tablet Sig: 100 mg Tablet PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*2*
+3. Multivitamin 1 tablet Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*0*
+4. Spironolactone 25 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*30 Tablet(s)* Refills:*2*
+5. Senokot 8.6 mg Tablet Sig: Two (2) Tablet PO QHS (at bedtime) as needed.
+Disp:*20 Tablet(s)* Refills:*1*
+6. Propranolol 40 mg Tablet Sig: 20 mg Tablet IV Q6H (every 6 hours).
+Disp:*30 Tablet(s)* Refills:*0*
+7. Lasix 20 mg Tablet Sig: Two (2) Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*0*
+8. Lactulose 10 g/15 mL Solution Sig: 30 mL PO Q6H (every 6 hours).
+Disp:*90 mL* Refills:*1*
+9. Folate 1 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*1*
+
+Discharge Disposition:
+Home With Service
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Hepatic encephalopathy and decompensated cirrhosis
+
+Secondary Diagnoses:
+Diuretic-induced hyponatremia
+Ascites
+Esophageal varices
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 8282**], you were admitted to [**Hospital1
+18**] for decompensated cirrhosis with hepatic encephalopathy. Your
+condition improved with medical management and you are now ready for
+discharge. Your dose of thiamine was adjusted during this admission.
+Continue Potassium Chloride without interruption. Please seek immediate
+medical attention if you experience worsening shortness of breath, chest
+pain, dizziness, fever, new rash, or unusual bleeding. Bring an updated list
+of all medications to every outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 2009**], MD Phone:[**Telephone/Fax (1) 1447**] Date/Time:[**2180-2-20**] 16:00
+
+
+                             [**First Name8 (NamePattern2) 238**] [**Last Name (NamePattern1) 5176**] MD [**MD Number(2) 4988**]
+
+Completed by:[**2180-2-13**]

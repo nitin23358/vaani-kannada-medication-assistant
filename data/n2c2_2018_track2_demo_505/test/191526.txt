@@ -1,0 +1,194 @@
+Admission Date:  [**2175-7-15**]              Discharge Date:   [**2175-7-25**]
+
+Date of Birth:   [**2138-6-17**]             Sex:   F
+
+Service: MEDICINE
+
+Allergies:
+Morphine (Pruritus)
+
+Attending:[**First Name3 (LF) 1237**]
+Chief Complaint:
+Generalized tonic-clonic seizure
+
+Major Surgical or Invasive Procedure:
+None
+
+History of Present Illness:
+37 yo female with PMH significant for Type 2 diabetes, Hypertension, and
+Coronary artery disease who presented to the [**Hospital1 83**] ED with
+proximal muscle weakness and dark urine consistent with focal seizure and
+statin-induced rhabdomyolysis. Symptoms began 3 days prior to admission and
+progressively worsened. In the ED, initial vital signs were notable for T
+101.8, BP 130/72, HR 92, RR 17, O2 sat 96% on 4L NC. Administered Lorazepam
+1 mg IV for 5 days for alcohol withdrawal. Administered levetiracetam 750 mg
+IV q12h for seizure prophylaxis. Outpatient records noted recent adherence
+to Folic Acid. Prior to presentation, the patient had taken Phenytoin
+earlier that morning. On review of systems, the patient denied chest trauma,
+hemoptysis, or focal visual changes. Patient was admitted to the medical
+floor for further evaluation and management.
+
+Past Medical History:
+1. Focal epilepsy
+2. Coronary artery disease
+3. Hypercholesterolemia
+4. Type 2 diabetes
+5. Prior CVA
+
+Social History:
+Lives with family; works in construction. Drinks 2-3 beers on weekends; 15
+pack-year smoking history, quit 2 years ago.
+
+Family History:
+Father with COPD; mother with hypothyroidism and osteoarthritis.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 100.4 BP 170/92 HR 70 RR 20 O2 sat 92% on 2L NC
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.5 BP 110/81 HR 84 RR 15 O2 sat 96% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2175-7-15**] 06:29AM BLOOD WBC-10.1 RBC-4.75 Hgb-14.2 Hct-43.0 MCV-85 MCH-28.6 MCHC-32.6 RDW-13.0 Plt Ct-185
+[**2175-7-15**] 06:10AM BLOOD Glucose-111 UreaN-25* Creat-2.4* Na-143 K-4.3 Cl-107 HCO3-19 AnGap-17
+[**2175-7-25**] 06:15AM BLOOD WBC-7.1 Hgb-14.2 Plt Ct-185 Creat-1.8 K-4.3
+
+IMAGING:
+MRI Brain: Chronic lacunar infarct in left corona radiata; no acute restricted diffusion.
+EEG: Left temporal slowing, no electrographic seizures.
+
+MICROBIOLOGY:
+Urinalysis: Large blood on dipstick with 0-2 RBC/hpf (consistent with myoglobinuria).
+
+Brief Hospital Course:
+37 yo female admitted to the MEDICINE service with focal seizure and
+statin-induced rhabdomyolysis.
+
+# Rhabdomyolysis / Statin Myopathy:
+Patient presented with clinical and laboratory evidence of focal seizure and
+statin-induced rhabdomyolysis. Hemodynamics and volume status were monitored
+serially throughout the admission. Clinical course was complicated by
+rhabdomyolysis induced by statin, which was promptly discontinued. Patient
+was treated with Pravastatin One (1) daily for hypercholesterolemia. Patient
+was treated with levetiracetam 500 mg IV q12h for status epilepticus.
+Combination therapy with Eliquis and metoprolol for atrial fibrillation.
+During the hospitalization, pravastatin was temporarily held. Empiric
+therapy with Furosemide and Metoprolol Succinate for heart failure. Hospital
+course was complicated by hypotension precipitated by ACE inhibitor and
+Lasix, both of which were held. Symptoms gradually improved prior to
+discharge with outpatient follow-up arranged.
+
+# Seizure Disorder:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. Administered Heparin 5000 unit/mL intravenously every 8 hours.
+After stabilization, Lisinopril was restarted. The patient received
+acetylsalicylic acid and Plavix for coronary artery disease. Patient
+remained hemodynamically stable on this regimen at the time of discharge.
+
+# Acute Kidney Injury:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+Patient was treated with normal saline 0.9 % IV at 100 mL/hr for dehydration.
+Patient received Acetaminophen for post-operative pain. Empiric therapy with
+Oxycodone and Acetaminophen for post-operative pain. Dispensed as tablet
+preparations of Zestril and Atorvastatin. Laboratory parameters trended
+favorably and outpatient monitoring was scheduled.
+
+# Secondary Stroke Prevention:
+Followed closely by the primary medical team with specialist input as
+needed. Patient was treated with aspirin 325 mg by mouth for 30 days for
+NSTEMI. Patient received lorazepam 2 mg for acute seizure. Home Pravachol
+was continued without complication. After stabilization, Prilosec was
+restarted. The patient tolerated Dilantin well throughout the stay.
+Tolerated inpatient adjustments well and cleared for home transition.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Toprol XL 200 mg oral DAILY
+2. Prilosec 20 mg PO DAILY
+3. Dilantin 300 mg Capsule
+4. Amlodipine 5 mg PO DAILY
+5. ASA 325 mg DAILY
+6. Zestril 20 mg oral
+7. Statin 10 mg DAILY
+
+Discharge Medications:
+1. Docusate Sodium 100 mg Capsule Sig: 1 Capsule PO DAILY (Daily).
+Disp:*90 Capsule(s)* Refills:*0*
+2. Acetylsalicylic Acid 81 mg Tablet, Chewable Sig: 1 Tablet, Chewable PO DAILY (Daily).
+Disp:*20 Tablet, Chewable(s)* Refills:*3*
+3. Potassium Chloride 20 mEq Tablet Extended Release Sig: 20 mEq Tablet Extended Release PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*3*
+4. Pravastatin 10 mg Tablet Sig: 1 Tablet PO QHS (at bedtime) for 30 days.
+Disp:*60 Tablet(s)* Refills:*1*
+5. Toprol XL 25 mg Tablet Sig: Half (0.5) Tablet PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*0*
+6. Folic Acid 1 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*1*
+7. Lipitor 20 mg Tablet Sig: One (1) Tablet PO QPM (once a day (in the evening)).
+Disp:*90 Tablet(s)* Refills:*0*
+8. MVI 1 tablet Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*3*
+9. Amlodipine 5 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*3*
+10. Omeprazole 20 mg Capsule, Delayed Release Sig: 1 PO DAILY (Daily).
+Disp:*30 Capsule(s)* Refills:*3*
+11. ACE inhibitor 10 mg tablet Sig: One (1) tablet PO DAILY (Daily) for 30 days.
+Disp:*90 Tablet(s)* Refills:*1*
+12. Levetiracetam 750 mg Tablet Sig: One (1) Tablet PO BID (2 times a day).
+Disp:*30 Tablet(s)* Refills:*2*
+
+Discharge Disposition:
+Extended Care
+Facility:[**Hospital6 184**]
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Statin-induced rhabdomyolysis and breakthrough seizure
+
+Secondary Diagnoses:
+Acute kidney injury
+Hypercholesterolemia
+Hypertension
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Out of Bed with assistance to chair or wheelchair.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 8890**], you were admitted to [**Hospital1
+18**] for focal seizure and statin-induced rhabdomyolysis. Your condition
+improved with medical management and you are now ready for discharge. Your
+dose of metoprolol succinate was adjusted during this admission. Do not
+resume Metoprolol Succinate until cleared by your primary care physician.
+Please seek immediate medical attention if you experience worsening
+shortness of breath, chest pain, dizziness, fever, new rash, or unusual
+bleeding. Bring an updated list of all medications to every outpatient
+clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 6452**], MD Phone:[**Telephone/Fax (1) 8722**] Date/Time:[**2175-7-28**] 13:00
+
+
+                             [**First Name8 (NamePattern2) 248**] [**Last Name (NamePattern1) 3561**] MD [**MD Number(2) 4512**]
+
+Completed by:[**2175-7-25**]

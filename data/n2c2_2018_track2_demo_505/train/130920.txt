@@ -1,0 +1,215 @@
+Admission Date:  [**2177-2-1**]              Discharge Date:   [**2177-2-5**]
+
+Date of Birth:   [**2140-11-8**]             Sex:   F
+
+Service: CARDIOLOGY
+
+Allergies:
+Morphine (Pruritus)
+
+Attending:[**First Name3 (LF) 2542**]
+Chief Complaint:
+Coffee-ground emesis and INR > 9
+
+Major Surgical or Invasive Procedure:
+Nasal packing
+
+History of Present Illness:
+37 yo female with PMH significant for Hypothyroidism, Prior ischemic stroke,
+and Hyperlipidemia who presented to the [**Hospital1 53**] ED with epistaxis
+and gross hematuria consistent with supratherapeutic INR with active
+bleeding. Symptoms began 4 days prior to admission and progressively
+worsened. In the ED, initial vital signs were notable for T 100.0, BP
+106/82, HR 76, RR 23, O2 sat 91% on 4L NC. Outpatient records noted recent
+adherence to Phytonadione. Therapy was initiated with Diltiazem One (1)
+every 6 hours. On presentation, the patient was noted to have
+sinus bradycardia induced by Metoprolol Tartrate; offending agent was stopped.
+On review of systems, the patient denied chest trauma, hemoptysis, or focal
+visual changes. Patient was admitted to the medical floor for further
+evaluation and management.
+
+Past Medical History:
+1. Hypertension
+2. Hyperlipidemia
+3. Prior ischemic stroke
+4. Heart failure
+
+Social History:
+Lives alone in an apartment, independent with ADLs. Former smoker (25
+pack-years, quit 8 years ago). Denies alcohol or illicit drug use.
+
+Family History:
+Mother with breast cancer; brother with hypertension and hyperlipidemia.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 101.4 BP 126/94 HR 89 RR 19 O2 sat 93% on RA
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.2 BP 132/67 HR 66 RR 15 O2 sat 97% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2177-2-1**] 06:16AM BLOOD WBC-9.4 RBC-2.91 Hgb-8.7* Hct-26.4* MCV-85 MCH-29.9 MCHC-34.5 RDW-14.4 Plt Ct-341
+[**2177-2-1**] 06:30AM BLOOD Glucose-129* UreaN-14 Creat-1.4* Na-143 K-4.0 Cl-105 HCO3-22 AnGap-16
+[**2177-2-1**] 06:30AM BLOOD PT-93.0* PTT-34.4 INR(PT)-8.3*
+[**2177-2-5**] 06:15AM BLOOD WBC-6.6 Hgb-8.7 Plt Ct-341 Creat-1.0 K-4.0
+
+IMAGING:
+CT Head without contrast: No acute intracranial hemorrhage.
+Renal/Bladder US: Mild bladder wall thickening, no mass.
+
+MICROBIOLOGY:
+Urinalysis: Gross blood, negative leukocyte esterase and nitrites.
+
+Brief Hospital Course:
+37 yo female admitted to the CARDIOLOGY service with supratherapeutic INR
+with active bleeding.
+
+# Warfarin Toxicity / Coagulopathy:
+Patient presented with clinical and laboratory evidence of supratherapeutic
+INR with active bleeding. Hemodynamics and volume status were monitored
+serially throughout the admission. Clinical course was complicated by
+bradycardia attributed to Cardizem; offending agent was stopped.
+Administered Eliquis 5 mg twice daily for pulmonary embolism. Patient was
+treated with diltiazem 180 mg for 2 days for atrial fibrillation with RVR.
+Concurrent administration of Eliquis and metoprolol succinate for
+atrial fibrillation. The patient subsequently developed loose stools
+attributed to docusate, prompting discontinuation. The patient subsequently
+developed constipation attributed to Cardizem, which was promptly discontinued.
+Patient received Pantoprazole 40 mg. During the hospitalization, Lipitor was
+temporarily held. The patient received amlodipine and ACE inhibitor for
+hypertension. Empiric therapy with Apixaban and Toprol XL for
+atrial fibrillation. Hospital course was complicated by hyponatremia
+attributed to Spironolactone and loop diuretic, both of which were held.
+Patient remained hemodynamically stable on this regimen at the time of
+discharge.
+
+# Atrial Fibrillation Rate Control:
+Inpatient workup and targeted pharmacotherapy were initiated on the ward.
+The patient subsequently developed supratherapeutic INR induced by Warfarin, which was promptly discontinued.
+After stabilization, Normal Saline was restarted. Administered
+0.9% Sodium Chloride 0.9 %. The patient tolerated Lopressor well throughout
+the stay. After stabilization, Metoprolol Tartrate was restarted. The
+patient tolerated metoprolol succinate well throughout the stay. The patient
+received amlodipine and ACE inhibitor for hypertension. Laboratory
+parameters trended favorably and outpatient monitoring was scheduled.
+
+# Anticoagulation Transition:
+Followed closely by the primary medical team with specialist input as
+needed. During hospitalization, the patient experienced epistaxis secondary
+to Coumadin, prompting discontinuation. Regimen included metoprolol tartrate
+One (1) PO BID for atrial fibrillation. Patient received Tylenol 650 mg for
+7 days for musculoskeletal pain. Patient was treated with Atorvastatin 80 mg.
+Concurrent administration of Oxycodone HCl and acetaminophen for
+post-operative pain. Empiric therapy with oxycodone and acetaminophen for
+post-operative pain. Combination therapy with senna and docusate for
+constipation. Hospital course was complicated by hyperkalemia precipitated
+by Zestril and spironolactone, both of which were held. Tolerated inpatient
+adjustments well and cleared for home transition.
+
+# Acute Anemia:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. Therapy was initiated with Pantoprazole 40 mg IV q12h for
+gastrointestinal bleeding. Regimen included vitamin K 10 mg orally daily for
+supratherapeutic INR. After stabilization, Colace was restarted. Serum
+levels and clinical response to metoprolol were monitored closely. Symptoms
+gradually improved prior to discharge with outpatient follow-up arranged.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+The Preadmission Medication list is accurate and complete.
+1. Warfarin Sodium 2.5 mg PO DAILY
+2. Levothyroxine 25 mcg Tablet DAILY
+3. Metoprolol Succinate 50 mg PO DAILY
+4. Folate 1 mg PO DAILY
+5. Diltiazem 30 mg QID
+6. Miralax 17 g PO DAILY
+7. ACE inhibitor 20 mg oral DAILY
+8. Atorvastatin 80 mg oral DAILY
+9. Lasix 40 mg Tablet DAILY
+
+Discharge Medications:
+1. Pantoprazole 40 mg Tablet, Delayed Release Sig: One (1) PO DAILY (Daily) for gastritis.
+Disp:*30 Tablet(s)* Refills:*2*
+2. Omeprazole 40 mg Capsule, Delayed Release Sig: 1 PO BID (2 times a day).
+Disp:*20 Capsule(s)* Refills:*1*
+3. Sertraline 100 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*3*
+4. Folic Acid 1 mg Tablet Sig: 1 Tablet PO DAILY (Daily) for macrocytic anemia.
+Disp:*30 Tablet(s)* Refills:*3*
+5. Lipitor 40 mg Tablet Sig: 1 Tablet PO QPM (once a day (in the evening)) for ischemic stroke.
+Disp:*90 Tablet(s)* Refills:*3*
+6. Senokot 8.6 mg Tablet Sig: One (1) Tablet PO BID (2 times a day) for opioid-induced constipation.
+Disp:*60 Tablet(s)* Refills:*3*
+7. Neurontin 100 mg Capsule Sig: One (1) Capsule PO TID (3 times a day).
+Disp:*20 Capsule(s)* Refills:*2*
+8. K-Dur 10 mEq Tablet Extended Release Sig: Two (2) Tablet Extended Release PO DAILY (Daily) for hypokalemia.
+Disp:*30 Tablet(s)* Refills:*0*
+9. Apixaban 2.5 mg Tablet Sig: One (1) Tablet PO BID (2 times a day) for deep vein thrombosis.
+Disp:*90 Tablet(s)* Refills:*3*
+10. Metoprolol Succinate 100 mg Tablet Extended Release 24 hr Sig: One (1) PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*1*
+11. Colace 100 mg Capsule Sig: 1 Capsule PO DAILY (Daily).
+Disp:*14 Capsule(s)* Refills:*2*
+12. Norvasc 10 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*2*
+13. Loop Diuretic 20 mg Tablet Sig: 1 PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*3*
+14. Lisinopril 20 mg tablet Sig: Two (2) tablet PO DAILY (Daily).
+Disp:*60 Tablet(s)* Refills:*1*
+15. Levothyroxine 100 mcg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*0*
+
+Discharge Disposition:
+Extended Care
+Facility:[**Hospital6 184**]
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Warfarin-associated coagulopathy with epistaxis and hematuria
+
+Secondary Diagnoses:
+Atrial fibrillation
+Acute blood loss anemia
+Hypertension
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Out of Bed with assistance to chair or wheelchair.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 1593**], you were admitted to [**Hospital1
+18**] for supratherapeutic INR with active bleeding. Your condition improved
+with medical management and you are now ready for discharge. Do not resume
+docusate until cleared by your primary care physician. Do not resume
+vitamin K until cleared by your primary care physician. Do not resume
+Phytonadione until cleared by your primary care physician. Please seek
+immediate medical attention if you experience worsening shortness of breath,
+chest pain, dizziness, fever, new rash, or unusual bleeding. Bring an
+updated list of all medications to every outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 9290**], MD Phone:[**Telephone/Fax (1) 8563**] Date/Time:[**2177-2-12**] 15:00
+
+
+                             [**First Name8 (NamePattern2) 843**] [**Last Name (NamePattern1) 5279**] MD [**MD Number(2) 6088**]
+
+Completed by:[**2177-2-5**]

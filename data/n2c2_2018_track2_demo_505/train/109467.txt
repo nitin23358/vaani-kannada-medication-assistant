@@ -1,0 +1,190 @@
+Admission Date:  [**2159-12-9**]              Discharge Date:   [**2159-12-14**]
+
+Date of Birth:   [**2066-10-27**]             Sex:   F
+
+Service: ENDOCRINOLOGY
+
+Allergies:
+Latex
+
+Attending:[**First Name3 (LF) 6817**]
+Chief Complaint:
+Nausea, vomiting, and hyperglycemia
+
+Major Surgical or Invasive Procedure:
+None
+
+History of Present Illness:
+[**Age over 90 **] female with PMH significant for Type 2 diabetes mellitus,
+Hyperlipidemia, and Obesity who presented to the [**Hospital1 66**] ED with
+altered mental status and diaphoresis consistent with severe
+sulfonylurea-induced hypoglycemia. Symptoms began 5 days prior to admission
+and progressively worsened. In the ED, initial vital signs were notable for
+T 99.8, BP 156/70, HR 93, RR 20, O2 sat 92% on 4L NC. Prior to arrival, the
+patient developed hypoglycemia induced by Lantus, which was promptly discontinued.
+Patient received D50W for hyperkalemia protocol. Patient was treated with
+0.9% Sodium Chloride 0.9 % IV for 24 hours for hypotension. Prior to
+presentation, the patient had taken Insulin Lispro earlier that morning. On
+review of systems, the patient denied chest trauma, hemoptysis, or focal
+visual changes. Patient was admitted to the medical floor for further
+evaluation and management.
+
+Past Medical History:
+1. Type 2 diabetes mellitus
+2. Chronic kidney disease stage III
+3. Diabetic neuropathy
+4. Obesity
+
+Social History:
+Resides in assisted living facility. Denies tobacco, alcohol, or illicit
+substance use.
+
+Family History:
+Father passed from myocardial infarction at age 68; mother with hypertension
+and type 2 diabetes.
+
+Physical Exam:
+ADMISSION PHYSICAL EXAM:
+VS: T 99.5 BP 153/78 HR 72 RR 22 O2 sat 94% on RA
+Gen: Alert and oriented x3, sitting comfortably in bed, no acute distress.
+HEENT: Normocephalic, atraumatic, PERRL, EOMI, mucous membranes moist.
+Neck: Supple, no lymphadenopathy, JVP 8 cm.
+CV: Regular rate and rhythm, normal S1/S2, no murmurs, rubs, or gallops.
+Lungs: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi.
+Abd: Soft, non-tender, non-distended, normoactive bowel sounds.
+Ext: Warm and well perfused, 2+ dorsalis pedis pulses bilaterally, no clubbing or cyanosis.
+Neuro: Cranial nerves II-XII intact, 5/5 strength throughout, sensation intact.
+
+DISCHARGE PHYSICAL EXAM:
+VS: T 98.6 BP 130/68 HR 69 RR 16 O2 sat 96% on RA
+Gen: Alert, interactive, in no acute distress.
+CV: Regular rate and rhythm, no murmurs.
+Lungs: Clear to auscultation bilaterally, improved aeration.
+Abd: Soft, non-tender, non-distended.
+Ext: Trace or no peripheral edema, warm.
+
+Pertinent Results:
+[**2159-12-9**] 06:39AM BLOOD WBC-9.2 RBC-4.10 Hgb-12.3 Hct-37.1 MCV-83 MCH-31.4 MCHC-32.2 RDW-14.2 Plt Ct-339
+[**2159-12-9**] 06:49AM BLOOD Glucose-173* UreaN-22* Creat-1.8* Na-139 K-4.2 Cl-100 HCO3-22 AnGap-17
+[**2159-12-14**] 06:15AM BLOOD WBC-6.5 Hgb-12.3 Plt Ct-339 Creat-1.4 K-4.2
+
+IMAGING:
+CXR: Clear lungs, no acute abnormality.
+CT Head: No acute hemorrhage or territorial infarct.
+
+MICROBIOLOGY:
+Urine culture: No growth.
+
+Brief Hospital Course:
+[**Age over 90 **] female admitted to the ENDOCRINOLOGY service with severe
+sulfonylurea-induced hypoglycemia.
+
+# Severe Hypoglycemia:
+Patient presented with clinical and laboratory evidence of severe
+sulfonylurea-induced hypoglycemia. Hemodynamics and volume status were
+monitored serially throughout the admission. Administered Zofran 8 mg
+q6h PRN. Concurrent administration of ACE inhibitor and Carvedilol for
+heart failure. Home Lantus was continued without complication. The patient
+completed Aspirin and Plavix for 12 months. Laboratory parameters trended
+favorably and outpatient monitoring was scheduled.
+
+# Type 2 Diabetes Regimen Adjustment:
+Followed closely by the primary medical team with specialist input as
+needed. Clinical course was complicated by severe hypoglycemia attributed to
+Glipizide, prompting discontinuation. Therapy was initiated with UFH
+5000 units q8h. Prior to discharge, Aspirin was resumed at baseline. After
+stabilization, Lisinopril was restarted. During the hospitalization, Zestril
+was temporarily held. Concurrent administration of Norvasc and lisinopril
+for hypertension. Tolerated inpatient adjustments well and cleared for home
+transition.
+
+# Acute Kidney Injury:
+Patient was evaluated on admission and monitored closely throughout
+hospitalization. The patient subsequently developed diaphoresis attributed
+to glipizide, which was promptly discontinued. Patient was treated with
+regular insulin for hyperkalemia. Prior to discharge, Glipizide was resumed
+at baseline. Symptoms gradually improved prior to discharge with outpatient
+follow-up arranged.
+
+# Diabetic Neuropathy:
+Managed conservatively with serial clinical assessments and laboratory
+monitoring. Therapy was initiated with insulin glargine 100 unit/mL for
+30 days for type 2 diabetes. Patient remained hemodynamically stable on this
+regimen at the time of discharge.
+
+# Transitional Issues:
+- Repeat basic metabolic panel and complete blood count at outpatient primary care follow-up within 1 week.
+- Full medication reconciliation reviewed with patient and family at discharge.
+- Code Status: Full Code (confirmed with patient).
+
+Medications on Admission:
+1. Glipizide 5 mg Tablet oral
+2. Insulin Glargine 100 unit/mL Solution Subcutaneous DAILY
+3. ACE inhibitor 20 mg tablet PO QD
+4. Gabapentin 100 mg Tablet TID
+5. Acetylsalicylic Acid 325 mg oral DAILY
+6. Atorvastatin Tablet 1 QPM
+
+Discharge Medications:
+1. Loop Diuretic 40 mg Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*90 Tablet(s)* Refills:*2*
+2. Glucophage 850 mg Tablet Sig: 1 Tablet PO BID (2 times a day).
+Disp:*14 Tablet(s)* Refills:*0*
+3. Lipitor 40 mg Tablet Sig: One (1) Tablet PO DAILY (Daily).
+Disp:*14 Tablet(s)* Refills:*2*
+4. Zestril 10 mg Tablet Sig: Half (0.5) Tablet PO DAILY (Daily) for hypertension.
+Disp:*20 Tablet(s)* Refills:*3*
+5. Pantoprazole 40 mg Tablet, Delayed Release Sig: 40 mg Tablet, Delayed Release PO DAILY (Daily).
+Disp:*20 Tablet(s)* Refills:*2*
+6. Aspirin 325 mg Tablet, Chewable Sig: One (1) Tablet, Chewable PO DAILY (Daily).
+Disp:*90 Tablet, Chewable(s)* Refills:*1*
+7. Insulin Glargine 100 unit/mL Solution Sig: 30 units Subcutaneous QHS (at bedtime).
+Disp:*90 mL* Refills:*3*
+8. Multivitamin 1 tablet Tablet Sig: 1 Tablet PO DAILY (Daily).
+Disp:*60 Tablet(s)* Refills:*0*
+9. Humalog 100 unit/mL Solution Sig: 6 units Subcutaneous TID with meals.
+Disp:*14 mL* Refills:*1*
+10. Colace 100 mg Capsule Sig: 1 Capsule PO BID (2 times a day) for 7 days.
+Disp:*30 Capsule(s)* Refills:*1*
+11. Gabapentin 300 mg Capsule Sig: 1 Capsule PO TID (3 times a day).
+Disp:*30 Capsule(s)* Refills:*0*
+
+Discharge Disposition:
+Extended Care
+Facility:[**Hospital6 184**]
+
+Discharge Diagnosis:
+Primary Diagnosis:
+Severe symptomatic hypoglycemia secondary to glipizide
+
+Secondary Diagnoses:
+Type 2 diabetes mellitus
+Acute kidney injury (resolved)
+Hypertension
+
+Discharge Condition:
+Mental Status: Clear and coherent.
+Level of Consciousness: Alert and interactive.
+Activity Status: Ambulatory - Independent.
+
+Discharge Instructions:
+Dear Mr./Ms. [**Known lastname 6967**], you were admitted to [**Hospital1
+18**] for severe sulfonylurea-induced hypoglycemia. Your condition improved
+with medical management and you are now ready for discharge. Do not resume
+heparin until cleared by your primary care physician. Do not resume
+Metformin until cleared by your primary care physician. Do not resume
+normal saline until cleared by your primary care physician. Your dose of
+statin was adjusted during this admission. Continue Heparin Sodium without
+interruption. Please continue taking 0.9% Sodium Chloride as directed.
+Please continue taking heparin as directed. Please seek immediate medical
+attention if you experience worsening shortness of breath, chest pain,
+dizziness, fever, new rash, or unusual bleeding. Bring an updated list of
+all medications to every outpatient clinic visit.
+
+Followup Instructions:
+Provider: [**First Name11 (Name Pattern1) **] [**Last Name (NamePattern4) 6659**], MD Phone:[**Telephone/Fax (1) 8124**] Date/Time:[**2159-12-21**] 15:00
+
+
+                             [**First Name8 (NamePattern2) 219**] [**Last Name (NamePattern1) 1964**] MD [**MD Number(2) 1715**]
+
+Completed by:[**2159-12-14**]
