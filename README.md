@@ -1,3 +1,14 @@
+---
+title: Vaani Kannada Medication Assistant
+emoji: 💊
+colorFrom: green
+colorTo: blue
+sdk: docker
+app_port: 7860
+pinned: false
+short_description: AMR-aware medication instructions in Kannada (Group 23)
+---
+
 # Medication Instruction Assistant · Kannada
 
 Group 23’s local research application accepts a prescription upload or a typed English instruction. After the user reviews the English, Vaani produces formal and everyday Kannada and checks both before synthesizing speech. A changed or unresolved critical detail blocks speech and produces a FHIR R4 DetectedIssue. Each account has its own prescription history. Synthetic clinical notes and the H2 benchmark are available under Research tools.
