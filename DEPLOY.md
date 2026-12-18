@@ -71,3 +71,23 @@ so use **Standard (2 GB)**, or **Pro (4 GB)** for IndicTrans2.
 
 Every push to `main` on GitHub redeploys automatically. Render serves HTTPS, so
 the secure sign-in cookie works with no extra settings.
+
+## Vercel (frontend) + Hugging Face Spaces (backend)
+
+Vercel cannot run the backend: its Python functions are limited to a few hundred
+MB, while PyTorch, the Kannada voice and OCR need over 1 GB, and they cannot keep
+the database. Vercel can host the **website** and forward every `/api/...`
+request to the backend, so the browser sees one site and sign-in cookies work.
+
+1. Deploy the backend on Hugging Face Spaces first (section above) and note its
+   direct URL, e.g. `https://<hf-username>-vaani.hf.space`. The Space must be
+   **public**, because Vercel's servers cannot sign in to a private Space.
+2. In `frontend/vercel.json`, replace `https://REPLACE-WITH-YOUR-BACKEND.hf.space`
+   with that URL, then commit and push.
+3. At https://vercel.com/new, import the GitHub repository and set
+   **Root Directory** to `frontend`. The build settings come from `vercel.json`.
+4. Deploy. Open the `https://<project>.vercel.app` address Vercel shows.
+
+Notes: Vercel's proxy accepts request bodies up to about 4.5 MB, so keep
+uploaded files under that size. Use the Vercel address, not the Space address,
+to sign in, because the sign-in cookie belongs to whichever site you open.
