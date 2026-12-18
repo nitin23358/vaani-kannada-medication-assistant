@@ -1,10 +1,12 @@
 """Transactional, session-isolated local audit records and private speech BLOBs."""
 import hashlib
+import os
 from datetime import datetime, timezone
 from pathlib import Path
 
 from sqlalchemy import (Column, ForeignKey, Integer, JSON, LargeBinary, MetaData, String,
                         Table, Text, create_engine, event, func, insert, select, update)
+from sqlalchemy.dialects.postgresql import insert as postgres_insert
 from sqlalchemy.dialects.sqlite import insert as sqlite_insert
 
 metadata = MetaData()
@@ -62,6 +64,23 @@ study_responses = Table("study_responses", metadata,
     Column("score", JSON, nullable=False))
 
 
+def database_url(directory: Path) -> str:
+    """CM_DATABASE_URL (PostgreSQL) keeps data across restarts of a hosted deployment."""
+    url = os.getenv("CM_DATABASE_URL", "").strip()
+    if not url:
+        return "sqlite:///" + str(directory.resolve() / "audit.sqlite3")
+    # Hosted providers hand out postgres:// or postgresql:// URLs; use the psycopg 3 driver.
+    for prefix in ("postgres://", "postgresql://"):
+        if url.startswith(prefix):
+            return "postgresql+psycopg://" + url[len(prefix):]
+    return url
+
+
+def upsert(conn, table):
+    """INSERT with ON CONFLICT for the connection's database dialect."""
+    return (postgres_insert if conn.dialect.name == "postgresql" else sqlite_insert)(table)
+
+
 def token_hash(token: str) -> str:
     return hashlib.sha256(token.encode()).hexdigest()
 
@@ -69,13 +88,17 @@ def token_hash(token: str) -> str:
 class Store:
     def __init__(self, directory: Path):
         directory.mkdir(parents=True, exist_ok=True)
-        self.engine = create_engine("sqlite:///" + str(directory.resolve() / "audit.sqlite3"),
-                                    connect_args={"check_same_thread": False, "timeout": 15})
+        url = database_url(directory)
+        if url.startswith("sqlite"):
+            self.engine = create_engine(url, connect_args={"check_same_thread": False, "timeout": 15})
 
-        @event.listens_for(self.engine, "connect")
-        def configure(connection, _):
-            connection.execute("PRAGMA foreign_keys=ON")
-            connection.execute("PRAGMA busy_timeout=15000")
+            @event.listens_for(self.engine, "connect")
+            def configure(connection, _):
+                connection.execute("PRAGMA foreign_keys=ON")
+                connection.execute("PRAGMA busy_timeout=15000")
+        else:
+            self.engine = create_engine(url, pool_pre_ping=True, pool_size=5, max_overflow=5,
+                                        pool_recycle=300)
         metadata.create_all(self.engine)
 
 
@@ -150,10 +173,10 @@ class Store:
                 .order_by(records.c.started.desc()).limit(limit)).mappings().all()
 
     def save_prescription_page(self, owner, document, page, entries):
-        statement = sqlite_insert(prescription_pages).values(
-            owner=owner, document=document, page=page, entries=entries,
-            saved_at=datetime.now(timezone.utc).isoformat())
         with self.engine.begin() as conn:
+            statement = upsert(conn, prescription_pages).values(
+                owner=owner, document=document, page=page, entries=entries,
+                saved_at=datetime.now(timezone.utc).isoformat())
             conn.execute(statement.on_conflict_do_update(
                 index_elements=["owner", "document", "page"],
                 set_={"entries":statement.excluded.entries, "saved_at":statement.excluded.saved_at}))
@@ -207,11 +230,12 @@ class Store:
 
     def save_study_response(self, session_id, kind, item, payload, score):
         """First answer wins: a participant cannot revise after seeing later material."""
-        statement = sqlite_insert(study_responses).values(
-            session=session_id, kind=kind, item=item, payload=payload, score=score,
-            created=datetime.now(timezone.utc).isoformat()).on_conflict_do_nothing()
         with self.engine.begin() as conn:
-            return conn.execute(statement).rowcount == 1
+            statement = upsert(conn, study_responses).values(
+                session=session_id, kind=kind, item=item, payload=payload, score=score,
+                created=datetime.now(timezone.utc).isoformat()).on_conflict_do_nothing()
+            # RETURNING is reliable on both SQLite and PostgreSQL; rowcount is not.
+            return conn.execute(statement.returning(study_responses.c.item)).first() is not None
 
     def study_data(self, owner):
         with self.engine.connect() as conn:

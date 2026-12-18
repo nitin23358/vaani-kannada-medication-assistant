@@ -11,11 +11,10 @@ from typing import Literal
 from fastapi import APIRouter, Depends, HTTPException, Request, Response
 from pydantic import Field, SecretStr, field_validator
 from sqlalchemy import Column, ForeignKey, Integer, String, Table, delete, insert, select, update
-from sqlalchemy.dialects.sqlite import insert as sqlite_insert
 from sqlalchemy.exc import IntegrityError
 
 from app.schemas import Contract
-from app.store import metadata, sessions, token_hash
+from app.store import metadata, sessions, token_hash, upsert
 
 router = APIRouter(prefix="/api/auth")
 COOKIE = "vaani_account"
@@ -151,7 +150,7 @@ def me(account=Depends(current_account)):
 def save_profile(payload: Profile, request: Request, identity: str = Depends(owner)):
     with request.app.state.store.engine.begin() as conn:
         conn.execute(update(accounts).where(accounts.c.id == identity).values(name=payload.name.strip()))
-        conn.execute(sqlite_insert(preferences).values(owner=identity, pace=payload.pace)
+        conn.execute(upsert(conn, preferences).values(owner=identity, pace=payload.pace)
                      .on_conflict_do_update(index_elements=["owner"], set_={"pace":payload.pace}))
         row = conn.execute(select(accounts.c.name, accounts.c.email, preferences.c.pace)
             .join(preferences).where(accounts.c.id == identity)).mappings().one()

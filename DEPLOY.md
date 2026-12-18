@@ -22,15 +22,25 @@ recommended free host is **Hugging Face Spaces** (Docker SDK, free CPU tier with
    (https://huggingface.co/settings/tokens). The script pushes the last commit,
    with images stored through Git LFS as Hugging Face requires. Add `-DryRun`
    to prepare the snapshot without pushing.
-5. The first build takes about 10–15 minutes. Open the app at
+5. **Keep accounts and prescriptions (recommended).** The free Space disk is wiped
+   on every restart, so store data in a free hosted PostgreSQL database:
+   - Create a free project at https://neon.tech (or Supabase) and copy its
+     connection string, e.g. `postgresql://user:password@host/dbname?sslmode=require`.
+   - In the Space go to **Settings → Variables and secrets → New secret**, name it
+     `CM_DATABASE_URL` and paste the connection string.
+   - Restart the Space. Tables are created automatically on first start.
+   Without `CM_DATABASE_URL` the app uses a local SQLite file, which is fine on a
+   laptop but resets on a free Space.
+6. The first build takes about 10–15 minutes. Open the app at
    `https://<your-hf-username>-vaani.hf.space` (the direct URL; sign-in cookies
    are not sent inside the huggingface.co page frame).
 
 ## Notes
 
-- **Data resets:** the free Space has no persistent disk, so accounts and saved
-  prescriptions are cleared whenever the Space restarts. Use demo data only;
-  do not upload real patient prescriptions to a public deployment.
+- **Data:** with `CM_DATABASE_URL` set, accounts, prescription history and study
+  answers persist across restarts. Generated audio is re-created on demand.
+  Prescriptions are health data: keep the Space private, or use demo data only
+  on a public deployment.
 - **Speed:** the free CPU is slower than a laptop; the first request after a
   restart also loads the models.
 - **Licences:** the Kannada MMS voice is CC-BY-NC 4.0 (non-commercial use only).
